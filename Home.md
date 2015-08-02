@@ -14,9 +14,8 @@ http://www.microsoft.com/en-us/download/details.aspx?id=30653
 ( you may  have to unblock the files after download, Right click and select  unblock )
 2. Extract labbuildr to where you want ( eg x:\labbuildr4) ( or your labbuildr dir )
 3. Extract vmxtoolkit to that folder, eg x:\labbuildr4\vmxtoolkit ( or your labbuildr dir )
-1. If Upgrading, move content from your sources.vhd for a sources folder of your choice ( eg external vhd\sources )
-4. Download Sources from here: Download File
-5. Extract a Master to labbuildr4
+4. If Upgrading, move content from your sources.vhd for a sources folder of your choice ( eg external vhd\sources )
+5. Extract a Master to labbuildr4 ( https://my.syncplicity.com/share/tera6jiehfvcrgi/2012R2FallUpdate )
 6. Open a powershell
 7. Cd to  labbuildr4
 8. Run profile.ps1
