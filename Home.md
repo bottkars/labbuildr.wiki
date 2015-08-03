@@ -23,8 +23,9 @@ Make sure **Powershell is 3 or greater** and _executionpolicy is unrestricted / 
 Windows Management Framework4 with Powershell 4 ( Requires also .Net 4,5 )
 http://www.microsoft.com/en-US/download/details.aspx?id=40855
 .Net 4.5
-http://www.microsoft.com/en-us/download/details.aspx?id=30653
-**#Installation#**  
+http://www.microsoft.com/en-us/download/details.aspx?id=30653 
+ 
+<h2 id="Installation">Installation</h2>
 
 1. Download labbuildr AND the vmxtoolkit from https://community.emc.com/blogs/bottk/2015/03/30/labbuildrbeta
 ( you may  have to unblock the files after download, Right click and select  unblock )
