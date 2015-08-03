@@ -5,16 +5,16 @@ Find all important Information about labbuildr on the next Pages.
 labbuildr is a powershell Automation for Building VMware Workstation Based Test and Demo labs.
 Lab´s in labbuildr are called Scenario, and may use multiple VM´s to funfction.
 the base of each lab in labbuildr is the Domain Controller, referred as DCnode
-<h2 id="Requirements">requirements</h2>
-* Drive techonology
+<h2 id="Hardware Requirements">Hardware requirements</h2>
+* **Drive techonology**
 labbuildr uses VMware "linked clones" to build VM´s of a Master.
 Thus, a SSD is highly recommended.
-* Free Space
+* **Free Space**
 Depends on Scenraios to be Deployed. Minimum Recommendation is 40GB free space.
 I use a Dedicated 1TB SSD´s Hosting Multiple Instances of labbuildr
-* Memory
+* **Memory**
 The amount of Memory fairly Depends on how Many VM´s you will run. You may Start with a 8GB Machine, but 16GB on your PC is highly recommended
-Also
+<h2 id="Software Requirements">Software requirements</h2>
 Make sure Powershell is 3 or greater and executionpolicy is unrestricted / bypass
 WIndows Management Framework4 with Powershell 4 ( Requires also .Net 4,5 )
 http://www.microsoft.com/en-US/download/details.aspx?id=40855
