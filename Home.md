@@ -31,6 +31,7 @@ http://www.microsoft.com/en-us/download/details.aspx?id=30653
 ( you may  have to unblock the files after download, Right click and select  unblock )
 2. Extract labbuildr to where you want ,eg x:\labbuildr4 ( avoid deep, Long Pathnames )
 3. Extract vmxtoolkit to that folder, eg x:\labbuildr4\vmxtoolkit. Folder Name must be vmxtoolkit
+![Install Folder Location](https://github.com/bottkars/training/blob/master/blob/Install_folder.png)
 
 4. If Upgrading, move content from your sources.vhd for a sources folder of your choice ( eg external vhd\sources )
 5. Extract a Master to labbuildr4 ( https://my.syncplicity.com/share/tera6jiehfvcrgi/2012R2FallUpdate )
