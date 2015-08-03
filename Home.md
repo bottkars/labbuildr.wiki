@@ -5,6 +5,7 @@ Find all important Information about labbuildr on the next Pages.
 labbuildr is a powershell Automation for Building VMware Workstation Based Test and Demo labs.
 Lab´s in labbuildr are called Scenario, and may use multiple VM´s to funfction.
 the base of each lab in labbuildr is the Domain Controller, referred as DCnode
+Virtual Machines in a Scenario are linked Clones of [Master](https://github.com/bottkars/labbuildr/wiki/Master) Virtual Machines, typically a late Version of Windows Server 2012R2
   
 
 <h2 id="Hardware Requirements">Hardware requirements</h2>
