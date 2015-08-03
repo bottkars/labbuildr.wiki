@@ -29,16 +29,17 @@ http://www.microsoft.com/en-us/download/details.aspx?id=30653
 
 1. Download labbuildr AND the vmxtoolkit from https://community.emc.com/blogs/bottk/2015/03/30/labbuildrbeta
 ( you may  have to unblock the files after download, Right click and select  unblock )
-2. Extract labbuildr to where you want ( eg x:\labbuildr4) ( or your labbuildr dir )
-3. Extract vmxtoolkit to that folder, eg x:\labbuildr4\vmxtoolkit ( or your labbuildr dir )
+2. Extract labbuildr to where you want ,eg x:\labbuildr4 ( avoid deep, Long Pathnames )
+3. Extract vmxtoolkit to that folder, eg x:\labbuildr4\vmxtoolkit. Folder Name must be vmxtoolkit
+
 4. If Upgrading, move content from your sources.vhd for a sources folder of your choice ( eg external vhd\sources )
 5. Extract a Master to labbuildr4 ( https://my.syncplicity.com/share/tera6jiehfvcrgi/2012R2FallUpdate )
 6. Open a powershell
-7. Cd to  labbuildr4
-8. Run profile.ps1
-9. Run build-lab -createshortcut
-10. Run build-lab.ps1 –update
-11. Run build-lab –dconly  –savedefaults –sourcedir –verbose
+7. Cd to labbuildr4
+8. Run _./profile.ps1_
+9. Run _./build-lab -createshortcut_ , this will create a Shortcut on your Desktop for next use
+10. Run _./build-lab.ps1 –update_
+11. Run _./build-lab –dconly  –savedefaults –sourcedir –verbose_
 12. At pause, ctrl-c.
 13. Examine your defaults.xml
 14. Run your desired build …
