@@ -1,26 +1,25 @@
-#abaout Labtools#
+#about Labtools#
 
 labtools atre some helpers that can be used to set lab-specific environment parameters to be used with [Solutionpacks](https://github.com/bottkars/labbuildr/wiki/SolutionPacks) and BuildLabs 
 
-<h2 id="enable-labfolders">enable-labfolders</h2>
+<h2 id="enable-LABfolders">enable-LABfolders</h2>
 <h2 id="Expand-LABZip">Expand-LABZip</h2>
-<h2 id="Get-labDefaults">Get-labdefaults</h2>
+<h2 id="Get-LABDefaults">Get-LABDefaults</h2>
 <h2 id="Get-LABFTPFile">Get-LABFTPFile</h2>
-<h2 id="get-LABHttpFile">get-LABHttpFile</h2>
-<h2 id="get-LABJava64">get-LABJava64</h2>
-<h2 id="get-labscenario">get-labscenario</h2>
-<h2 id="Get-labyesnoabort">Get-labyesnoabort</h2>
-<h2 id="new-labdefaults">new-labdefaults</h2>
-<h2 id="save-labdefaults">save-labdefaults</h2>
-<h2 id="Set-labBuilddomain">Set-labBuilddomain</h2>
-<h2 id="Set-labDefaultGateway">Set-labDefaultGateway</h2>
-<h2 id="Set-labDNS1">Set-labDNS1</h2>
-<h2 id="Set-labGateway">Set-labGateway</h2>
-
-Set-labNMM
-Set-labSources
-Set-labsubnet
-Set-labVMNET
-start-LABPC
-start-LABScenario
-stop-LABScenario
+<h2 id="Get-LABHttpFile">Get-LABHttpFile</h2>
+<h2 id="Get-LABJava64">Get-LABJava64</h2>
+<h2 id="Get-LABscenario">Get-LABscenario</h2>
+<h2 id="Get-LAByesnoabort">Get-LAByesnoabort</h2>
+<h2 id="New-LABdefaults">New-LABdefaults</h2>
+<h2 id="Save-LABdefaults">Save-LABdefaults</h2>
+<h2 id="Set-LABBuilddomain">Set-LABBuilddomain</h2>
+<h2 id="Set-LABDefaultGateway">Set-LABDefaultGateway</h2>
+<h2 id="Set-LABDNS1">Set-LABDNS1</h2>
+<h2 id="Set-LABGateway">Set-LABGateway</h2>
+<h2 id="Set-LABnmm">Set-LABnmm</h2>
+<h2 id="Set-LABSources">Set-LABSources</h2>
+<h2 id="Set-LABsubnet">Set-LABsubnet</h2>
+<h2 id="Set-LABvmnet">Set-LABvmnet</h2>
+<h2 id="Start-LABPC">Start-LABPC</h2>
+<h2 id="Start-LABScenario">Start-LABScenario</h2>
+<h2 id="Stop-LABScenario">Stop-LABScenario</h2>
