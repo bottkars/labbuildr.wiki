@@ -12,7 +12,7 @@ This is a labbuildr Function to expand Zip Files using Powershell and Windows Co
 This will list the Default Values of the Default.xml, used by [Build-Lab] and Scenarios
 an example 
 
-*** powershell
+```powershell
 PS F:\labbuildr_beta> Get-LABDefaults
 
 
