@@ -15,12 +15,12 @@ I use a Dedicated 1TB SSD´s Hosting Multiple Instances of labbuildr
 * **Memory**
 The amount of Memory fairly Depends on how Many VM´s you will run. You may Start with a 8GB Machine, but 16GB on your PC is highly recommended
 <h2 id="Software Requirements">Software requirements</h2>
-Make sure Powershell is 3 or greater and executionpolicy is unrestricted / bypass
-WIndows Management Framework4 with Powershell 4 ( Requires also .Net 4,5 )
+Make sure **Powershell is 3 or greater** and _executionpolicy is unrestricted / bypass_
+Windows Management Framework4 with Powershell 4 ( Requires also .Net 4,5 )
 http://www.microsoft.com/en-US/download/details.aspx?id=40855
 .Net 4.5
 http://www.microsoft.com/en-us/download/details.aspx?id=30653
-#Installation#
+**#Installation#**
 1. Download labbuildr AND the vmxtoolkit from https://community.emc.com/blogs/bottk/2015/03/30/labbuildrbeta
 ( you may  have to unblock the files after download, Right click and select  unblock )
 2. Extract labbuildr to where you want ( eg x:\labbuildr4) ( or your labbuildr dir )
