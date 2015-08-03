@@ -10,6 +10,31 @@ In those Cases, VMware Workstation Automatically Disables the Shared Folders
 This is a labbuildr Function to expand Zip Files using Powershell and Windows Copy Functions. Mostly used during automated Software Downloads
 <h2 id="Get-LABDefaults">Get-LABDefaults</h2>
 This will list the Default Values of the Default.xml, used by [Build-Lab] and Scenarios
+an example 
+
+*** powershell
+PS F:\labbuildr_beta> Get-LABDefaults
+
+
+Master           : 2012R2FallUpdate
+ScaleIOVer       : 1.32-402.1
+BuildDomain      : labbuildr
+MySubnet         : 192.168.2.0
+vmnet            : vmnet2
+DefaultGateway   : 192.168.2.4
+DNS1             : 192.168.2.10
+Gateway          : True
+AddressFamily    : IPv4
+IPV6Prefix       : FD00::
+IPv6PrefixLength : 8
+Sourcedir        : g:\Sources
+SQLVer           : SQL2014
+ex_cu            : cu9
+NMM_Ver          : nmm85.BR3
+NW_Ver           : nw85.BR3
+NMM              : True
+Masterpath       :
+
 <h2 id="Get-LABFTPFile">Get-LABFTPFile</h2>
 <h2 id="Get-LABHttpFile">Get-LABHttpFile</h2>
 <h2 id="Get-LABJava64">Get-LABJava64</h2>
