@@ -37,8 +37,20 @@ Masterpath       :
 ```  
 
 <h2 id="Get-LABFTPFile">Get-LABFTPFile</h2>
+Helper Program to Download Packages from ftp
+```Powershell
+Get-LABFTPFile -Source <Object> [-TarGet <Object>] [-UserName <Object>] [-Password <Object>] [-Defaultcredentials]
+```  
 <h2 id="Get-LABHttpFile">Get-LABHttpFile</h2>
+Helper Program to Download Packages from http where BiTs does not work
+```Powershell
+Get-LABHttpFile [-SourceURL] <Object> [-TarGetFile <Object>]  [<CommonParameters>]
+``` 
 <h2 id="Get-LABJava64">Get-LABJava64</h2>
+Helper Program to Download Latest 64-Bit java
+```Powershell
+Get-LABJava64 [-DownloadDir <Object>]  [<CommonParameters>]
+``` 
 <h2 id="Get-LABscenario">Get-LABscenario</h2>
 <h2 id="Get-LAByesnoabort">Get-LAByesnoabort</h2>
 <h2 id="New-LABdefaults">New-LABdefaults</h2>
