@@ -24,7 +24,7 @@ install-esxi.ps1
 
 install-hadoop.ps1
 
-install-isi.ps1
+<h2 id="install-isi.ps1">install-isi.ps1</h2>
 
 install-rdostack.ps1
 
