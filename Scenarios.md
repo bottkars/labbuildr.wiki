@@ -2,15 +2,15 @@ Labbuildr Scenarios allow to deploy a Set of  Machines for a given Scenario. Sce
 
 The following Scenarios can be deployed with labbuildr:
 
--DConly
--AlwaysOn
--Exchange2013
--Exchange2016
--SharePoint
--SQL
--NWserver
--Isilon
--Spaces( currently not updated )
--Panorama
--Blanknode
--SOFS( currently not updated )
+-DConly  
+-AlwaysOn  
+-Exchange2013  
+-Exchange2016  
+-SharePoint  
+-SQL  
+-NWserver  
+-Isilon  
+-Spaces( currently not updated )  
+-Panorama  
+-Blanknode  
+-SOFS( currently not updated )  
