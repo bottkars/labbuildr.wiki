@@ -24,10 +24,10 @@ Windows Management Framework4 with Powershell 4 ( Requires also .Net 4,5 )
 http://www.microsoft.com/en-US/download/details.aspx?id=40855
 .Net 4.5
 http://www.microsoft.com/en-us/download/details.aspx?id=30653
-**#Installation#**
+**#Installation#**  
+
 1. Download labbuildr AND the vmxtoolkit from https://community.emc.com/blogs/bottk/2015/03/30/labbuildrbeta
 ( you may  have to unblock the files after download, Right click and select  unblock )
-
 2. Extract labbuildr to where you want ( eg x:\labbuildr4) ( or your labbuildr dir )
 3. Extract vmxtoolkit to that folder, eg x:\labbuildr4\vmxtoolkit ( or your labbuildr dir )
 4. If Upgrading, move content from your sources.vhd for a sources folder of your choice ( eg external vhd\sources )
