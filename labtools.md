@@ -2,7 +2,7 @@
 
 labtools is a Set of helpers that can be used to set lab-specific environment parameters to be used with [Solutionpacks](https://github.com/bottkars/labbuildr/wiki/SolutionPacks) and BuildLabs 
 
-<h2 id="Enable-LABfolders">enable-LABfolders</h2>
+<h2 id="Enable-LABfolders">Enable-LABfolders</h2>
 This Command enables Shared Folders for all running VM´s.
 This might be use in Cases where the Folder/USB Drive containing Sources was diconnected and re-connected.
 In those Cases, VMware Workstation Automatically Disables the Shared Folders
