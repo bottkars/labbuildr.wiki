@@ -1,10 +1,15 @@
 #about Labtools#
 
-labtools atre some helpers that can be used to set lab-specific environment parameters to be used with [Solutionpacks](https://github.com/bottkars/labbuildr/wiki/SolutionPacks) and BuildLabs 
+labtools is a Set of helpers that can be used to set lab-specific environment parameters to be used with [Solutionpacks](https://github.com/bottkars/labbuildr/wiki/SolutionPacks) and BuildLabs 
 
 <h2 id="Enable-LABfolders">enable-LABfolders</h2>
+This Command enables Shared Folders for all running VM´s.
+This might be use in Cases where the Folder/USB Drive containing Sources was diconnected and re-connected.
+In those Cases, VMware Workstation Automatically Disables the Shared Folders
 <h2 id="Expand-LABZip">Expand-LABZip</h2>
+This is a labbuildr Function to expand Zip Files using Powershell and Windows Copy Functions. Mostly used during automated Software Downloads
 <h2 id="Get-LABDefaults">Get-LABDefaults</h2>
+This will list the Default Values of the Default.xml, used by [Build-Lab] and Scenarios
 <h2 id="Get-LABFTPFile">Get-LABFTPFile</h2>
 <h2 id="Get-LABHttpFile">Get-LABHttpFile</h2>
 <h2 id="Get-LABJava64">Get-LABJava64</h2>
