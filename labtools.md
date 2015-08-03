@@ -2,7 +2,7 @@
 
 labtools atre some helpers that can be used to set lab-specific environment parameters to be used with [Solutionpacks](https://github.com/bottkars/labbuildr/wiki/SolutionPacks) and BuildLabs 
 
-<h2 id="enable-LABfolders">enable-LABfolders</h2>
+<h2 id="Enable-LABfolders">enable-LABfolders</h2>
 <h2 id="Expand-LABZip">Expand-LABZip</h2>
 <h2 id="Get-LABDefaults">Get-LABDefaults</h2>
 <h2 id="Get-LABFTPFile">Get-LABFTPFile</h2>
