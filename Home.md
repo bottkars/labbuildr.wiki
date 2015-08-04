@@ -36,7 +36,7 @@ http://www.microsoft.com/en-us/download/details.aspx?id=30653
 ![Install Folder Location](https://github.com/bottkars/training/blob/master/blob/Install_folder.png)
 
 4. If Upgrading, move content from your sources.vhd for a sources folder of your choice ( eg external vhd\sources )
-5. Extract a [Master](https://github.com/bottkars/labbuildr/wiki/Master) to labbuildr4 ( https://my.syncplicity.com/share/tera6jiehfvcrgi/2012R2FallUpdate )
+5. Extract a [Master](https://github.com/bottkars/labbuildr/wiki/Master) to labbuildr4, recommended [2012R2fallUpdate]( https://my.syncplicity.com/share/tera6jiehfvcrgi/2012R2FallUpdate )
 6. Open a powershell
 7. Cd to labbuildr4
 8. Run _./profile.ps1_
