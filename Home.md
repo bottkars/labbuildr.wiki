@@ -21,10 +21,12 @@ The amount of Memory fairly Depends on how Many VM´s you will run. You may Star
 
 <h2 id="Software Requirements">Software requirements</h2>
 Make sure **Powershell is 3 or greater** and _executionpolicy is unrestricted / bypass_
-Windows Management Framework4 with Powershell 4 ( Requires also .Net 4,5 )
-http://www.microsoft.com/en-US/download/details.aspx?id=40855
-.Net 4.5
-http://www.microsoft.com/en-us/download/details.aspx?id=30653 
+```Powershell
+set-executionpolixcy -executionpolicy unrestricted
+```
+Windows Management Framework4 with Powershell 4 ( Requires also .Net 4.5 )  
+[WMF4](http://www.microsoft.com/en-US/download/details.aspx?id=40855)  
+[.Net 4.5}(http://www.microsoft.com/en-us/download/details.aspx?id=30653) 
  
 <h2 id="Installation">Installation</h2>
 
