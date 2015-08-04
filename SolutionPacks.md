@@ -6,23 +6,14 @@ see [Get-Labdefaults](https://github.com/bottkars/LABbuildr/wiki/LABtools#get-la
 
 Here is a list of available Solution Packs:
 
-install-ave
-
-install-ave.ps1
-
-install-centos4scaleio.ps1
-
-install-cloudarray.ps1
-
-install-coprhd.ps1
-
-install-ddve.ps1
-
-install-ecs.ps1
-
-install-esxi.ps1
-
-install-hadoop.ps1
+<h2 id="install-ave">install-ave</h2>
+<h2 id="install-centos4scaleio">install-centos4scaleio</h2>
+<h2 id="install-cloudarray">install-cloudarray</h2>
+<h2 id="install-coprhd">install-coprhd</h2>
+<h2 id="install-ddve">install-ddve</h2>
+<h2 id="install-ecs">install-ecs</h2>
+<h2 id="install-esxi">install-esxi</h2>
+<h2 id="install-hadoop">install-hadoop</h2>
 
 <h2 id="install-isi.ps1">install-isi</h2>
 Downloads and Installs EMC Isilon ONEFS Simulator 
@@ -59,13 +50,8 @@ Now all Nodes are Created as Linked Clones and Disks will be added to each node.
 
 Upon Finish, a Config Sheet for ISI Cluster Creation is displayed, incorporation default config
 
-install-rdostack.ps1
-
-install-scaleio.ps1
-
-install-scaleiosvm.ps1
-
-install-vipr.ps1
-
-install-vnx.ps1
-
+<h2 id="install-rdostack">install-rdostack</h2>
+<h2 id="install-scaleio">install-scaleio</h2>
+<h2 id="install-scaleiosvm">install-scaleiosvm</h2>
+<h2 id="install-vipr">install-vipr</h2>
+<h2 id="install-vnx">install-vnx</h2>
