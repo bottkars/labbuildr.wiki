@@ -40,7 +40,10 @@ Windows Management Framework4 with Powershell 4 ( Requires also .Net 4.5 )
 4. If Upgrading, move content from your sources.vhd for a sources folder of your choice ( eg external vhd\sources )
 5. Extract a [Master](https://github.com/bottkars/labbuildr/wiki/Master) to labbuildr4, recommended [2012R2fallUpdate]( https://my.syncplicity.com/share/tera6jiehfvcrgi/2012R2FallUpdate )
 6. Open a powershell
-7. Cd to labbuildr4
+7. Change to labbuildr4 Directory
+```Powershell
+Set-Location -Path E:\labbuildr4\
+```
 8. Run _./profile.ps1_
 9. Run _./build-lab -createshortcut_ , this will create a Shortcut on your Desktop for next use
 10. Run _./build-lab.ps1 –update_
