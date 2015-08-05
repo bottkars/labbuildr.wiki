@@ -1,24 +1,24 @@
 #about SolutionPacks#
-SOlution Packs are Standalone Builds of VM´s that may run with Labbuildr Labs, but do not require them.
+Solution Packs are Standalone Builds of VM´s that may run with Labbuildr Labs, but do not require them.
 They can leverage the DCnode and DNS infrastructure, but also can use your own Settings.
 By using the -Defaults Switch, Solution Packs will Point to the (LAB) Infrastructure described in Defaults.xml
 see [Get-Labdefaults](https://github.com/bottkars/LABbuildr/wiki/LABtools#get-labdefaults)  
 
 Here is a list of available Solution Packs:
 
-[install-ave.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks/#install-ave)  
-install-centos4scaleio.ps1
-install-cloudarray.ps1
-install-coprhd.ps1
-install-ddve.ps1
-install-ecs.ps1
-install-esxi.ps1
-install-hadoop.ps1
-install-isi.ps1
-install-rdostack.ps1
-install-scaleiosvm.ps1
-install-vipr.ps1
-install-vnx.ps1
+[install-ave.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-ave)  
+[install-centos4scaleio.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-centos4scaleio)  
+[install-cloudarray.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-cloudarray)  
+[install-coprhd.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-coprhd)  
+[install-ddve.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-ddve)  
+[install-ecs.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-ecs)  
+[install-esxi.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-esxi)  
+[install-hadoop.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-hadoop)  
+[install-isi.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-isi)  
+[install-rdostack.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-rdostack)  
+[install-scaleiosvm.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-scaleiosvm)  
+[install-vipr.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-vipr)  
+[install-vnx.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-vnx)  
 
 <h2 id="install-ave">install-ave</h2>
 <h2 id="install-centos4scaleio">install-centos4scaleio</h2>
