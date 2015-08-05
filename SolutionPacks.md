@@ -60,7 +60,8 @@ install-scaleiosvm.ps1
 ```
 This will try to Download/import ScaleIO for VMware Free and Frictionless  to a Source Directory and import it.
 If no -Sourcedir is given, the script will try to get the Sourcedir from the labbuildr defaults.xml.
-![SVM Import](https://github.com/bottkars/training/blob/master/blob/import_siosvm.png)
-
+![SVM Download](https://github.com/bottkars/training/blob/master/blob/import_siosvm.png)
+After Download has finished, the script will import/convert the OVA using the OVAtool int a VMware Workstation format, as a Master template into your VMXdir ( labbuildr directory )
+![SVM Import](https://github.com/bottkars/training/blob/master/blob/Import2_svm.png)
 <h2 id="install-vipr">install-vipr</h2>
 <h2 id="install-vnx">install-vnx</h2>
