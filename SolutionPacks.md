@@ -54,6 +54,7 @@ Upon Finish, a Config Sheet for ISI Cluster Creation is displayed, incorporation
 <h2 id="install-scaleiosvm">install-scaleiosvm</h2>
 Install-Scaleiosvm.ps1 Downloads, Imports and configures a ScaleIO "Grid" based on the ScaleIO SVM.
 It is a 2-Step Process.
+***Step1
 to download and import the ScaleIO SVM as a Vmware Woktstation 1x compatible Machine, simply run 
 ```Powershell
 install-scaleiosvm.ps1
@@ -64,6 +65,11 @@ If no -Sourcedir is given, the script will try to get the Sourcedir from the lab
 After Download has finished, the script will import/convert the OVA using the OVAtool int a VMware Workstation format, as a Master template into your VMXdir ( labbuildr directory )
 ![SVM Import](https://github.com/bottkars/training/blob/master/blob/Import2_svm.png)
 once finished, you have to run the script again:
+***Step2
+simply run
+```Powershell
+.\install-scaleiosvm.ps1 -Defaults -configure
+``` 
 
 - Specify -defaults to use labbuildr default Parameters for IP Configs
 - Specify -Configure to have the MDM Configured automatically
