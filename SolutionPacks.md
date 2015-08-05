@@ -79,7 +79,7 @@ If no -Sourcedir is given, the script will try to get the Sourcedir from the lab
 After Download has finished, the script will import/convert the OVA using the OVAtool int a VMware Workstation format, as a Master template into your VMXdir ( labbuildr directory )
 ![SVM Import](https://github.com/bottkars/training/blob/master/blob/Import2_svm.png)
 once finished, you have to run the script again:
-###Step2### 
+###Step2###
 simply run
 ```Powershell
 .\install-scaleiosvm.ps1 -Defaults -configure
