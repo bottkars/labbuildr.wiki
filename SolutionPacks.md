@@ -63,5 +63,19 @@ If no -Sourcedir is given, the script will try to get the Sourcedir from the lab
 ![SVM Download](https://github.com/bottkars/training/blob/master/blob/import_siosvm.png)
 After Download has finished, the script will import/convert the OVA using the OVAtool int a VMware Workstation format, as a Master template into your VMXdir ( labbuildr directory )
 ![SVM Import](https://github.com/bottkars/training/blob/master/blob/Import2_svm.png)
+once finished, you have to run the script again:
+
+- Specify -defaults to use labbuildr default Parameters for IP Configs
+- Specify -Configure to have the MDM Configured automatically
+A ScaleIO Environment with 3 Hosts is then build an configured.
+
+Optionally, you can secify -singlemdm if your host has less than 12GB Memory
+Optionally, you can Specify a Number of drives per VM with -disks
+Under rare occasions, some of the MDM Commands might fail.
+The Install method i am using has a Retry Feature for each Bash Command i am sending. If a Command fails, the user can  retry yes/no or abort. 
+All Commands during install and Configure are logged on the nodes under /tmp/install_sio.log and /tmp/configure_sio.log
+
+![SIO_LOG](https://github.com/bottkars/training/blob/master/blob/SIO_Configure_log.png)
+
 <h2 id="install-vipr">install-vipr</h2>
 <h2 id="install-vnx">install-vnx</h2>
