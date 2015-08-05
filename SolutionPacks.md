@@ -98,5 +98,8 @@ install_sio.log:
 ![SIO_INSTALL_LOG](https://github.com/bottkars/training/blob/master/blob/SIO_install.log.png)
 configure_so.log:
 ![SIO_LOG](https://github.com/bottkars/training/blob/master/blob/SIO_Configure_log.png) 
+
+After Successfull configuration, you may want to point your ScaleIO Gui to 192.168.2.191 ( ip address may vary based on your config )
+![ScaleIO_UI](https://github.com/bottkars/training/blob/master/blob/ScaleIO_UI.png)
 <h2 id="install-vipr">install-vipr</h2>
 <h2 id="install-vnx">install-vnx</h2>
