@@ -88,6 +88,7 @@ simply run
 - Specify -defaults to use labbuildr default Parameters for IP Configs
 - Specify -Configure to have the MDM Configured automatically
 A ScaleIO Environment with 3 Hosts is then build an configured.
+![install_sio](https://github.com/bottkars/training/blob/master/blob/Install_siosvm.png)
 
 Optionally, you can secify -singlemdm if your host has less than 12GB Memory
 Optionally, you can Specify a Number of drives per VM with -disks
