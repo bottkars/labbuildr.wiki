@@ -80,8 +80,9 @@ Optionally, you can Specify a Number of drives per VM with -disks
 Under rare occasions, some of the MDM Commands might fail.
 The Install method i am using has a Retry Feature for each Bash Command i am sending. If a Command fails, the user can  retry yes/no or abort. 
 All Commands during install and Configure are logged on the nodes under /tmp/install_sio.log and /tmp/configure_sio.log
-
+install_sio.log:
+![SIO_INSTALL_LOG](https://github.com/bottkars/training/blob/master/blob/SIO_install.log.png)
 ![SIO_LOG](https://github.com/bottkars/training/blob/master/blob/SIO_Configure_log.png)
-
+configure_so.log:
 <h2 id="install-vipr">install-vipr</h2>
 <h2 id="install-vnx">install-vnx</h2>
