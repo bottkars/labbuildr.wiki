@@ -68,7 +68,7 @@ Upon Finish, a Config Sheet for ISI Cluster Creation is displayed, incorporation
 <h2 id="install-scaleiosvm">install-scaleiosvm</h2>
 Install-Scaleiosvm.ps1 Downloads, Imports and configures a ScaleIO "Grid" based on the ScaleIO SVM.
 It is a 2-Step Process.
-***Step1
+###Step1###
 to download and import the ScaleIO SVM as a Vmware Woktstation 1x compatible Machine, simply run 
 ```Powershell
 install-scaleiosvm.ps1
@@ -79,7 +79,7 @@ If no -Sourcedir is given, the script will try to get the Sourcedir from the lab
 After Download has finished, the script will import/convert the OVA using the OVAtool int a VMware Workstation format, as a Master template into your VMXdir ( labbuildr directory )
 ![SVM Import](https://github.com/bottkars/training/blob/master/blob/Import2_svm.png)
 once finished, you have to run the script again:
-***Step2
+###Step2### 
 simply run
 ```Powershell
 .\install-scaleiosvm.ps1 -Defaults -configure
@@ -93,7 +93,7 @@ Optionally, you can secify -singlemdm if your host has less than 12GB Memory
 Optionally, you can Specify a Number of drives per VM with -disks
 Under rare occasions, some of the MDM Commands might fail.
 The Install method i am using has a Retry Feature for each Bash Command i am sending. If a Command fails, the user can  retry yes/no or abort. 
-All Commands during install and Configure are logged on the nodes under /tmp/install_sio.log and /tmp/configure_sio.log
+All Commands during install and Configure are logged on the nodes under /tmp/install_sio.log and /tmp/configure_sio.log   
 install_sio.log:
 ![SIO_INSTALL_LOG](https://github.com/bottkars/training/blob/master/blob/SIO_install.log.png)
 configure_so.log:
