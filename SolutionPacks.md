@@ -78,6 +78,13 @@ If no -Sourcedir is given, the script will try to get the Sourcedir from the lab
 ![SVM Download](https://github.com/bottkars/training/blob/master/blob/import_siosvm.png)
 After Download has finished, the script will import/convert the OVA using the OVAtool int a VMware Workstation format, as a Master template into your VMXdir ( labbuildr directory )
 ![SVM Import](https://github.com/bottkars/training/blob/master/blob/Import2_svm.png)
+If, for any reason, you want to check for new Vesrions of ScaleIO, you may want to try 
+```Powershell
+.\install-scaleiosvm.ps1 -forcedownload
+``` 
+The Downloader will ask you on any Package to re-download ( Hint: only load the Windows one first to see what Version is in :-) )
+![force_download](https://github.com/bottkars/training/blob/master/blob/SIO_Forcedownload.png)
+
 once finished, you have to run the script again:
 ###Step2###
 simply run
