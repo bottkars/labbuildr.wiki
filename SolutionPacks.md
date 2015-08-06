@@ -42,13 +42,15 @@ To start the install , simply type
 The System fisrt checks if the license.xml is available in the sourcedir. If nor Present, it will download the zip Package from the EMC Website.
 ![ECS Download](https://github.com/bottkars/training/blob/master/blob/ecs_download.png)
 After Extrating to d:\sources, the installer will continue.
-Once the ECS VM has booted and Linux is up and running, the preparation Phase starts to Customise the CentOS Master for ECS. This might take a while, and the Progress is logged in the VM in /tmp
+Once the ECS VM has booted and Linux is up and running, the preparation Phase starts to Customise the CentOS Master for ECS. This might take a while, and the Progress is logged in the VM in /tmp/1_prepare.log
+
+The Powershell Window opts out each command, and asks you for retry on failures.
 ![ecs_preinstall](https://github.com/bottkars/training/blob/master/blob/ecs_preinstall.png)
 You might open putty and Monitor the Progress:
 
 ![ecs_pre_log](https://github.com/bottkars/training/blob/master/blob/ecs_pre_log.png).
 Once the preinstallation has finished, the Installer continues with the ECS Step 1 Install, tha Downloads and configures the Docker Container.
-This step can be monitored as well in /tmp/ecs  
+This step can be monitored as well in /tmp/ecsinst_step1.log 
 ![ecs_prepare_docker](https://github.com/bottkars/training/blob/master/blob/ecs_prepare_docker.png)
 
 The Installation may take a few Moment and then brings up a Docker Container.
@@ -69,17 +71,8 @@ A Default Configuration set aligned with labbuildr naming will Create a VDC and 
 The Process migh take up to 45 Minutes, so stay calm and relax
 
 ![ecs_step2](https://github.com/bottkars/training/blob/master/blob/ecs_step2.png)
- 
-
-
-
-
-
-
-
-
-
-
+This step can be monitored as well in /tmp/ecsinst_step2.log 
+![ecs_step2_log](https://github.com/bottkars/training/blob/master/blob/ecs_step2_log.png)  
 
 <h2 id="install-esxi">install-esxi</h2>
 <h2 id="install-hadoop">install-hadoop</h2>
