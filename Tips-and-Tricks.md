@@ -29,3 +29,20 @@ If you do not want to have "long" boottime, you also can suspend a machine:
 ```Powershell
  get-vmx ECSNode1 | suspend-vmx
 ```
+
+If you want to query for multiple Machines, just use Wildcards or use only a Prefix
+The |ft means format-table and does output formatting:
+
+```Powershell
+get-vmx AAGNODE | ft
+```
+However, if you want, for example, stop the machines in a descending ortder, you might want to use powershell sort-object:
+
+```Powershell
+get-vmx AAGNODE | Sort-Object -Descending | stop-vmx
+```
+The other start, suspend, remove commands a similar.
+However, to start you may want to use the standard sort-order, so do not pass an argument:
+```Powershell
+get-vmx AAGNODE | Sort-Object | start-vmx
+```
