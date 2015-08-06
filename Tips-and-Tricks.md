@@ -16,5 +16,8 @@ to stop the above machine, simply do
 ```
 To Start the Virtual machine, simply type
 ```Powershell
- get-vmx ECSNode1 | stop-vmx start-vmx
+ get-vmx ECSNode1 | start-vmx
 ```
+
+to remove a vm, use
+ get-vmx  -VMXName ECSNode1 | remove-vmx
