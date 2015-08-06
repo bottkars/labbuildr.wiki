@@ -26,8 +26,12 @@ Here is a list of available Solution Packs:
 <h2 id="install-coprhd">install-coprhd</h2>
 <h2 id="install-ddve">install-ddve</h2>
 <h2 id="install-ecs">install-ecs</h2>
-Install-ecs.ps1 installs an emc Community Edition single node onto your VMware Workstation.  
-To start the install , simply type
+Install-ecs.ps1 installs an emc Community Edition single node onto your VMware Workstation.
+###requirements
+* Memory:
+* ECS Single node requires 30GB Memory, but we can downsize to 20GB.So make sure your System meets these requirements
+* OS: Centos7 is required, so pleas download my Centos7 Master from [masters]   
+To start the install , simply type   
 ```Powershell
 .\install-ecs.ps1  -Defaults -FullClone -Update
 ``` 
@@ -40,11 +44,11 @@ You might open putty and Monitor the Progress:
 
 ![ecs_pre_log](https://github.com/bottkars/training/blob/master/blob/ecs_pre_log.png).
 Once the preinstallation has finished, the Installer continues with the ECS Step 1 Install, tha Downloads and configures the Docker Container.
-This step can be monitored as well in /tmp/ecs
+This step can be monitored as well in /tmp/ecs  
 ![ecs_prepare_docker](https://github.com/bottkars/training/blob/master/blob/ecs_prepare_docker.png)
 
 The Installation may take a few Moment and then brings up a Docker Container.
-The First boot of the ECS Container may take up t 5 Minutes, and the installer pauses for you to upload the licensefile t the ECS Appliance
+The First boot of the ECS Container may take up t0 5 Minutes, and the installer pauses for you to upload the licensefile t the ECS Appliance
 ![ecs_warning_step2](https://github.com/bottkars/training/blob/master/blob/ecs_warning_step2.png)
 
 To upload the License, login to the ECS Appliance as written in the above Output using root:ChangeMe
@@ -55,6 +59,10 @@ Go to Settings -->Licensing to uplod the License file from the Sourcedirectory
 Your ECS should now be fully licensed
 
 ![ecs_licensed](https://github.com/bottkars/training/blob/master/blob/ecs_licensed.png)
+
+You may now Continue with Step 2 ( or hit Ctrl-C to Configure ECS from the Userinterface )
+A Default Configuration set aligned with labbuildr naming will Create a VDC and Storage Ressources.
+The Process migh take up to 45 Minutes, so stay calm and relax
 
  
 
