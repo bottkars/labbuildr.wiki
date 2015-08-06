@@ -1,8 +1,9 @@
-Here is a list of Usefull commands / utils and  Tips and Tricks
+Here is a list of Usefull [commands](https://github.com/bottkars/labbuildr/wiki/Tips-and-Tricks#commands) / [utils](https://github.com/bottkars/labbuildr/wiki/Tips-and-Tricks#utils) and  [Tips and Tricks](https://github.com/bottkars/labbuildr/wiki/Tips-and-Tricks#tips)
 
 Always start the Labbuildr Environment from Powershell.
 The Desktop Shortcut will automatically run the required profile.ps1
 
+<h2 id="commands">commands</h2>
 The "Mother" of all commands is get-vmx
 get vmx gives you the basic info on a Virtual Machine, and accepts a Path to a VM or the VMname
 The default Parameter is VMXname
@@ -46,3 +47,6 @@ However, to start you may want to use the standard sort-order, so do not pass an
 ```Powershell
 get-vmx AAGNODE | Sort-Object | start-vmx
 ```
+
+<h2 id="utils">utils</h2>
+<h2 id="tips">tips</h2>
