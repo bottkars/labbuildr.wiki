@@ -54,7 +54,7 @@ Once the ECS VM has booted and Linux is up and running, the preparation phase st
 The Powershell window opts out each command, and asks you for retry on failures.
 ![ecs_preinstall](https://github.com/bottkars/training/blob/master/blob/ecs_preinstall.png)
 
-You might open putty and Monitor the Progress:
+You might open putty and monitor the Progress:
 
 ![ecs_pre_log](https://github.com/bottkars/training/blob/master/blob/ecs_pre_log.png).
 
