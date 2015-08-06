@@ -26,7 +26,7 @@ Here is a list of available Solution Packs:
 <h2 id="install-coprhd">install-coprhd</h2>
 <h2 id="install-ddve">install-ddve</h2>
 <h2 id="install-ecs">install-ecs</h2>
-Install-ecs.ps1 installs an emc Community Edition single node onto your VMware Workstation.
+Install-ecs.ps1 installs an EMC Elastic Cloud Storage Community Edition single node onto your VMware Workstation.
 ###requirements
 * Memory: ECS Single node is a heavy Hit on Memory and requires 30GB, but we can downsize to 20GB.So make sure your System meets these requirements
 * OS: Centos7 is required, so pleas download my Centos7 Master from [master](https://github.com/bottkars/labbuildr/wiki/Master)
