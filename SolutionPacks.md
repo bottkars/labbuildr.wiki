@@ -31,7 +31,9 @@ Install-ecs.ps1 installs an EMC Elastic Cloud Storage Community Edition single n
 * Memory: ECS Single node is a heavy Hit on Memory and requires 30GB, but we can downsize to 20GB.So make sure your System meets these requirements
 * OS: Centos7 is required, so please download my Centos7 Master from [master](https://github.com/bottkars/labbuildr/wiki/Master)
 * Networking: You will need an Internet Connection, so make sure a gateway is in place ( nwserver or openwrt/ipcop or whatever you wish )
+
 ###Install Options 
+
 install-ecs supports labbuuildr Defaults file with -Defaults
 
 -fullclone creates a full clone instead of a linked, if you want to transfer the vm to another System
