@@ -68,6 +68,7 @@ You may now Continue with Step 2 ( or hit Ctrl-C to Configure ECS from the Useri
 A Default Configuration set aligned with labbuildr naming will Create a VDC and Storage Ressources.
 The Process migh take up to 45 Minutes, so stay calm and relax
 
+![ecs_step2](https://github.com/bottkars/training/blob/master/blob/ecs_step2.png)
  
 
 
