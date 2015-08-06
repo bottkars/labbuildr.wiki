@@ -58,7 +58,7 @@ You might open putty and Monitor the Progress:
 
 ![ecs_pre_log](https://github.com/bottkars/training/blob/master/blob/ecs_pre_log.png).
 
-Once the preinstallation has finished, the installer continues with the ECS step 1 install, the Downloads and configures the Docker container.
+Once the preinstallation has finished, the installer continues with the ECS step 1 install, then downloads and configures the Docker container.
 This step can be monitored as well in /tmp/ecsinst_step1.log 
 ![ecs_prepare_docker](https://github.com/bottkars/training/blob/master/blob/ecs_prepare_docker.png)
 
@@ -78,7 +78,7 @@ Your ECS should now be fully licensed
 
 You may now continue with Step 2 ( or hit Ctrl-C to configure ECS from the user interface )
 
-A default configuration set aligned with labbuildr naming will create a VDC and Storage Ressources.
+A default configuration set aligned with labbuildr naming will create a VDC and storage resources.
 The process might take up to **45 Minutes**, so stay calm and relax
 
 ![ecs_step2](https://github.com/bottkars/training/blob/master/blob/ecs_step2.png)
