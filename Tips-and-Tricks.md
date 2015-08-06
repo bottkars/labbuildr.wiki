@@ -1,4 +1,4 @@
-Here is a list of Usefull commands / Tips and Tricks
+Here is a list of Usefull commands / utils and  Tips and Tricks
 
 Always start the Labbuildr Environment from Powershell.
 The Desktop Shortcut will automatically run the required profile.ps1
@@ -36,7 +36,7 @@ The |ft means format-table and does output formatting:
 ```Powershell
 get-vmx AAGNODE | ft
 ```
-However, if you want, for example, stop the machines in a descending ortder, you might want to use powershell sort-object:
+However, if you want, for example, stop the machines in a descending order, you might want to use powershell sort-object:
 
 ```Powershell
 get-vmx AAGNODE | Sort-Object -Descending | stop-vmx
