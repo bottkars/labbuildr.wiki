@@ -29,26 +29,33 @@ Here is a list of available Solution Packs:
 Install-ecs.ps1 installs an EMC Elastic Cloud Storage Community Edition single node onto your VMware Workstation.
 ###requirements
 * Memory: ECS Single node is a heavy Hit on Memory and requires 30GB, but we can downsize to 20GB.So make sure your System meets these requirements
-* OS: Centos7 is required, so pleas download my Centos7 Master from [master](https://github.com/bottkars/labbuildr/wiki/Master)
-* Networking: You will need an Internet Connection, so make sure a Gateway is in Place ( nwserver or openwrt/ipcop or whatever you wish )
+* OS: Centos7 is required, so please download my Centos7 Master from [master](https://github.com/bottkars/labbuildr/wiki/Master)
+* Networking: You will need an Internet Connection, so make sure a gateway is in place ( nwserver or openwrt/ipcop or whatever you wish )
 ###Install Options 
 install-ecs supports labbuuildr Defaults file with -Defaults
+
 -fullclone creates a full clone instead of a linked, if you want to transfer the vm to another System
+
 -update runs a package update of installed Packages for CentOS during install  
+
 To start the install , simply type   
 ```Powershell
 .\install-ecs.ps1  -Defaults -FullClone -Update
 ``` 
-The System fisrt checks if the license.xml is available in the sourcedir. If nor Present, it will download the zip Package from the EMC Website.
+The System first checks if the license.xml is available in the sourcedir. If not present, it will download the zip Package from the EMC Website.
+
 ![ECS Download](https://github.com/bottkars/training/blob/master/blob/ecs_download.png)
-After Extrating to d:\sources, the installer will continue.
-Once the ECS VM has booted and Linux is up and running, the preparation Phase starts to Customise the CentOS Master for ECS. This might take a while, and the Progress is logged in the VM in /tmp/1_prepare.log
+
+After extracting to d:\sources, the installer will continue.
+Once the ECS VM has booted and Linux is up and running, the preparation phase starts to customize the CentOS Master for ECS. This might take a while, and the progress is logged in the VM in /tmp/1_prepare.log
 
 The Powershell Window opts out each command, and asks you for retry on failures.
 ![ecs_preinstall](https://github.com/bottkars/training/blob/master/blob/ecs_preinstall.png)
+
 You might open putty and Monitor the Progress:
 
 ![ecs_pre_log](https://github.com/bottkars/training/blob/master/blob/ecs_pre_log.png).
+
 Once the preinstallation has finished, the Installer continues with the ECS Step 1 Install, tha Downloads and configures the Docker Container.
 This step can be monitored as well in /tmp/ecsinst_step1.log 
 ![ecs_prepare_docker](https://github.com/bottkars/training/blob/master/blob/ecs_prepare_docker.png)
@@ -59,6 +66,7 @@ The First boot of the ECS Container may take up t0 5 Minutes, and the installer 
 
 To upload the License, login to the ECS Appliance as written in the above Output using root:ChangeMe
 ![ecs_login](https://github.com/bottkars/training/blob/master/blob/ecs_login.png)
+
 Go to Settings -->Licensing to uplod the License file from the Sourcedirectory
 ![ecs_license](https://github.com/bottkars/training/blob/master/blob/ecs_license.png)
 
@@ -67,8 +75,9 @@ Your ECS should now be fully licensed
 ![ecs_licensed](https://github.com/bottkars/training/blob/master/blob/ecs_licensed.png)
 
 You may now Continue with Step 2 ( or hit Ctrl-C to Configure ECS from the Userinterface )
-A Default Configuration set aligned with labbuildr naming will Create a VDC and Storage Ressources.
-The Process migh take up to 45 Minutes, so stay calm and relax
+
+A default configuration set aligned with labbuildr naming will create a VDC and Storage Ressources.
+The Process migh take up to **45 Minutes**, so stay calm and relax
 
 ![ecs_step2](https://github.com/bottkars/training/blob/master/blob/ecs_step2.png)
 This step can be monitored as well in /tmp/ecsinst_step2.log 
