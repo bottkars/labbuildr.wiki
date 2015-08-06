@@ -20,4 +20,12 @@ To Start the Virtual machine, simply type
 ```
 
 to remove a vm, use
- get-vmx  -VMXName ECSNode1 | remove-vmx
+```Powershell
+ get-vmx ECSNode1 | remove-vmx
+```
+
+If you do not want to have "long" boottime, you also can suspend a machine:
+
+```Powershell
+ get-vmx ECSNode1 | suspend-vmx
+```
