@@ -1,7 +1,7 @@
 #about SolutionPacks#
-Solution Packs are Standalone Builds of VM´s that may run with Labbuildr Labs, but do not require them.
+Solution Packs are standalone builds of VM´s that may run with Labbuildr labs, but do not require them.
 They can leverage the DCnode and DNS infrastructure, but also can use your own Settings.
-By using the -Defaults Switch, Solution Packs will Point to the (LAB) Infrastructure described in Defaults.xml
+By using the -Defaults Switch, Solution Packs will Point to the (LAB) infrastructure described in Defaults.xml
 see [Get-Labdefaults](https://github.com/bottkars/LABbuildr/wiki/LABtools#get-labdefaults)  
 
 Here is a list of available Solution Packs:
@@ -36,48 +36,48 @@ install-ecs supports labbuuildr Defaults file with -Defaults
 
 -fullclone creates a full clone instead of a linked, if you want to transfer the vm to another System
 
--update runs a package update of installed Packages for CentOS during install  
+-update runs a package update of installed packages for CentOS during install  
 
 To start the install , simply type   
 ```Powershell
 .\install-ecs.ps1  -Defaults -FullClone -Update
 ``` 
-The System first checks if the license.xml is available in the sourcedir. If not present, it will download the zip Package from the EMC Website.
+The system first checks if the license.xml is available in the sourcedir. If not present, it will download the zip package from the EMC Website.
 
 ![ECS Download](https://github.com/bottkars/training/blob/master/blob/ecs_download.png)
 
 After extracting to d:\sources, the installer will continue.
 Once the ECS VM has booted and Linux is up and running, the preparation phase starts to customize the CentOS Master for ECS. This might take a while, and the progress is logged in the VM in /tmp/1_prepare.log
 
-The Powershell Window opts out each command, and asks you for retry on failures.
+The Powershell window opts out each command, and asks you for retry on failures.
 ![ecs_preinstall](https://github.com/bottkars/training/blob/master/blob/ecs_preinstall.png)
 
 You might open putty and Monitor the Progress:
 
 ![ecs_pre_log](https://github.com/bottkars/training/blob/master/blob/ecs_pre_log.png).
 
-Once the preinstallation has finished, the Installer continues with the ECS Step 1 Install, tha Downloads and configures the Docker Container.
+Once the preinstallation has finished, the installer continues with the ECS step 1 install, the Downloads and configures the Docker container.
 This step can be monitored as well in /tmp/ecsinst_step1.log 
 ![ecs_prepare_docker](https://github.com/bottkars/training/blob/master/blob/ecs_prepare_docker.png)
 
-The Installation may take a few Moment and then brings up a Docker Container.
-The First boot of the ECS Container may take up t0 5 Minutes, and the installer pauses for you to upload the licensefile t the ECS Appliance
+The installation may take a few moments and then brings up a Docker container.
+The first boot of the ECS Container may take up to 5 Minutes, and the installer pauses for you to upload the license file of the ECS Appliance
 ![ecs_warning_step2](https://github.com/bottkars/training/blob/master/blob/ecs_warning_step2.png)
 
-To upload the License, login to the ECS Appliance as written in the above Output using root:ChangeMe
+To upload the license, login to the ECS Appliance as written in the above output using **root:ChangeMe**
 ![ecs_login](https://github.com/bottkars/training/blob/master/blob/ecs_login.png)
 
-Go to Settings -->Licensing to uplod the License file from the Sourcedirectory
+Go to Settings -->Licensing to uplod the license file from the source directory
 ![ecs_license](https://github.com/bottkars/training/blob/master/blob/ecs_license.png)
 
 Your ECS should now be fully licensed
 
 ![ecs_licensed](https://github.com/bottkars/training/blob/master/blob/ecs_licensed.png)
 
-You may now Continue with Step 2 ( or hit Ctrl-C to Configure ECS from the Userinterface )
+You may now continue with Step 2 ( or hit Ctrl-C to configure ECS from the user interface )
 
 A default configuration set aligned with labbuildr naming will create a VDC and Storage Ressources.
-The Process migh take up to **45 Minutes**, so stay calm and relax
+The process might take up to **45 Minutes**, so stay calm and relax
 
 ![ecs_step2](https://github.com/bottkars/training/blob/master/blob/ecs_step2.png)
 This step can be monitored as well in /tmp/ecsinst_step2.log 
