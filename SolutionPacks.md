@@ -1,4 +1,4 @@
-#about SolutionPacks#
+﻿#about SolutionPacks#
 Solution Packs are standalone builds of VM´s that may run with Labbuildr labs, but do not require them.
 They can leverage the DCnode and DNS infrastructure, but also can use your own Settings.
 By using the -Defaults Switch, Solution Packs will Point to the (LAB) infrastructure described in Defaults.xml
@@ -194,6 +194,8 @@ if the -configue / -configurevdm switch is passed, the network for eth0 and eth1
 ![vnx_configure](https://github.com/bottkars/training/blob/master/blob/vnx_configure.png)
 if the -configurevdm switch is passed, a VDM is created and joined to the labbuildr domain _builddomain_
 ![vnx_configurevdm](https://github.com/bottkars/training/blob/master/blob/vnx_configurevdm.png)
+the Domain Joined VDM can be viewed from Active Directory Users and Computers MMC:
+![vnx_ad](https://github.com/bottkars/training/blob/master/blob/vnx_ad.png)
 
 
 
