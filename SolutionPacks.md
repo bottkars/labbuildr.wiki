@@ -187,6 +187,13 @@ run
 ``` 
 if no master is found, the OVA Import is started
 ![import_vnx](https://github.com/bottkars/training/blob/master/blob/import_vnx.png)
+once the master is built and set to template mode, the new vnx vm gets deployed.
+upon system boot, the installer waits for all required daemons to start up.
+![vnx_daemons](https://github.com/bottkars/training/blob/master/blob/vnx_daemons.png)
+if the -configue / -configurevdm switch is passed, the network for eth0 and eth1 is configured according labbuildr defaults
+![vnx_configure](https://github.com/bottkars/training/blob/master/blob/vnx_configure.png)
+if the -configurevdm switch is passed, a VDM is created and joined to the labbuildr domain _builddomain_
+![vnx_configurevdm](https://github.com/bottkars/training/blob/master/blob/vnx_configurevdm.png)
 
 
 
