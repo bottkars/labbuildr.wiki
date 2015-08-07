@@ -180,6 +180,14 @@ once finished, review and confirm:
 
 Then join the remaining nodes to the cluster.** always wait for a join to be finished before joining he next node !**
 ![isi_join](https://github.com/bottkars/training/blob/master/blob/isi_join.png)
+to verify smartconnect and nodes, login on node1 and do a 
+```Bash
+ping -c 1 onefs
+``` 
+3 times.
+Each time another node should respond !
+![isi_ping](https://github.com/bottkars/training/blob/master/blob/isi_ping.png)   
+   
 
 <h2 id="install-rdostack">install-rdostack</h2>
 <h2 id="install-scaleiosvm">install-scaleiosvm</h2>
