@@ -132,7 +132,9 @@ This step can be monitored as well in /tmp/ecsinst_step2.log
 <h2 id="install-hadoop">install-hadoop</h2>
 
 <h2 id="install-isi.ps1">install-isi</h2>
-Downloads and Installs EMC Isilon ONEFS Simulator 
+### about
+install-isi automates the download and install of EMC Isilon ONEFS Simulator Clusters
+### syntax 
 ```Powershell
 NAME
     F:\labbuildr_beta\install-isi.ps1
@@ -164,7 +166,18 @@ After extraction, boot, nvram and config files are copied. The config file is al
 After Tweaking, a Base Template Snap will be created.
 Now all Nodes are Created as Linked Clones and Disks will be added to each node.
 
-Upon Finish, a Config Sheet for ISI Cluster Creation is displayed, incorporation default config
+Upon Finish, a configuration worksheet  for the Isilon Cluster creationn is displayed
+
+![isi_tab](https://github.com/bottkars/training/blob/master/blob/isi_tab.png)   
+go to all nodes an type yes to format the drives: 
+![isi_fmt](https://github.com/bottkars/training/blob/master/blob/isi_fmt.png)
+
+go to the first node and follow the wizard to change passwords
+make sure not to enable support iq !
+![isi_pass](https://github.com/bottkars/training/blob/master/blob/isi_pass.png)
+next, follow the wizard and enter the information from the worksheet into the wizard
+once finished, review and confirm:
+![isi_config](https://github.com/bottkars/training/blob/master/blob/isi_config.png)
 
 <h2 id="install-rdostack">install-rdostack</h2>
 <h2 id="install-scaleiosvm">install-scaleiosvm</h2>
