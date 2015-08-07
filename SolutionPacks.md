@@ -154,7 +154,6 @@ SYNTAX
 run install-isi.ps1 -defaults -nodes 3
 
 here is a Verbose Output of the above Run:
-
 ![](https://github.com/bottkars/training/blob/master/blob/install_isi1.png)
 
 How dos it work:
@@ -178,6 +177,9 @@ make sure not to enable support iq !
 next, follow the wizard and enter the information from the worksheet into the wizard
 once finished, review and confirm:
 ![isi_config](https://github.com/bottkars/training/blob/master/blob/isi_config.png)
+
+Then join the remaining nodes to the cluster.** always wait for a join to be finished before joining he next node !**
+![isi_join](https://github.com/bottkars/training/blob/master/blob/isi_join.png)
 
 <h2 id="install-rdostack">install-rdostack</h2>
 <h2 id="install-scaleiosvm">install-scaleiosvm</h2>
