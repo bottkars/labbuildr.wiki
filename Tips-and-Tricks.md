@@ -50,3 +50,13 @@ get-vmx AAGNODE | Sort-Object | start-vmx
 
 <h2 id="utils">utils</h2>
 <h2 id="tips">tips</h2>
+###passwords
+typically, passwords are stored in the annotation of a vm. the function i use is called set-vmxannotation
+
+![labbuildr_annotation](https://github.com/bottkars/training/blob/master/blob/labbuildr_annotation.png)
+the function for it is:
+```Powershell
+SYNTAX
+    Set-VMXAnnotation -config <Object> -Line1 <Object> [-VMXName <Object>] [-Line2 <Object>] [-Line3 <Object>] [-Line4 <Object>]
+    [-Line5 <Object>] [-builddate]  [<CommonParameters>]
+``` 
