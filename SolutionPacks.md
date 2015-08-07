@@ -48,9 +48,25 @@ simply apply the message for inst_pre.sh with yes/return
 
 you can also monitor this step by going into the console/ ssh into .245 and do a 
 ```bash
-tail -f /tmp/inst_pre.sh
+tail -f /tmp/inst_pre.sh.log
 ```
- 
+![tail_pre](https://github.com/bottkars/training/blob/master/blob/tail_pre.png). 
+the next step is the compilation of the nginx webserver.
+this should run without any issues.  
+a log is written to _/tmp/build_nginx.sh.log_ 
+the main compilation starts now for the build of the storageos rpm. depending on your internet connection, it may take a wile and may not work from corporate vpn´s (we are accessing blobs on amazon / azure )  
+a detailed log is written to _/tmp/build_coprhd.sh.log_  
+if everything runs fine, the final rpm located in _/root/coprhd-controller/build/RPMS/x86_64/_ will be installed automatically.  
+Storageos starts automatically
+Browse to https://xxx.xxx.xxx.245 ( give storageos 5 Minutes to warm up )
+login with _root:ChangeMe_ 
+![coprhd_login](https://github.com/bottkars/training/blob/master/blob/coprhd_login.png).  
+the next step is changing he password
+![coprhd_passwd](https://github.com/bottkars/training/blob/master/blob/coprhd_passwd.png).  
+for dns and ntp, use the dcnodes settings
+![coprhd_dns](https://github.com/bottkars/training/blob/master/blob/coprhd_dns.png).  
+Click finish and you are done !
+![coprhd_dash](https://github.com/bottkars/training/blob/master/blob/coprhd_dash.png).  
 <h2 id="install-ddve">install-ddve</h2>
 <h2 id="install-ecs">install-ecs</h2>
 Install-ecs.ps1 installs an EMC Elastic Cloud Storage Community Edition single node onto your VMware Workstation.
@@ -223,4 +239,3 @@ if the -configurevdm switch is passed, a VDM is created and joined to the labbui
 ![vnx_configurevdm](https://github.com/bottkars/training/blob/master/blob/vnx_configurevdm.png)
 the Domain Joined VDM can be viewed from Active Directory Users and Computers MMC:
 ![vnx_ad](https://github.com/bottkars/training/blob/master/blob/vnx_ad.png)
-
