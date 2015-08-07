@@ -24,6 +24,19 @@ Here is a list of available Solution Packs:
 <h2 id="install-centos4scaleio">install-centos4scaleio</h2>
 <h2 id="install-cloudarray">install-cloudarray</h2>
 <h2 id="install-coprhd">install-coprhd</h2>
+### about
+install-coprhd is an automated installation of EMC´s [Open Source CoprHD](http://coprhd.github.io/) controller   
+###requirements  
+requires the OpenSuse 13.2 Master from [master](https://github.com/bottkars/labbuildr/wiki/Master)
+requires internet connection ( recommend openwrt or nwserver as gateway )
+### installation
+align your defaults with [labtools]()
+then run
+```Powershell
+.\install-coprhd.ps1 -Defaults
+```  
+
+ 
 <h2 id="install-ddve">install-ddve</h2>
 <h2 id="install-ecs">install-ecs</h2>
 Install-ecs.ps1 installs an EMC Elastic Cloud Storage Community Edition single node onto your VMware Workstation.
@@ -196,6 +209,5 @@ if the -configurevdm switch is passed, a VDM is created and joined to the labbui
 ![vnx_configurevdm](https://github.com/bottkars/training/blob/master/blob/vnx_configurevdm.png)
 the Domain Joined VDM can be viewed from Active Directory Users and Computers MMC:
 ![vnx_ad](https://github.com/bottkars/training/blob/master/blob/vnx_ad.png)
-
 
 
