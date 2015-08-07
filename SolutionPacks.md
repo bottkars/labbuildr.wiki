@@ -170,5 +170,23 @@ After Successfull configuration, you may want to point your ScaleIO Gui to 192.1
 ![ScaleIO_UI](https://github.com/bottkars/training/blob/master/blob/ScaleIO_UI.png)
 <h2 id="install-vipr">install-vipr</h2>
 <h2 id="install-vnx">install-vnx</h2>
+### about
+install-vnx installs a _vnx simulator_, available from emc support site.
+it optionally configures networking.  
+it optionally configures a vdm and joins it to the domain
+it utilizes labbuildrs defaults.xml for ease of use
 ### requirements
-install-vnx installs a _vnx simulator_, available from emc support site. to make sure to download a version ( e.g. [8.1.0.15](https://download.emc.com/downloads/DL49032_VNX_File_Simulator_(OE_8.1.0.15)_Single/Dual_Data_Mover_(OVA_package).ova) 
+make sure to download the latest version of vnx simulator( e.g. [8.1.0.15](https://download.emc.com/downloads/DL49032_VNX_File_Simulator_(OE_8.1.0.15)_Single/Dual_Data_Mover_(OVA_package).ova) 
+### installation
+install-vnx looks for a master in your $vmxdir, named VNX-Simulator*.
+if not found, it looks in your Sources Dir for any OVA in "VNX-Simulator"
+The latest version will then be imported as a Master into your $vmxdir
+run
+```Powershell
+.\install-vnx.ps1 -Defaults -configurevdm
+``` 
+if no master is found, the OVA Import is started
+![import_vnx](https://github.com/bottkars/training/blob/master/blob/import_vnx.png)
+
+
+
