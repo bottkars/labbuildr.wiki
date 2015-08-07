@@ -25,17 +25,31 @@ Here is a list of available Solution Packs:
 <h2 id="install-cloudarray">install-cloudarray</h2>
 <h2 id="install-coprhd">install-coprhd</h2>
 ### about
-install-coprhd is an automated installation of EMC´s [Open Source CoprHD](http://coprhd.github.io/) controller   
+install-coprhd is an automated installation of EMC´s [Open Source CoprHD](http://coprhd.github.io/) controller    
 ###requirements  
-requires the OpenSuse 13.2 Master from [master](https://github.com/bottkars/labbuildr/wiki/Master)
+requires the OpenSuse 13.2 Master from [Master](https://github.com/bottkars/labbuildr/wiki/Master)   
 requires internet connection ( recommend openwrt or nwserver as gateway )
+### defaults
+coprhd uses the ip of xxx.xxx.xxx.245
 ### installation
-align your defaults with [labtools]()
+align your defaults with [labtools]() 
 then run
 ```Powershell
 .\install-coprhd.ps1 -Defaults
 ```  
+The installer will create a linked clone of the suse master. After vmtoolsd is reached, network will be configured automatically.   additional repositories will be added.   the  repository cache will be configured to the sourcedir to reduce downloads  
 
+![coprhd_repos](https://github.com/bottkars/training/blob/master/blob/coprhd_repos.png).
+
+The installer now will install the required additional packages. since sometimes ther are dependency failures, this task may be run twice  
+simply apply the message for inst_pre.sh with yes/return   
+  
+![coprhd_inst_pre](https://github.com/bottkars/training/blob/master/blob/coprhd_inst_pre.png).
+
+you can also monitor this step by going into the console/ ssh into .245 and do a 
+```bash
+tail -f /tmp/inst_pre.sh
+```
  
 <h2 id="install-ddve">install-ddve</h2>
 <h2 id="install-ecs">install-ecs</h2>
@@ -209,5 +223,4 @@ if the -configurevdm switch is passed, a VDM is created and joined to the labbui
 ![vnx_configurevdm](https://github.com/bottkars/training/blob/master/blob/vnx_configurevdm.png)
 the Domain Joined VDM can be viewed from Active Directory Users and Computers MMC:
 ![vnx_ad](https://github.com/bottkars/training/blob/master/blob/vnx_ad.png)
-
 
