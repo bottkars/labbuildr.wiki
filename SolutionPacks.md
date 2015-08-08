@@ -125,7 +125,7 @@ A default configuration set aligned with labbuildr naming will create a VDC and 
 The process might take up to **45 Minutes**, so stay calm and relax
 
 ![ecs_step2](https://github.com/bottkars/training/blob/master/blob/ecs_step2.png)
-This step can be monitored as well in /tmp/_method_.log
+This step can be monitored as well in /tmp/_method_.log  
 you can monitor object creation with
 ```Bash
 tail -f /var/log/vipr/emcvipr-object/ssm.log
