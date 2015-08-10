@@ -1,1 +1,1 @@
-[Actual Training Slides](https://github.com/bottkars/training/blob/master/labbuildr.pptx)
+[Actual Training Slides](https://github.com/bottkars/training/blob/master/labbuildr.pptx?raw=true)
