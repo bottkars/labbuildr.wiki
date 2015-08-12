@@ -19,6 +19,6 @@ SCaleIO Version is required and can be Tabbed,
 At least mdma IP Address is required, of only usinge singlemdm, 
 For Dual MDM, specify mdma and mdmb IP Address
 
-![ScaleIO-SDC](https://github.com/bottkars/training/blob/master/blob/install_isi.png)
+![ScaleIO-SDC](https://github.com/bottkars/training/blob/master/blob/install_sdc.png)
 
 
