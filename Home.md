@@ -3,6 +3,15 @@ Welcome to the labbuildr wiki!
 Find all important Information about labbuildr on the next Pages.
 ## about labbuildr
 labbuildr is a powershell Automation for Building VMware Workstation Based Test and Demo labs.
+####Master Images 
+Master Images are PreBuild, sysprepped Images running Windows Eval Builds or Open Linux Distros.
+In case of Windows Master Images, they will expire after 180Days, but need an Internet Connection one Time.
+Internet can be served with t methods:
+- Gateway Switch installs a defaultgateway on nwserver (.103) 
+- setting an own gateway with set-labdefaultgateway [GatewayIP] and set-labgateway -enabled:$false
+
+An own Gateway ca be provided via an [Labbuildr OpenWRT](https://my.syncplicity.com/share/brnanwsqe0n6wg3/OpenWRT) Image or any other router / nat gateway.
+The [Labbuildr OpenWRT](https://my.syncplicity.com/share/brnanwsqe0n6wg3/OpenWRT) Image simply hast to be extracted. it is pre-configured for brideget ip 192.168.2.4 on vmnet2 and routes / nats to vmnet8 device
 ####Scenarios 
 Lab´s in labbuildr are called [Scenarios](https://github.com/bottkars/labbuildr/wiki/Scenarios), and may use multiple VM´s to funfction.  
 the base of each lab in labbuildr is the Domain Controller, referred as DCnode. It also serves DNS amd NTP to all other machines
