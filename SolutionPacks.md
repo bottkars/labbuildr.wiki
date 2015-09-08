@@ -87,6 +87,11 @@ To start the install , simply type
 ```Powershell
 .\install-ecs.ps1  -Defaults -FullClone -Update
 ``` 
+There are some additional Switche available, that try to eliminate several Problems during automatic installs,
+like -bugfix and -AdjustTimeouts. My preferred call is
+```Powershell
+.\install-ecs.ps1 -Defaults -Memory 30720 -Update -bugfix -Disksize 558345748480 -AdjustTimeouts
+``` 
 The system first checks if the license.xml is available in the sourcedir. If not present, it will download the zip package from the EMC Website.
 
 ![ECS Download](https://github.com/bottkars/training/blob/master/blob/ecs_download.png)
