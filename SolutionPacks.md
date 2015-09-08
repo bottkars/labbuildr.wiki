@@ -111,8 +111,16 @@ This step can be monitored as well in /tmp/ecsinst_step1.log
 ![ecs_prepare_docker](https://github.com/bottkars/training/blob/master/blob/ecs_prepare_docker.png)
 
 The installation may take a few moments and then brings up a Docker container.
-The first boot of the ECS Container may take up to 5 Minutes, and the installer pauses for you to upload the license file of the ECS Appliance
-![ecs_warning_step2](https://github.com/bottkars/training/blob/master/blob/ecs_warning_step2.png)
+The first boot of the ECS Container may take up to 5 Minutes, and then Step 2 will kick in to Configure a Pool, VDC and a Namespace
+![ecs_step2](https://github.com/bottkars/training/blob/master/blob/ecs_step2.png)
+This step can be monitored as well in /tmp/_method_.log  
+you can monitor object creation with
+```Bash
+tail -f /var/log/vipr/emcvipr-object/ssm.log
+```  
+if you specified -uiconfig,
+the installwer will stop after step1.
+You now can Use the UI method to configure your ressources and upload the license !
 
 To upload the license, login to the ECS Appliance as written in the above output using **root:ChangeMe**
 ![ecs_login](https://github.com/bottkars/training/blob/master/blob/ecs_login.png)
@@ -124,17 +132,12 @@ Your ECS should now be fully licensed
 
 ![ecs_licensed](https://github.com/bottkars/training/blob/master/blob/ecs_licensed.png)
 
-You may now continue with Step 2 ( or hit Ctrl-C to configure ECS from the user interface )
+You may now continue to configure ECS from the user interface
 
 A default configuration set aligned with labbuildr naming will create a VDC and storage resources.
 The process might take up to **45 Minutes**, so stay calm and relax
 
-![ecs_step2](https://github.com/bottkars/training/blob/master/blob/ecs_step2.png)
-This step can be monitored as well in /tmp/_method_.log  
-you can monitor object creation with
-```Bash
-tail -f /var/log/vipr/emcvipr-object/ssm.log
-```  
+
 
 
 <h2 id="install-esxi">install-esxi</h2>
