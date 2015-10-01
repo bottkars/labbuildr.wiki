@@ -6,7 +6,7 @@ The following Scenarios can be deployed with labbuildr:
 [-AlwaysOn](https://github.com/bottkars/labbuildr/wiki/Scenarios#-AlwaysOn)  
 [-Exchange2013](https://github.com/bottkars/labbuildr/wiki/Scenarios#-Exchange2013)  
 [-Exchange2016](https://github.com/bottkars/labbuildr/wiki/Scenarios#-Exchange2016)  
-[-Hyper-V](https://github.com/bottkars/labbuildr/wiki/Scenarios#Hyper-V)  
+[-Hyper-V](https://github.com/bottkars/labbuildr/wiki/Scenarios#-Hyper-V)  
 [-SharePoint](https://github.com/bottkars/labbuildr/wiki/Scenarios#-SharePoint)  
 [-SQL](https://github.com/bottkars/labbuildr/wiki/Scenarios#-SQL)  
 [-NWserver](https://github.com/bottkars/labbuildr/wiki/Scenarios#-NWserver)  
@@ -20,7 +20,7 @@ The following Scenarios can be deployed with labbuildr:
 <h2 id="-AlwaysOn">-AlwaysOn</h2>
 <h2 id="-Exchange2013">-Exchange2013</h2>
 <h2 id="-Exchange2016">-Exchange2016</h2>
-<h2 id="Hyper-V">-Hyper-V</h2>
+<h2 id="-Hyper-V">-Hyper-V</h2>
 <h2 id="-SharePoint">-SharePoint</h2>
 <h2 id="-SQL">-SQL</h2>
 <h2 id="-NWserver">-NWserver</h2>
