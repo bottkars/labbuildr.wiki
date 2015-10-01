@@ -32,6 +32,27 @@ run build-lab.ps1 -HyperV [Options]
 -ScaleIO  Installs a Cluster with 3 ScaleIO Nodes and Pre-Configured Shared Storage  
 -SingleMDM   This Option is used to install ScaleIO with SingleMDM  
 
+Optional Post Install Tasks: 
+In c:\scripts there are some automation Tasks that create Various Ressources and Users. 
+If you do not want to create those ressources manually, use the Scripts:  
+
+Install a Virtual Machine in Cluster
+.\new-clusteredvm.ps1 -vmname HVVM1  
+Installs a clustered vm using the Standard Server2012 Image from [sources]\HyperV
+Optionally, a differens Image can be specified  
+
+Optional Networker Modules tasks
+1.: from one of the nodes, run .\create-csvbckupuser.ps1  
+Creates a Default User domain\HyperVBackupUser with Password123!
+The user is added as Cluster Admin and as local Admin for each Node  
+2.: From NWserver, run .\add-nsruser.ps1 -BackupAdmin HyperVbackupuser -Hostprefix HV  
+this ads AppAdmin Privileges tos System,Administrator and HyperVBackupUser for each of the Nodes to Netorkers Privileges
+3.: Add Hyper-V Cluster ( use FQDN ) to Networker:
+
+- USE FQDN
+- Test with Bronze first
+- 
+
 
   
 <h2 id="-SharePoint">-SharePoint</h2>
