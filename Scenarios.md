@@ -16,16 +16,16 @@ The following Scenarios can be deployed with labbuildr:
 [-Blanknode](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#-Blanknode)
 [-SOFS( currently not updated )](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#-SOFS( currently not updated ))
 
-<h2 id="-DConly">install-ave</h2>
-<h2 id="-AlwaysOn">install-ave</h2>
-<h2 id="-Exchange2013">install-ave</h2>
-<h2 id="-Exchange2016">install-ave</h2>
-<h2 id="-Hyper-V">install-ave</h2>
-<h2 id="-SharePoint">install-ave</h2>
-<h2 id="-SQL">install-ave</h2>
-<h2 id="-NWserver">install-ave</h2>
-<h2 id="-Isilon">install-ave</h2>
-<h2 id="-Spaces( currently not updated )">install-ave</h2>
-<h2 id="-Panorama">install-ave</h2>
-<h2 id="-Blanknode">install-ave</h2>
-<h2 id="-SOFS( currently not updated )">install-ave</h2>
+<h2 id="-DConly">-DConly</h2>
+<h2 id="-AlwaysOn">-AlwaysOn</h2>
+<h2 id="-Exchange2013">-Exchange2013</h2>
+<h2 id="-Exchange2016">-Exchange2016</h2>
+<h2 id="-Hyper-V">-Hyper-V</h2>
+<h2 id="-SharePoint">-SharePoint</h2>
+<h2 id="-SQL">-SQL</h2>
+<h2 id="-NWserver">-NWserver</h2>
+<h2 id="-Isilon">-Isilon</h2>
+<h2 id="-Spaces( currently not updated )">-Spaces( currently not updated )</h2>
+<h2 id="-Panorama">-Panorama</h2>
+<h2 id="-Blanknode">-Blanknode</h2>
+<h2 id="-SOFS( currently not updated )">-SOFS( currently not updated )</h2>
