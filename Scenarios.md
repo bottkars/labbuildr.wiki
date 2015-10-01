@@ -2,15 +2,30 @@ Labbuildr Scenarios allow to deploy a Set of  Machines for a given Scenario. Sce
 
 The following Scenarios can be deployed with labbuildr:
 
--DConly  
--AlwaysOn  
--Exchange2013  
--Exchange2016  
--SharePoint  
--SQL  
--NWserver  
--Isilon  
--Spaces( currently not updated )  
--Panorama  
--Blanknode  
--SOFS( currently not updated )  
+[-DConly](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#-DConly)
+[-AlwaysOn](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#-AlwaysOn)
+[-Exchange2013](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#-Exchange2013)
+[-Exchange2016](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#-Exchange2016)
+[-Hyper-V](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#-Hyper-V)
+[-SharePoint](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#-SharePoint)
+[-SQL](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#-SQL)
+[-NWserver](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#-NWserver)
+[-Isilon](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#-Isilon)
+[-Spaces( currently not updated )](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#-Spaces( currently not updated ))
+[-Panorama](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#-Panorama)
+[-Blanknode](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#-Blanknode)
+[-SOFS( currently not updated )](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#-SOFS( currently not updated ))
+
+<h2 id="-DConly">install-ave</h2>
+<h2 id="-AlwaysOn">install-ave</h2>
+<h2 id="-Exchange2013">install-ave</h2>
+<h2 id="-Exchange2016">install-ave</h2>
+<h2 id="-Hyper-V">install-ave</h2>
+<h2 id="-SharePoint">install-ave</h2>
+<h2 id="-SQL">install-ave</h2>
+<h2 id="-NWserver">install-ave</h2>
+<h2 id="-Isilon">install-ave</h2>
+<h2 id="-Spaces( currently not updated )">install-ave</h2>
+<h2 id="-Panorama">install-ave</h2>
+<h2 id="-Blanknode">install-ave</h2>
+<h2 id="-SOFS( currently not updated )">install-ave</h2>
