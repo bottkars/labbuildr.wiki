@@ -6,7 +6,20 @@ The following Scenarios can be deployed with labbuildr:
 [-AlwaysOn](https://github.com/bottkars/labbuildr/wiki/Scenarios#-AlwaysOn)  
 [-Exchange2013](https://github.com/bottkars/labbuildr/wiki/Scenarios#-Exchange2013)  
 [-Exchange2016](https://github.com/bottkars/labbuildr/wiki/Scenarios#-Exchange2016)  
-[-Hyper-V](https://github.com/bottkars/labbuildr/wiki/Scenarios#-Hyper-V)  
+[-Hyper-V](https://github.com/bottkars/labbuildr/wiki/Scenarios#-Hyper-V)
+page currently added from scratch.
+build-lab.ps1 [-HyperV] [-HyperVNodes <Int32>] [-ScaleIO] [-ScaleIOVer <String>] [-singlemdm] [-SCVMM]
+[-ConfigureVMM] [-SQLVER <Object>] [-Master <Object>] [-Masterpath <Object>] [-Disks <Int32>] [-VMnet <Object>]
+[-savedefaults] [-defaults] [-Cluster] [-Size <Object>] [-BuildDomain <String>] [-NMM] [-nmm_ver <Object>] [-NW] [-nw_ver<Object>] [-NoDomainCheck] [-MySubnet <Object>] [-AddressFamily <Object>] [-IPV6Prefix <Object>] [-IPv6PrefixLength<Object>] [-Sourcedir <String>] [-ConsoleLog] [-WhatIf] [-Confirm] [<CommonParameters>]
+
+steps:
+run build-lab.ps1 -HyperV [Options]
+-Cluster  Installs a Clustered hyper-V ( Without shared Storage )
+-ScaleIO  Installs a Cluster with 3 ScaleIO Nodes and Pre-Configured Shared Storage
+-SingleMDM   This Option is used to install ScaleIO with SingleMDM
+
+
+  
 [-SharePoint](https://github.com/bottkars/labbuildr/wiki/Scenarios#-SharePoint)  
 [-SQL](https://github.com/bottkars/labbuildr/wiki/Scenarios#-SQL)  
 [-NWserver](https://github.com/bottkars/labbuildr/wiki/Scenarios#-NWserver)  
