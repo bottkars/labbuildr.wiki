@@ -27,6 +27,8 @@ Adress | Usage | Type
 .3x | Avamar | Static A-Record
 .5x | CoreOS | Static A-Record
 .7x | Cloudboost | Static A-Record
+.8x | ESX / VNX Simulator eth0 | Conflict, do not use ESX with VNX currently !! 
+.9x | VNX Simulator eth1 | 
 .10x | CoudArray | Static A-Record
 .11x | Exchange2013 / DAG
 .12x | Exchange2016/DAG
@@ -38,7 +40,7 @@ Adress | Usage | Type
 .18x | Blank Nodes
 .19x | ScaleIO SVM | Static A-Record
 .20x | ---
-.21x | SOFS / ECS | 
+.21x | SOFS | 
 .22x | CentOS Nodes | Static A-Record
 .245 | CoprHD | Static A-Record 
-
+.246-249 | ECS 
