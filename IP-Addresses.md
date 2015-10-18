@@ -7,27 +7,27 @@ The Windows Scenario´s addresses are set during Node Creation and Propagated to
 
 So for a Class C-Subnet with 192.168.2.0 as $MySubnet we would have:  
 
-1stByte | 2ndByte | 3rdByte | lastByte  
+1st Byte | 2nd Byte | 3rd Byte | last Byte  
 ------  | ------ | ------ | ------  
 192 |  168 | 2 | xxx  
 
 
 List of Addresses
 
-Adress | Usage
+Adress | Usage | Type
 ------------- | -------------
-.4 | OpenWRT as Gateway
-.9 | Vipr
-.10 | DCnode
-.11 | NWserver / Itegrated Gateway
-.12 | Networker Virtual Edition 
-.15 | Puppet Open Source
-.16 | Puppet Enterprise
-.2x | Data DOmain
-.3x | Avamar
-.5x | CoreOS
-.7x | Cloudboost
-.10x | CoudArray
+.4 | OpenWRT as Gateway | Static A-Record
+.9 | Vipr | Static A-Record
+.10 | DCnode | Windows
+.11 | NWserver / Itegrated Gateway | Windows
+.12 | Networker Virtual Edition | Static A-Record 
+.15 | Puppet Open Source | Static A-Record
+.16 | Puppet Enterprise | Static A-Record
+.2x | Data DOmain | Static A-Record
+.3x | Avamar | Static A-Record
+.5x | CoreOS | Static A-Record
+.7x | Cloudboost | Static A-Record
+.10x | CoudArray | Static A-Record
 .11x | Exchange2013 / DAG
 .12x | Exchange2016/DAG
 .13x | SQL
@@ -36,9 +36,9 @@ Adress | Usage
 .16x | SQL Always On
 .17x | Storage Spaces
 .18x | Blank Nodes
-.19x | ScaleIO SVM
+.19x | ScaleIO SVM | Static A-Record
 .20x | ---
-.21x | SOFS / ECS
-.22x | CentOS Nodes
-.245 | CoprHD 
+.21x | SOFS / ECS | 
+.22x | CentOS Nodes | Static A-Record
+.245 | CoprHD | Static A-Record 
 
