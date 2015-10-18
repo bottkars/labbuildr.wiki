@@ -15,7 +15,7 @@ So for a Class C-Subnet with 192.168.2.0 as $MySubnet we would have:
 List of Addresses
 
 Adress | Usage | Type
-------------- | -------------
+------------- | ------------- | ---------------   
 .4 | OpenWRT as Gateway | Static A-Record
 .9 | Vipr | Static A-Record
 .10 | DCnode | Windows
