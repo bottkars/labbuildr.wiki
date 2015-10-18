@@ -5,6 +5,13 @@ Example: Hyper-H uses $subnet.15x, so Cluster addresss would be 192.168.2.150, N
 The Windows Scenario´s addresses are set during Node Creation and Propagated to AD/DNS, while all other Addresses are PreConfigured.
 
 
+So for a Class C-Subnet with 192.168.2.0 as $MySubnet we would have:
+
+1st Byte | 2nd Byte | 3rd Byte | last Byte
+--  | -- | -- | --
+192 |  168 | 2 | xxx
+
+
 List of Addresses
 
 Adress | Usage
