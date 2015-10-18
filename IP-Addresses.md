@@ -18,8 +18,8 @@ Adress | Usage
 .16 | Puppet Enterprise
 .2x | Data DOmain
 .3x | Avamar
+.5x | CoreOS
 .7x | Cloudboost
-
 .10x | CoudArray
 .11x | Exchange2013 / DAG
 .12x | Exchange2016/DAG
@@ -30,7 +30,6 @@ Adress | Usage
 .17x | Storage Spaces
 .18x | Blank Nodes
 .19x | ScaleIO SVM
-
 .20x | ---
 .21x | SOFS / ECS
 .22x | CentOS Nodes
