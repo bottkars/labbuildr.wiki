@@ -7,9 +7,9 @@ The Windows Scenario´s addresses are set during Node Creation and Propagated to
 
 So for a Class C-Subnet with 192.168.2.0 as $MySubnet we would have:
 
-1st Byte | 2nd Byte | 3rd Byte | last Byte
---  | -- | -- | --
-192 |  168 | 2 | xxx
+1st Byte | 2nd Byte | 3rd Byte | last Byte  
+--  | -- | -- | --  
+192 |  168 | 2 | xxx  
 
 
 List of Addresses
