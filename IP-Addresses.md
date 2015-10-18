@@ -7,7 +7,7 @@ The Windows Scenario´s addresses are set during Node Creation and Propagated to
 
 List of Addresses
 
-Adress|Usage
-------------
+Adress | Usage
+------------- | -------------
 .4 | OpenWRT  
 .10 | DCnode
