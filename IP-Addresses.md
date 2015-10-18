@@ -9,5 +9,30 @@ List of Addresses
 
 Adress | Usage
 ------------- | -------------
-.4 | OpenWRT  
+.4 | OpenWRT as Gateway
+.9 | Vipr
 .10 | DCnode
+.11 | NWserver / Itegrated Gateway
+.12 | Networker Virtual Edition 
+.15 | Puppet Open Source
+.16 | Puppet Enterprise
+.2x | Data DOmain
+.3x | Avamar
+.7x | Cloudboost
+
+.10x | CoudArray
+.11x | Exchange2013 / DAG
+.12x | Exchange2016/DAG
+.13x | SQL
+.14x | Sharepoint
+.15x | HyperV
+.16x | SQL Always On
+.17x | Storage Spaces
+.18x | Blank Nodes
+.19x | ScaleIO SVM
+
+.20x | ---
+.21x | SOFS / ECS
+.22x | CentOS Nodes
+.245 | CoprHD 
+
