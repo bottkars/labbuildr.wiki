@@ -23,6 +23,8 @@ Adress | Usage | Type
 .12 | Networker Virtual Edition | Static A-Record 
 .15 | Puppet Open Source | Static A-Record
 .16 | Puppet Enterprise | Static A-Record
+.17 | ViPR SRM Binary Install | Windows
+.18 | EMC Panorama Server | Windows
 .2x | Data DOmain | Static A-Record
 .3x | Avamar | Static A-Record
 .5x | CoreOS | Static A-Record
