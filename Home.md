@@ -2,14 +2,16 @@ Welcome to the labbuildr wiki!
 
 Find all important Information about labbuildr on the next Pages.
 ## about labbuildr
-labbuildr is a powershell based automation tool for building demolabs on VMware Workstation. in order to automate creation of vm´s, i have written a powershelltoolkit for vmware workstation, the [vmxtoolkit](https://github.com/bottkars/labbuildr/wiki#vmxtoolkit)
+labbuildr is a powershell based automation tool for building demolabs on VMware Workstation. in order to automate creation of vm´s, i have written a powershelltoolkit for vmware workstation, the [vmxtoolkit](https://github.com/bottkars/labbuildr/wiki#vmxtoolkit)  
+A demolab is a abstracted virtual datacenter that is made upon netowrk/domain name, ip address ( class-c  ) segement, dns/ad, vitual VMware Network
+the Description for a lab environment is stored in an default.xml file that is used to identify base lab parameters. 
 ####Master Images 
 Master Images are PreBuild, sysprepped Images running Windows Eval Builds or Open Linux Distros.
 In case of Windows Master Images, they will expire after 180Days, but need an Internet Connection one Time.
 Internet can be served with two methods:
 - Gateway Switch installs a defaultgateway on nwserver (.11)  
 - setting an own gateway with set-labdefaultgateway [GatewayIP] and set-labgateway -enabled:$false
-
+####Internet Access via NAT Gateway    
 An own Gateway ca be provided via an [Labbuildr OpenWRT](https://my.syncplicity.com/share/brnanwsqe0n6wg3/OpenWRT) Image or any other router / nat gateway.
 The [Labbuildr OpenWRT](https://my.syncplicity.com/share/brnanwsqe0n6wg3/OpenWRT) Image simply hast to be extracted. it is pre-configured for brideget ip 192.168.2.4 on vmnet2 and routes / nats to vmnet8 device
 ####Scenarios 
