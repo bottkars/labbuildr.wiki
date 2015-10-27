@@ -2,7 +2,7 @@ Labbuildr Scenarios allow to deploy a Set of  Machines for a given Scenario. Sce
 
 The following Scenarios can be deployed with labbuildr:
 
-[-DConly](https://github.com/bottkars/labbuildr/wiki/Scenarios#-DConly)  
+[-DConly](https://github.com/bottkars/labbuildr/wiki/Scenarios#dconly)  
 [-AlwaysOn](https://github.com/bottkars/labbuildr/wiki/Scenarios#-AlwaysOn)  
 [-Exchange2013](https://github.com/bottkars/labbuildr/wiki/Scenarios#-Exchange2013)  
 [-Exchange2016](https://github.com/bottkars/labbuildr/wiki/Scenarios#-Exchange2016)  
@@ -17,7 +17,7 @@ The following Scenarios can be deployed with labbuildr:
 [-SOFS( currently not updated )](https://github.com/bottkars/labbuildr/wiki/Scenarios#-SOFS( currently not updated ))   
 [-ViPRSRM](https://github.com/bottkars/labbuildr/wiki/Scenarios#-ViPRSRM)     
 
-<h2 id="-DConly">-DConly</h2>
+<h2 id="-DConly">dconly</h2>
 <h2 id="-AlwaysOn">-AlwaysOn</h2>
 <h2 id="-Exchange2013">-Exchange2013</h2>
 <h2 id="-Exchange2016">-Exchange2016</h2>
