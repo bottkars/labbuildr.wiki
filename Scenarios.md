@@ -14,7 +14,7 @@ The following Scenarios can be deployed with labbuildr:
 [-Spaces( currently not updated )](https://github.com/bottkars/labbuildr/wiki/Scenarios#-Spaces( currently not updated ))   
 [-Panorama](https://github.com/bottkars/labbuildr/wiki/Scenarios#-Panorama)  
 [-Blanknode](https://github.com/bottkars/labbuildr/wiki/Scenarios#-Blanknode)
-[-SOFS( currently not updated )](https://github.com/bottkars/labbuildr/wiki/Scenarios#-SOFS( currently not updated )) 
+[-SOFS( currently not updated )](https://github.com/bottkars/labbuildr/wiki/Scenarios#-SOFS( currently not updated ))   
 [-ViPRSRM](https://github.com/bottkars/labbuildr/wiki/Scenarios#-ViPRSRM)     
 
 <h2 id="-DConly">-DConly</h2>
