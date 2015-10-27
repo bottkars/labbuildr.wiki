@@ -2,7 +2,7 @@ Welcome to the labbuildr wiki!
 
 Find all important Information about labbuildr on the next Pages.
 ## about labbuildr
-labbuildr is a powershell Automation for Building VMware Workstation Based Test and Demo labs.
+labbuildr is a powershell based automation tool for building demolabs on VMware Workstation. in order to automate creation of vm´s, i have written a powershelltoolkit for vmware workstation, the [vmxtoolkit](https://github.com/bottkars/labbuildr/wiki#vmxtoolkit)
 ####Master Images 
 Master Images are PreBuild, sysprepped Images running Windows Eval Builds or Open Linux Distros.
 In case of Windows Master Images, they will expire after 180Days, but need an Internet Connection one Time.
