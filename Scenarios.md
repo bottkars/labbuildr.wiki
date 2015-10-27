@@ -11,10 +11,11 @@ The following Scenarios can be deployed with labbuildr:
 [-SQL](https://github.com/bottkars/labbuildr/wiki/Scenarios#-SQL)  
 [-NWserver](https://github.com/bottkars/labbuildr/wiki/Scenarios#-NWserver)  
 [-Isilon](https://github.com/bottkars/labbuildr/wiki/Scenarios#-Isilon)  
-[-Spaces( currently not updated )](https://github.com/bottkars/labbuildr/wiki/Scenarios#-Spaces( currently not updated ))  
+[-Spaces( currently not updated )](https://github.com/bottkars/labbuildr/wiki/Scenarios#-Spaces( currently not updated )   
 [-Panorama](https://github.com/bottkars/labbuildr/wiki/Scenarios#-Panorama)  
 [-Blanknode](https://github.com/bottkars/labbuildr/wiki/Scenarios#-Blanknode)
-[-SOFS( currently not updated )](https://github.com/bottkars/labbuildr/wiki/Scenarios#-SOFS( currently not updated ))  
+[-SOFS( currently not updated )](https://github.com/bottkars/labbuildr/wiki/Scenarios#-SOFS( currently not updated ) 
+[-ViPRSRM](https://github.com/bottkars/labbuildr/wiki/Scenarios#-ViPRSRM     
 
 <h2 id="-DConly">-DConly</h2>
 <h2 id="-AlwaysOn">-AlwaysOn</h2>
@@ -63,3 +64,4 @@ this ads AppAdmin Privileges tos System,Administrator and HyperVBackupUser for e
 <h2 id="-Panorama">-Panorama</h2>
 <h2 id="-Blanknode">-Blanknode</h2>
 <h2 id="-SOFS( currently not updated )">-SOFS( currently not updated )</h2>
+<h2 id="-ViPRSRM">-ViPRSRM</h2>
