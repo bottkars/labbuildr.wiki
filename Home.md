@@ -6,8 +6,8 @@ labbuildr is a powershell based automation tool for building demolabs on VMware 
 ####Master Images 
 Master Images are PreBuild, sysprepped Images running Windows Eval Builds or Open Linux Distros.
 In case of Windows Master Images, they will expire after 180Days, but need an Internet Connection one Time.
-Internet can be served with t methods:
-- Gateway Switch installs a defaultgateway on nwserver (.103) 
+Internet can be served with two methods:
+- Gateway Switch installs a defaultgateway on nwserver (.11)  
 - setting an own gateway with set-labdefaultgateway [GatewayIP] and set-labgateway -enabled:$false
 
 An own Gateway ca be provided via an [Labbuildr OpenWRT](https://my.syncplicity.com/share/brnanwsqe0n6wg3/OpenWRT) Image or any other router / nat gateway.
