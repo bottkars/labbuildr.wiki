@@ -25,30 +25,34 @@ Here is a list of available Solution Packs:
 <h2 id="install-ave">install-ave</h2>
 <h2 id="install-centos4scaleio">install-centos4scaleio</h2>
 <h2 id="install-centos7_4scaleio">install-centos7_4scaleio</h2>   
-### about
+####about
 install-centos7_4scaleio is an automated Installation of Centos7 Nodes for ScaleIO    
-###requirements  
+####requirements  
 requires the [Centos7](https://my.syncplicity.com/share/u0msirue1gi2uvf/CentOS7) from [Master](https://github.com/bottkars/labbuildr/wiki/Master)
 Master Images can be easily extraxted with 
 ```Powershell
 expand-lab7zip -Archive Centos7.7z   
 ```
 requires internet connection ( recommend openwrt or nwserver as gateway )
-### Defaults
+####Defaults
 centos7_4scaelio utilizes labbuildrs [Defaults](https://github.com/bottkars/LABbuildr/wiki/LABtools#get-labdefaults) for assigning Paramaters for IP, Gateway
-#### Installation
-
-
+####Installation
+Simply run 
+```Powershell
+install-centos7_4scaleio.ps1 -Defaults -SIOGateway 
+```
+this will create cento7Node1 thru centos7node3, first 2 nodes will prepared ith requirements fro mdm ( eg. mutt, bash-completion, 3rd node will get ScaleIO Gateway installed  
+all nodes will get libaio and numactl installed
 <h2 id="install-cloudarray">install-cloudarray</h2>
 <h2 id="install-coprhd">install-coprhd</h2>
-### about
+#### about
 install-coprhd is an automated installation of EMC´s [Open Source CoprHD](http://coprhd.github.io/) controller    
 ###requirements  
 requires the OpenSuse 13.2 Master from [Master](https://github.com/bottkars/labbuildr/wiki/Master)   
 requires internet connection ( recommend openwrt or nwserver as gateway )
-### defaults
+#### defaults
 coprhd uses the ip of xxx.xxx.xxx.245
-### installation
+#### installation
 align your defaults with [labtools]() 
 then run
 ```Powershell
