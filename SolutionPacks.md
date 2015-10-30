@@ -7,7 +7,7 @@ see [Get-Labdefaults](https://github.com/bottkars/LABbuildr/wiki/LABtools#get-la
 Here is a list of available Solution Packs:
 
 [install-ave.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-ave)  
-[install-centos4scaleio.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-centos4scaleio)
+[install-centos4scaleio.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-centos4scaleio)   
 [install-centos7_4scaleio.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-centos7_4scaleio)  
 [install-cloudarray.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-cloudarray)  
 [install-coprhd.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-coprhd)  
@@ -24,7 +24,14 @@ Here is a list of available Solution Packs:
 
 <h2 id="install-ave">install-ave</h2>
 <h2 id="install-centos4scaleio">install-centos4scaleio</h2>
-<h2 id="install-centos7_4scaleio">install-centos7_4scaleio</h2>
+<h2 id="install-centos7_4scaleio">install-centos7_4scaleio</h2>   
+### about
+install-centos7_4scaleio is an automated Installation of Centos7 Nodes for ScaleIO    
+###requirements  
+requires the [Centos7](https://my.syncplicity.com/share/u0msirue1gi2uvf/CentOS7) from [Master](https://github.com/bottkars/labbuildr/wiki/Master)   
+requires internet connection ( recommend openwrt or nwserver as gateway )
+### defaults
+
 <h2 id="install-cloudarray">install-cloudarray</h2>
 <h2 id="install-coprhd">install-coprhd</h2>
 ### about
