@@ -28,9 +28,16 @@ Here is a list of available Solution Packs:
 ### about
 install-centos7_4scaleio is an automated Installation of Centos7 Nodes for ScaleIO    
 ###requirements  
-requires the [Centos7](https://my.syncplicity.com/share/u0msirue1gi2uvf/CentOS7) from [Master](https://github.com/bottkars/labbuildr/wiki/Master)   
+requires the [Centos7](https://my.syncplicity.com/share/u0msirue1gi2uvf/CentOS7) from [Master](https://github.com/bottkars/labbuildr/wiki/Master)
+Master Images can be easily extraxted with 
+´´´Powershell
+expand-lab7zip -Archive Centos7.7z   
+´´´
 requires internet connection ( recommend openwrt or nwserver as gateway )
-### defaults
+### Defaults
+centos7_4scaelio utilizes labbuildrs [Defaults](https://github.com/bottkars/LABbuildr/wiki/LABtools#get-labdefaults) for assigning Paramaters for IP, Gateway
+#### Installation
+
 
 <h2 id="install-cloudarray">install-cloudarray</h2>
 <h2 id="install-coprhd">install-coprhd</h2>
