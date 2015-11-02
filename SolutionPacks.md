@@ -43,6 +43,8 @@ install-centos7_4scaleio.ps1 -Defaults -SIOGateway
 ```
 this will create cento7Node1 thru centos7node3, first 2 nodes will prepared ith requirements fro mdm ( eg. mutt, bash-completion, 3rd node will get ScaleIO Gateway installed  
 all nodes will get libaio and numactl installed
+
+[Video on YouTube](https://www.youtube.com/watch?v=DV_mgj46KrA)
 <h2 id="install-cloudarray">install-cloudarray</h2>
 <h2 id="install-coprhd">install-coprhd</h2>
 #### about
