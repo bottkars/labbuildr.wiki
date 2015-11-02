@@ -54,7 +54,11 @@ requires the OpenSuse 13.2 Master from [Master](https://github.com/bottkars/labb
 requires internet connection ( recommend openwrt or nwserver as gateway )
 #### defaults
 coprhd uses the ip of xxx.xxx.xxx.245
-#### installation
+#### Installation
+Dowanload and extract the OpenSuse Master
+```Powershell
+expand-lab7zip -Archive OpenSuse.7z   
+```
 align your defaults with [labtools]() 
 then run
 ```Powershell
