@@ -8,7 +8,8 @@ The following Scenarios can be deployed with labbuildr:
 [-Exchange2016](https://github.com/bottkars/labbuildr/wiki/Scenarios#exchange2016)  
 [-Hyper-V](https://github.com/bottkars/labbuildr/wiki/Scenarios#hyper-V)
 [-SharePoint](https://github.com/bottkars/labbuildr/wiki/Scenarios#sharepoint)  
-[-SQL](https://github.com/bottkars/labbuildr/wiki/Scenarios#sql)  
+[-SQL](https://github.com/bottkars/labbuildr/wiki/Scenarios#sql)
+[-SCOM2012R2](https://github.com/bottkars/labbuildr/wiki/Scenarios#scom2012r2)   
 [-NWserver](https://github.com/bottkars/labbuildr/wiki/Scenarios#nwserver)  
 [-Isilon](https://github.com/bottkars/labbuildr/wiki/Scenarios#isilon)  
 [-Spaces( currently not updated )](https://github.com/bottkars/labbuildr/wiki/Scenarios#spaces)   
@@ -57,6 +58,7 @@ Test with Bronze first
   
 <h2 id="-SharePoint">SharePoint</h2>
 <h2 id="-SQL">SQL</h2>
+<h2 id="-SCOM2012R2">scom2012r2</h2>
 <h2 id="-NWserver">NWserver</h2>
 <h2 id="-Isilon">Isilon</h2>
 <h2 id="-Spaces( currently not updated )">Spaces</h2>
