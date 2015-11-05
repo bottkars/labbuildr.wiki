@@ -28,13 +28,13 @@ build-lab.ps1 [-HyperV] [-HyperVNodes <Int32>] [-ScaleIO] [-ScaleIOVer <String>]
 [-ConfigureVMM] [-SQLVER <Object>] [-Master <Object>] [-Masterpath <Object>] [-Disks <Int32>] [-VMnet <Object>]
 [-savedefaults] [-defaults] [-Cluster] [-Size <Object>] [-BuildDomain <String>] [-NMM] [-nmm_ver <Object>] [-NW] [-nw_ver<Object>] [-NoDomainCheck] [-MySubnet <Object>] [-AddressFamily <Object>] [-IPV6Prefix <Object>] [-IPv6PrefixLength<Object>] [-Sourcedir <String>] [-ConsoleLog] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
-###steps:
+####steps:
 run build-lab.ps1 -HyperV [Options]  
 -Cluster  Installs a Clustered hyper-V ( Without shared Storage )  
 -ScaleIO  Installs a Cluster with 3 ScaleIO Nodes and Pre-Configured Shared Storage  
 -SingleMDM   This Option is used to install ScaleIO with SingleMDM  
 
-###Optional Post Install Tasks: 
+####Optional Post Install Tasks: 
 In c:\scripts there are some automation Tasks that create Various Ressources and Users. 
 If you do not want to create those ressources manually, use the Scripts:  
 
@@ -43,7 +43,7 @@ Install a Virtual Machine in Cluster
 Installs a clustered vm using the Standard Server2012 Image from [sources]\HyperV
 Optionally, a differens Image can be specified  
 
-###Optional Networker Modules tasks
+####Optional Networker Modules tasks
 1.: from one of the nodes, run .\create-csvbckupuser.ps1  
 Creates a Default User domain\HyperVBackupUser with Password123!
 The user is added as Cluster Admin and as local Admin for each Node  
@@ -59,6 +59,17 @@ Test with Bronze first
 <h2 id="-SharePoint">SharePoint</h2>
 <h2 id="-SQL">SQL</h2>
 <h2 id="-SCOM2012R2">SCOM2012R2</h2>
+####about
+Installs System Center 2012R2 Operations Manager on .18, including local SQL2012SP1 Instance
+Binaries loaded automatically if not in Sources 
+####run
+```Powershell
+.\build-lab.ps1 -Defaults -SCOM2012R2
+```
+####Post Install and Extras
+if CU / RU´s are Copied into Sources\SC2012_R2_SCOMUpdates, they will be installed by the installer script.
+Note: SQL Scripts for OMDB and DW DB are not automatically executed
+
 <h2 id="-NWserver">NWserver</h2>
 <h2 id="-Isilon">Isilon</h2>
 <h2 id="-Spaces( currently not updated )">Spaces</h2>
