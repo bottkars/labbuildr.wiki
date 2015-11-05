@@ -58,7 +58,7 @@ Test with Bronze first
   
 <h2 id="-SharePoint">SharePoint</h2>
 <h2 id="-SQL">SQL</h2>
-<h2 id="-SCOM2012R2">scom2012r2</h2>
+<h2 id="-SCOM2012R2">SCOM2012R2</h2>
 <h2 id="-NWserver">NWserver</h2>
 <h2 id="-Isilon">Isilon</h2>
 <h2 id="-Spaces( currently not updated )">Spaces</h2>
