@@ -1,5 +1,6 @@
 
-Navigate to the sysprep Folder in the unc path. right click on prepare.ps1 to run with powershell
+Mount your Scripts folder into your Virtual Machine (pic to follow )
+Navigate to the sysprep Folder in Scripts. right click on prepare.ps1 to run with powershell
 This will create a Sysprepped Image with Default "en-Us" locale Settings.   
 
 ![hv_sysprep](https://github.com/bottkars/training/blob/master/blob/hv_sysprep.png)   
