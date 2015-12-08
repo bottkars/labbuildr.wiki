@@ -6,7 +6,7 @@ Masters can be downloaded from a [Syncplicity](http://www.syncplicity.com) share
 
 Iportant: labbuildrv6 requires a new set of masters.      
 You can build them on your own ( see sysprep on the right )     
-available v6 masters:    
+## available v6 masters:    
 [2012R2FallUpdate V1](https://my.syncplicity.com/share/mvbhho1ygjppztf/2012R2FallUpdateV1)
 
 
