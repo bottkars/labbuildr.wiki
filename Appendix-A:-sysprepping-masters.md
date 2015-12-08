@@ -1,4 +1,4 @@
-
+##### tis has to be updated to vmware procedure !   
 Mount your Scripts folder into your Virtual Machine (pic to follow )
 Navigate to the sysprep Folder in Scripts. right click on prepare.ps1 to run with powershell
 This will create a Sysprepped Image with Default "en-Us" locale Settings.   
