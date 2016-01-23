@@ -98,8 +98,9 @@ Click finish and you are done !
 <h2 id="install-ecs">install-ecs</h2>
 Install-ecs.ps1 installs an EMC Elastic Cloud Storage Community Edition single node onto your VMware Workstation.
 ###requirements
-* Memory: ECS Single node is a heavy Hit on Memory and requires 30GB, but we can downsize to 20GB.So make sure your System meets these requirements
-* OS: Centos7 is required, so please download my Centos7 Master from [master](https://github.com/bottkars/labbuildr/wiki/Master)
+* Memory: ECS Single node from 2.2 onwards runs fine on 12GB Memory ( 16 recommended )
+So make sure your System meets these requirements
+* OS: Centos7 is required, so please download my Centos7 Master from [master] (https://github.com/bottkars/labbuildr/wiki/Master)
 * Networking: You will need an Internet Connection, so make sure a gateway is in place ( nwserver or openwrt/ipcop or whatever you wish )
 
 ###Install Options 
@@ -117,13 +118,8 @@ To start the install , simply type
 There are some additional Switche available, that try to eliminate several Problems during automatic installs,
 like -bugfix and -AdjustTimeouts. My preferred call is
 ```Powershell
-.\install-ecs.ps1 -Defaults -Memory 30720 -Update -bugfix -Disksize 558345748480 -AdjustTimeouts
+.\install-ecs.ps1 -Defaults -Update -Disksize 558345748480 
 ``` 
-The system first checks if the license.xml is available in the sourcedir. If not present, it will download the zip package from the EMC Website.
-
-![ECS Download](https://github.com/bottkars/training/blob/master/blob/ecs_download.png)
-
-After extracting to d:\sources, the installer will continue.
 Once the ECS VM has booted and Linux is up and running, the preparation phase starts to customize the CentOS Master for ECS. This might take a while, and the progress is logged in the VM in /tmp/1_prepare.log
 
 The Powershell window opts out each command, and asks you for retry on failures.
