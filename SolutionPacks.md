@@ -16,6 +16,7 @@ Here is a list of available Solution Packs:
 [install-esxi.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-esxi)  
 [install-hadoop.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-hadoop)  
 [install-isi.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-isi)  
+[install-isi8.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-isi8) 
 [install-puppetmaster.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-puppetmaster)  
 [install-rdostack.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-rdostack)  
 [install-scaleiosvm.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-scaleiosvm)  
@@ -142,7 +143,7 @@ you can monitor object creation with
 tail -f /var/log/vipr/emcvipr-object/ssm.log
 ```  
 if you specified -uiconfig,
-the installwer will stop after step1.
+the installer will stop after step1.
 You now can Use the UI method to configure your ressources and upload the license !
 
 To upload the license, login to the ECS Appliance as written in the above output using **root:ChangeMe**
@@ -223,7 +224,27 @@ ping -c 1 onefs
 Each time another node should respond !
 ![isi_ping](https://github.com/bottkars/training/blob/master/blob/isi_ping.png)   
    
+<h2 id="install-isi8.ps1">install-isi8</h2>
+### about
+install-isi8 automates the download and install of EMC Isilon ONEFS Simulator Clusters with ONEFS 8.0
+### syntax 
+```Powershell
+NAME
+    .\install-isi8.ps1
 
+SYNOPSIS
+    .\install-isi8.ps1 -defaults
+
+
+SYNTAX
+   .\install-isi.ps1 -Defaults [-Nodes <Int32>] [-Startnode <Int32>] [-Disks <Int32>] [-Disksize <String>]
+    [-MasterPath <Object>] [<CommonParameters>]
+
+    .\install-isi.ps1 [-Nodes <Int32>] [-Startnode <Int32>] [-Disks <Int32>] [-Disksize <String>] [-Subnet
+    <Object>] [-BuildDomain <String>] [-MasterPath <Object>] [-vmnet <Object>] [-Sourcedir <Object>] [<CommonParameters>]
+```  
+###example###
+run install-isi8.ps1 -defaults 
 <h2 id="install-puppetmaster">install-puppetmaster</h2>
 <h2 id="install-rdostack">install-rdostack</h2>
 <h2 id="install-scaleiosvm">install-scaleiosvm</h2>
