@@ -16,7 +16,7 @@ Here is a list of available Solution Packs:
 [install-esxi.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-esxi)  
 [install-hadoop.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-hadoop)  
 [install-isi.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-isi)  
-[install-isi8.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-isi8) 
+[install-isi8.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-isi8)   
 [install-puppetmaster.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-puppetmaster)  
 [install-rdostack.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-rdostack)  
 [install-scaleiosvm.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-scaleiosvm)  
