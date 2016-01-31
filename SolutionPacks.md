@@ -1,4 +1,4 @@
-﻿#about SolutionPacks#
+#about SolutionPacks#
 Solution Packs are standalone builds of VM´s that may run with Labbuildr labs, but do not require them.
 They can leverage the DCnode and DNS infrastructure, but also can use your own Settings.
 By using the -Defaults Switch, Solution Packs will Point to the (LAB) infrastructure described in Defaults.xml
@@ -69,9 +69,16 @@ Click finish and you are done !
 ![coprhd_dash](https://github.com/bottkars/training/blob/master/blob/coprhd_dash.png).  
 <h2 id="install-ddve">install-ddve</h2>
 <h2 id="install-ecs">install-ecs</h2>
-Install-ecs.ps1 installs an EMC Elastic Cloud Storage Community Edition single node onto your VMware Workstation.
+Install-ecs.ps1 installs an EMC Elastic Cloud Storage 2.1 / 2.2 Community Edition single node onto your VMware Workstation.
+besides standard installing the "standard" form emccode, i added some net fetures to be used with my installer:  
+* Customizable Memory
+* Customizable Disk Size
+* Offline store of ECS Docker Container ( great if you want o deploy on slow networks )
+* Offline store of the Centos7 repository on Sources ( shared amongst all CentOS Scenarios )
 ###requirements
-* Memory: ECS Single node is a heavy Hit on Memory and requires 30GB, but we can downsize to 20GB.So make sure your System meets these requirements
+* Memory:   
+* ECS 2.2 Single node requires 16GB, but we can downsize to 12GB.  
+* ECS 2.1 Single node is a heavy Hit on Memory and requires 30GB, but we can downsize to 20GB.So make sure your System meets these requirements  
 * OS: Centos7 is required, so please download my Centos7 Master from [master](https://github.com/bottkars/labbuildr/wiki/Master)
 * Networking: You will need an Internet Connection, so make sure a gateway is in place ( nwserver or openwrt/ipcop or whatever you wish )
 
@@ -87,12 +94,7 @@ To start the install , simply type
 ```Powershell
 .\install-ecs.ps1  -Defaults -FullClone -Update
 ``` 
-The system first checks if the license.xml is available in the sourcedir. If not present, it will download the zip package from the EMC Website.
-
-![ECS Download](https://github.com/bottkars/training/blob/master/blob/ecs_download.png)
-
-After extracting to d:\sources, the installer will continue.
-Once the ECS VM has booted and Linux is up and running, the preparation phase starts to customize the CentOS Master for ECS. This might take a while, and the progress is logged in the VM in /tmp/1_prepare.log
+After Cloning the Base VM, the preparation phase starts to customize the CentOS Master for ECS. This might take a while, and the progress is logged in the VM in /tmp/1_prepare.log
 
 The Powershell window opts out each command, and asks you for retry on failures.
 ![ecs_preinstall](https://github.com/bottkars/training/blob/master/blob/ecs_preinstall.png)
