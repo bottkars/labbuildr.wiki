@@ -55,7 +55,7 @@ Expand-LAB7Zip [[-Archive] <string>] [[-destination] <string>]  [<CommonParamete
 
 ```
 <h2 id="Get-LABDefaults">Get-LABDefaults</h2>  
->This will list the Default Values of the Default.xml, used by [Build-Lab] and Scenarios
+This will list the Default Values of the Default.xml, used by [Build-Lab] and Scenarios
 an example  
 ```Powershell
 Get-LABDefaults  
