@@ -84,7 +84,7 @@ besides standard installing the "standard" form emccode, i added some net feture
 
 ###Install Options 
 
-install-ecs supports labbuuildr Defaults file with -Defaults
+install-ecs supports labbuuildr Defaults file with -Defaults  
 
 -fullclone creates a full clone instead of a linked, if you want to transfer the vm to another System
 
