@@ -44,11 +44,12 @@ labtools is a Set of helpers that can be used to set lab-specific environment pa
 
 
 <h2 id="Expand-LAB7Zip">Expand-LAB7Zip</h2> 
->Expands 7zip Archives ( most Propably used for masters )
->Uses 7zip from the VMware Path  
+Expands 7zip Archives ( most Propably used for masters )
+Uses 7zip from the VMware Path  
 ```Powershell
 Expand-LAB7Zip [[-Archive] <string>] [[-destination] <string>]  [<CommonParameters>] 
 ```
+
 <h2 id="Expand-LABZip">Expand-LABZip</h2>  
 ```Powershell
 
