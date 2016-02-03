@@ -12,7 +12,7 @@ You can build them on your own ( see sysprep on the right )
 ## Generic Masters
 [Centos7](https://my.syncplicity.com/share/u0msirue1gi2uvf/CentOS7)  
 [OpenSuse13.2](https://my.syncplicity.com/share/yxw6myaepiwhxac/OpenSUSE)  
-[OpenWRT for Labbuildr](https://my.syncplicity.com/share/brnanwsqe0n6wg3/OpenWRT)
+[OpenWRT 15_5 for Labbuildr](https://my.syncplicity.com/share/7dy8qfpn2wwz3sj/OpenWRT_15_5)
 
 
 ## Pre V6 Masters Windows Masters are:
