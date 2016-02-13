@@ -198,6 +198,8 @@ Each time another node should respond !
  <h2 id="install-isi8.ps1">install-isi8</h2>
 ### about
 install-isi8 is used to deploy VM´s for OneFS 8.0. Since the layout of VM´s differs slightly from the 7.x ( no more vvram required, new journal drive ) i decided to make a new installer for ISI8
+A video including Download can be found here:
+![Isilon 8 uncut](https://youtu.be/YkVeem9ecP4)
 ### syntax 
 ```Powershell
 NAME
