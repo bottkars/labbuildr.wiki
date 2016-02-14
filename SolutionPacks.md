@@ -29,7 +29,7 @@ Here is a list of available Solution Packs:
 install-coprhd is an automated installation of EMC´s [Open Source CoprHD](http://coprhd.github.io/) controller    
 ###requirements  
 requires the OpenSuse 13.2 Master from [Master](https://github.com/bottkars/labbuildr/wiki/Master)   
-requires internet connection ( recommend openwrt or nwserver as gateway )
+requires internet connection ( recommend openwrt as gateway from [Master](https://github.com/bottkars/labbuildr/wiki/Master)  )   
 ### defaults
 coprhd uses the ip of xxx.xxx.xxx.245
 ### installation
