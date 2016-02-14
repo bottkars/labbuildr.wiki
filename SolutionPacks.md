@@ -69,6 +69,10 @@ for dns and ntp, use the dcnodes settings
 Click finish and you are done !
 ![coprhd_dash](https://github.com/bottkars/training/blob/master/blob/coprhd_dash.png).  
 <h2 id="install-ddve">install-ddve</h2>
+In order to install DDVE, you first need to signup for the preview on the EMC Site:
+
+![coprhd_inst_pre](https://github.com/bottkars/training/blob/master/blob/ddve_sign.png). 
+
 <h2 id="install-ecs">install-ecs</h2>
 Install-ecs.ps1 installs an EMC Elastic Cloud Storage 2.1 / 2.2 Community Edition single node onto your VMware Workstation.
 besides standard installing the "standard" form emccode, i added some net fetures to be used with my installer:  
