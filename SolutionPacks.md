@@ -73,6 +73,21 @@ In order to install DDVE, you first need to signup for the preview on here: [DDV
 
 ![ddve_sign](https://github.com/bottkars/training/blob/master/blob/ddve_sign.png). 
 
+no additional master is required. the install-ddve will convert the ddve into a vmware-workstation format. 
+just copy / extract the zip file to your sources directory ( default c:\sources )
+to start the installation, just run 
+
+```Powershell
+.\install-ddve.ps1 -Defaults  
+``` 
+![ddve_import](https://github.com/bottkars/training/blob/master/blob/ddve_import.png). 
+the vm converter will convert the ddve to our desired ddve master.
+
+then a new vm is provisioned.
+after the vm is up and running, configure the vm according to the config sheet:  
+![ddve_finish](https://github.com/bottkars/training/blob/master/blob/ddve_finish.png)
+  
+
 <h2 id="install-ecs">install-ecs</h2>
 Install-ecs.ps1 installs an EMC Elastic Cloud Storage 2.1 / 2.2 Community Edition single node onto your VMware Workstation.
 besides standard installing the "standard" form emccode, i added some net fetures to be used with my installer:  
