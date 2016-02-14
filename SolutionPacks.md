@@ -39,27 +39,26 @@ then run
 ```Powershell
 .\install-coprhd.ps1 -Defaults
 ```  
-The installer will create a linked clone of the suse master. After vmtoolsd is reached, network will be configured automatically.   additional repositories will be added.   the  repository cache will be configured to the sourcedir to reduce downloads  
+The installer will create a linked clone of the suse master. After vmtoolsd is reached, network will be configured automatically.   the  repository cache will be configured to the sourcedir to reduce downloads  
+![coprhd_inst_pre](https://github.com/bottkars/training/blob/master/blob/coprhd_inst_pre.png).
+
+
+After cloning into the CoprHD repository, install-coprhd will call the required Installation and build steps as outlined below,   
 
 ![coprhd_repos](https://github.com/bottkars/training/blob/master/blob/coprhd_repos.png).
 
-The installer now will install the required additional packages. since sometimes ther are dependency failures, this task may be run twice  
-simply apply the message for inst_pre.sh with yes/return   
-  
-![coprhd_inst_pre](https://github.com/bottkars/training/blob/master/blob/coprhd_inst_pre.png).
 
-you can also monitor this step by going into the console/ ssh into .245 and do a 
+
+
+you can also monitor the Installation steps by going into the console/ ssh into .245 and do a 
 ```bash
-tail -f /tmp/inst_pre.sh.log
+tail -f /tmp/installxxx.log
 ```
 ![tail_pre](https://github.com/bottkars/training/blob/master/blob/tail_pre.png). 
-the next step is the compilation of the nginx webserver.
-this should run without any issues.  
-a log is written to _/tmp/build_nginx.sh.log_ 
 the main compilation starts now for the build of the storageos rpm. depending on your internet connection, it may take a wile and may not work from corporate vpn´s (we are accessing blobs on amazon / azure )  
 a detailed log is written to _/tmp/build_coprhd.sh.log_  
 if everything runs fine, the final rpm located in _/root/coprhd-controller/build/RPMS/x86_64/_ will be installed automatically.  
-Storageos starts automatically
+You have to reboot the Host now  
 Browse to https://xxx.xxx.xxx.245 ( give storageos 5 Minutes to warm up )
 login with _root:ChangeMe_ 
 ![coprhd_login](https://github.com/bottkars/training/blob/master/blob/coprhd_login.png).  
