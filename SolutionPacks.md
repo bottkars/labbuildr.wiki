@@ -33,7 +33,8 @@ requires internet connection ( recommend openwrt as gateway from [Master](https:
 ### defaults
 coprhd uses the ip of xxx.xxx.xxx.245
 ### installation
-align your defaults with [labtools]() 
+optionally align your defaults dettings with [labtools]() 
+( if not applying defaults, labbuildr standards will be used )
 then run
 ```Powershell
 .\install-coprhd.ps1 -Defaults
