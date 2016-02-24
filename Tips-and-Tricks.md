@@ -50,6 +50,9 @@ get-vmx AAGNODE | Sort-Object | start-vmx
 
 <h2 id="utils">utils</h2>
 <h2 id="tips">tips</h2>
+###
+[Using ssh keys to Linux VM´s with pageant](https://community.emc.com/blogs/bottk/2016/01/31/labbuildrthe-hidden-secrets-connect-linux-vm-with-putty-and-private-key)
+
 ###passwords
 typically, passwords are stored in the annotation of a vm. the function i use is called set-vmxannotation
 
