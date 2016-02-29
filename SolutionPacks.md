@@ -16,7 +16,7 @@ Here is a list of available Solution Packs:
 [install-hadoop.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-hadoop)  
 [install-isi.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-isi)  
 [install-isi8.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-isi8)  
-[install-rdostack.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-rdostack)  
+[install-openstack.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-openstack)  
 [install-scaleiosvm.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-scaleiosvm)  
 [install-vipr.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-vipr)  
 [install-vnx.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-vnx)  
@@ -238,7 +238,7 @@ SYNTAX
 ###example###
 run install-isi8.ps1 -defaults -nodes 3  
 
-<h2 id="install-rdostack">install-rdostack</h2>
+<h2 id="install-openstack">install-openstack</h2>
 <h2 id="install-scaleiosvm">install-scaleiosvm</h2>
 Install-Scaleiosvm.ps1 Downloads, Imports and configures a ScaleIO "Grid" based on the ScaleIO SVM.
 It is a 2-Step Process.
