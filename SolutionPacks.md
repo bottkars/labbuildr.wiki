@@ -238,7 +238,17 @@ SYNTAX
 ###example###
 run install-isi8.ps1 -defaults -nodes 3  
 
-<h2 id="install-openstack">install-openstack</h2>
+<h2 id="install-openstack">install-openstack</h2>  
+installs a single to 5-Node OpenStack System onto your VMware Workstation.
+
+###requirements
+* Memory:  4GB Per Node   
+* OS: Centos7 is required, so please download my Centos7 Master from [master](https://github.com/bottkars/labbuildr/wiki/Master)
+* Networking: You will need an Internet Connection, so make sure a gateway is in place ( openwrt/ipcop or whatever you wish )
+
+
+
+
 <h2 id="install-scaleiosvm">install-scaleiosvm</h2>
 Install-Scaleiosvm.ps1 Downloads, Imports and configures a ScaleIO "Grid" based on the ScaleIO SVM.
 It is a 2-Step Process.
