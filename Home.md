@@ -29,12 +29,12 @@ It is part of the Download and the automated Update Process
 <h2 id="Hardware Requirements">Hardware requirements</h2>
 * **Drive techonology**
 labbuildr uses VMware "linked clones" to build VM´s of a Master.
-Thus, a SSD is highly recommended.
+Thus, a_** SSD is highly recommended**_.
 * **Free Space**
-Depends on Scenraios to be Deployed. Minimum Recommendation is 40GB free space.
+Depends on Scenraios to be Deployed. Minimum Recommendation is _**40GB free space**_.
 I use a Dedicated 1TB SSD´s Hosting Multiple Instances of labbuildr
 * **Memory**
-The amount of Memory fairly Depends on how Many VM´s you will run. You may Start with a 8GB Machine, but 16GB on your PC is highly recommended  
+The amount of Memory fairly Depends on how Many VM´s you will run. You may Start with a _**8GB Machine, but 16GB**_ on your PC is highly recommended  
 * **Virtualization enbled in Bios**  
 Check that VT Bit and virtualization is enabled in you Computers Bios   
 ***For Lenovo:***  
