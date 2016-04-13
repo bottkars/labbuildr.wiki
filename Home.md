@@ -44,13 +44,13 @@ In Security enable both, Intel Virtualization Technology and VT-d Feature
 
 <h2 id="Software Requirements">Software requirements</h2>
 Make Sure _**.Net Framework**_ is a least 4.5   
-Download .Net Framework here: [.Net 4.5](http://www.microsoft.com/en-us/download/details.aspx?id=30653)
+Download .Net Framework here: [.Net 4.5](http://www.microsoft.com/en-us/download/details.aspx?id=30653)   
 Make sure **Powershell** is 3 or greater and _executionpolicy is unrestricted / bypass_   
 ```Powershell
 set-executionpolicy -executionpolicy unrestricted
 ```
-Download Windows Management Framework4 with _**Powershell 4**_ ( Requires also .Net 4.5 ) here     
+Download Windows Management Framework4 with _**Powershell 4**_ ( Requires also .Net 4.5 ) here:
 [WMF4](http://www.microsoft.com/en-US/download/details.aspx?id=40855)  
      
-_**VMware Wokstation**_ at leat 10, get latest here [VMware 12 Trial](https://download3.vmware.com/software/wkst/file/VMware-workstation-full-12.1.0-3272444.exe)
+_**VMware Wokstation**_ at leat 11, 12 recommended, get latest here: [VMware 12 Trial](https://download3.vmware.com/software/wkst/file/VMware-workstation-full-12.1.0-3272444.exe)
  
