@@ -46,6 +46,26 @@ In Security enable both, Intel Virtualization Technology and VT-d Feature
 * Make Sure _**.Net Framework**_ is a least 4.5   
 Download .Net Framework here: [.Net 4.5](http://www.microsoft.com/en-us/download/details.aspx?id=30653)   
 * Make sure **Powershell** is 3 or greater and _executionpolicy is unrestricted / bypass_   
+to Check PS Version   
+enter start-->run-->powershell.exe   
+at Powershell Prompt enter   
+```Powershell
+$PSVersionTable
+```
+PSVersion Valie should report at least 3.0
+```Powershell
+Name                           Value
+----                           -----
+PSVersion                      4.0
+WSManStackVersion              3.0
+SerializationVersion           1.1.0.1
+CLRVersion                     4.0.30319.34209
+BuildVersion                   6.3.9600.17400
+PSCompatibleVersions           {1.0, 2.0, 3.0, 4.0}
+PSRemotingProtocolVersion      2.2
+
+```
+To set Execution Policy for allowing Powershell Scripts open Powersjhell as Administrator an run    
 ```Powershell
 set-executionpolicy -executionpolicy unrestricted
 ```
