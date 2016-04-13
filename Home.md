@@ -52,7 +52,7 @@ at Powershell Prompt enter
 ```Powershell
 $PSVersionTable
 ```
-PSVersion Valie should report at least 3.0
+PSVersion Value should report at least 3.0
 ```Powershell
 Name                           Value
 ----                           -----
@@ -65,7 +65,7 @@ PSCompatibleVersions           {1.0, 2.0, 3.0, 4.0}
 PSRemotingProtocolVersion      2.2
 
 ```
-To set Execution Policy for allowing Powershell Scripts open Powersjhell as Administrator an run    
+To set Execution Policy for allowing Powershell Scripts open Powershell as Administrator an run    
 ```Powershell
 set-executionpolicy -executionpolicy unrestricted
 ```
