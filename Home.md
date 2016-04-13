@@ -37,7 +37,7 @@ I use a Dedicated 1TB SSD´s Hosting Multiple Instances of labbuildr
 The amount of Memory fairly Depends on how Many VM´s you will run. You may Start with a 8GB Machine, but 16GB on your PC is highly recommended  
 * **Virtualization enbled in Bios**  
 Check that VT Bit and virtualization is enabled in you Computers Bios   
-****For Lenovo:****  
+***For Lenovo:***  
 Press enter to interrupt Startup, the F1 for BIOS  
 In Security enable both, Intel Virtualization Technology and VT-d Feature
 
