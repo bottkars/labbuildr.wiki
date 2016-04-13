@@ -49,8 +49,8 @@ Make sure **Powershell** is 3 or greater and _executionpolicy is unrestricted / 
 ```Powershell
 set-executionpolicy -executionpolicy unrestricted
 ```
-Download Windows Management Framework4 with _**Powershell 4**_ ( Requires also .Net 4.5 ) here:
-[WMF4](http://www.microsoft.com/en-US/download/details.aspx?id=40855)  
+Download  _**Powershell 4**_ ( Requires also .Net 4.5 ) here:
+[WMF4 with Powershell](http://www.microsoft.com/en-US/download/details.aspx?id=40855)  
      
 _**VMware Wokstation**_ at least 11, 12 recommended, get latest here: [VMware 12 Trial](https://download3.vmware.com/software/wkst/file/VMware-workstation-full-12.1.0-3272444.exe)
  
