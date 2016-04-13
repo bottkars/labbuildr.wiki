@@ -35,6 +35,11 @@ Depends on Scenraios to be Deployed. Minimum Recommendation is 40GB free space.
 I use a Dedicated 1TB SSD´s Hosting Multiple Instances of labbuildr
 * **Memory**
 The amount of Memory fairly Depends on how Many VM´s you will run. You may Start with a 8GB Machine, but 16GB on your PC is highly recommended  
+* **Virtualization enbled in Bios**  
+Check that VT Bit and virtualization is enabled in you Computers Bios 
+For Lenovo:  
+Press enter to interrupt Startup, the F1 for BIOS  
+In Security enable both, Intel Virtualization Technology and VT-d Feature
 
 
 <h2 id="Software Requirements">Software requirements</h2>
@@ -45,4 +50,5 @@ set-executionpolicy -executionpolicy unrestricted
 Windows Management Framework4 with Powershell 4 ( Requires also .Net 4.5 )  
 Download [WMF4](http://www.microsoft.com/en-US/download/details.aspx?id=40855)  
 Download [.Net 4.5](http://www.microsoft.com/en-us/download/details.aspx?id=30653) 
+VMware Wokstation at leat 10, get latest here
  
