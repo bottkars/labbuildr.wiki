@@ -9,6 +9,7 @@ You can build them on your own ( see sysprep on the right )
 ## available labbuildr.2016 Windows masters:    
 [2012R2FallUpdate V1](https://my.syncplicity.com/share/mvbhho1ygjppztf/2012R2FallUpdateV1)    
 [2016TP4](https://my.syncplicity.com/share/1sgcbhw5qtysunu/2016TP4)
+[2016TP5](https://my.syncplicity.com/share/iscettkc7klkvhi/2016TP5)
 ## Generic Masters
 [Centos7](https://my.syncplicity.com/share/u0msirue1gi2uvf/CentOS7)  
 [OpenSuse13.2](https://my.syncplicity.com/share/yxw6myaepiwhxac/OpenSUSE)  
