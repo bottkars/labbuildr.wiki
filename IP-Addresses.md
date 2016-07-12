@@ -21,7 +21,7 @@ Adress | Usage | Type
 .10 | DCnode | Windows
 .11 | NWserver / Itegrated Gateway | Windows
 .12 | Networker Virtual Edition | Static A-Record 
-.14 | AppSync | Static A-Record 
+.14 | AppSync | Windows 
 .15 | Puppet Open Source | Static A-Record
 .16 | Puppet Enterprise | Static A-Record
 .17 | ViPR SRM Binary Install | Windows
