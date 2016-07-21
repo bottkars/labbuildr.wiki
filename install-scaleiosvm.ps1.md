@@ -17,4 +17,10 @@ if no svm to import is found, you will be asked fro download ( can be surpressed
 
 the download i then started by using the labbuildr command receive-labscaleio
 
-![image](https://cloud.githubusercontent.com/assets/8255007/17014288/1ee2a4f4-4f24-11e6-8970-17ce85e6d507.png)
+![image](https://cloud.githubusercontent.com/assets/8255007/17014288/1ee2a4f4-4f24-11e6-8970-17ce85e6d507.png)  
+
+during the import, you may see some warnings from the ova tool, you can just ignore them. 
+when the import is successfull, the command for creating a default ScaleIO Cluster  is presented:
+
+![image](https://cloud.githubusercontent.com/assets/8255007/17014369/8937e4ae-4f24-11e6-9e04-7509cecafe44.png)
+ 
