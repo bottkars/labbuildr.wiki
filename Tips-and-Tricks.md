@@ -2,6 +2,10 @@ Here is a list of Usefull [commands](https://github.com/bottkars/labbuildr/wiki/
 
 Always start the Labbuildr Environment from Powershell.
 The Desktop Shortcut will automatically run the required profile.ps1
+<h2 id="commands">network</h2>
+to access you VM´s from your host on the (default) vmnet 2, connect a host virtual adapter to it and set the network to default 192.168.2.0 
+![image](https://cloud.githubusercontent.com/assets/8255007/17013871/5dbe8434-4f21-11e6-8dba-6237d9cdc6bb.png)
+
 
 <h2 id="commands">commands</h2>
 The "Mother" of all commands is get-vmx
