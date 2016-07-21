@@ -1,5 +1,7 @@
 ## install-scaleiosvm   
 
+![image](https://cloud.githubusercontent.com/assets/8255007/17015009/11a78116-4f28-11e6-8255-c8ded6529acc.png)
+
 install-scaleiosvm installs a 3-Node ScaleIO Cluster based upon the ScaleIO VMware Storage Virtual Machine ( SVM ).  
 the process is devided in 2 steps:
 * [import](https://github.com/bottkars/labbuildr/wiki/install-scaleiosvm.ps1#import)
@@ -36,5 +38,17 @@ after the basesnapshot is done, 3 VM´s are cerated, and each get a default of 3
 
 in the node configuration sequence, labbuildr will show the commands issued to the nodes for base configuration and scaleio software installation  
 ![image](https://cloud.githubusercontent.com/assets/8255007/17014792/dc52ed8a-4f26-11e6-9a70-064997d7739a.png)
+
+in the configure scaleio section, a Default Scaleio Cluster is created
+
+all commands issued are shown in the output
+![image](https://cloud.githubusercontent.com/assets/8255007/17014930/90edbfb8-4f27-11e6-862d-eb1a86fbfb5a.png)
+thw comlete installation shouls be donw within 6 Minutes:
+
+![image](https://cloud.githubusercontent.com/assets/8255007/17014987/ed79e248-4f27-11e6-9741-432deb766c86.png)
+
+
+
+![image](https://cloud.githubusercontent.com/assets/8255007/17015009/11a78116-4f28-11e6-8255-c8ded6529acc.png)
 
 
