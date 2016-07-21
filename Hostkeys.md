@@ -9,14 +9,14 @@ the first task is to generate a key using PuttyGen
 ![image](https://cloud.githubusercontent.com/assets/8255007/17013529/7a02a046-4f1f-11e6-9a5c-3eb626cc36eb.png)
 we then copy the key ( without ssh-RSA and the comment ) into the clipboard, and then save the file in a location for your private key.  
 This is what the key might look like:  
-`ssh-rsa AAAAB3NzaC1yc2EAAAABJQAAAIEAg7OXLsHkxRL+UQNk0tk/DubRM8cKph753jzNEOu8OQUgmkAp38tTN2Ao3vpj2DTwkI8OQ3nzsIyKfK6ceYHLdOB3Bkmvea8MapHujJPRNSydvmOyHMWGMXeAm5jG1og0v1OLRnB/eeLrJi3rG9WrLCLYvWzAdpH95F+QcomDI10=`
+`ssh-rsa AAAAB3NzaC1yc2EAAAABJQAAAIEAg7OXLsHkxRL+UQNk0tk/DubRM8cKph753jzNEOu8OQUgmkAp38tTN2Ao3vpj2DTwkI8OQ3nzsIyKfK6ceYHLdOB3Bkmvea8MapHujJPRNSydvmOyHMWGMXeAm5jG1og0v1OLRnB/eeLrJi3rG9WrLCLYvWzAdpH95F+QcomDI10=`  
 next, we open the labbuildr powershell. 
 within labbuildr powershell, there is a command called Set-LABHostKey  
-simply run
+simply run  
 
 ```Powershell
 Set-LABHostKey -HostKey "ssh-rsa AAAAB3NzaC1yc2EAAAABJQAAAIEAg7OXLsHkxRL+UQNk0tk/DubRM8cKph753jzNEOu8OQUgmkAp38tTN2Ao3vpj2DTwkI8OQ3nzsIyKfK6ceYHLdOB3Bkmvea8MapHujJPRNSydvmOyHMWGMXeAm5jG1og0v1OLRnB/eeLrJi3rG9WrLCLYvWzAdpH95F+QcomDI10="
-```
+```  
 This will add the hostkey to the defaults.xml file
 most deployments with linux files will now add the private key to the root/solution user authorized_keys
 This is the example code for a standard vm deployment executed in my scripts:
