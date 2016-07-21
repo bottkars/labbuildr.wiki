@@ -3,7 +3,8 @@
 install-haddop installs a default hadoop setup in your vmware workstation, based upon centos7
 to start the installation, simply run
 ```Powershell
-.\install-hadoop.ps1 -Defaults```
+.\install-hadoop.ps1 -Defaults
+```
 if no operating system master for centos is found, it will be downloaded automatically from labbuildr repo on azure.  
 haddop will be loaded from the hadoop repo with the latest/specified version
 once the linked clone is created, the basic node configuration is started
