@@ -39,4 +39,16 @@ once the system can login to the ecs site, the docker container is set to start 
 next, the initial configuration of namespace, pools, datastores, virtual datacenter and users is done:
 ![image](https://cloud.githubusercontent.com/assets/8255007/17017050/0e11a4dc-4f32-11e6-8089-66c574879efd.png)
 
+for first login, please wait until deployment is finished:  
+![image](https://cloud.githubusercontent.com/assets/8255007/17020888/7ef6f9a6-4f44-11e6-88b6-11fdf39217a0.png)
+
+log on to you ecs instance with root/ChangeMe
+![image](https://cloud.githubusercontent.com/assets/8255007/17020983/003d6b76-4f45-11e6-8e04-8b22256b7323.png)
+
+change your password, ecs ui will reload
+![image](https://cloud.githubusercontent.com/assets/8255007/17021032/66168e0a-4f45-11e6-9156-0caa58be802a.png)
+
+when the wizard starts again, click "no thanks, i`ll get started on my own"
+
+![image](https://cloud.githubusercontent.com/assets/8255007/17021075/aecac45e-4f45-11e6-8056-3eea2f2bda7c.png)
 
