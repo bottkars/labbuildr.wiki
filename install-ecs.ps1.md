@@ -26,3 +26,17 @@ after that, various downloads are started and saved to reduce downloads for subs
 * docker image, wich will be saved in $sources\docker, for later use
 
 ![image](https://cloud.githubusercontent.com/assets/8255007/17016402/544d40da-4f2f-11e6-9f39-66e764df742b.png)
+
+once the base installation is finished and the docker container is downloaded,  the script will run the step1 installation from ECS Community Edition
+![image](https://cloud.githubusercontent.com/assets/8255007/17016651/506a2cac-4f30-11e6-872e-d498cec3ccd6.png)
+this will
+* configure disk drives for the ecs system
+* configure the network / hostname for the container 
+* tweak some settngs in the ecs container to run as single node
+the step will take some minutes and is finished once the ecs default website is reachable
+
+once the system can login to the ecs site, the docker container is set to start on boot.
+next, the initial configuration of namespace, pools, datastores, virtual datacenter and users is done:
+![image](https://cloud.githubusercontent.com/assets/8255007/17017050/0e11a4dc-4f32-11e6-8089-66c574879efd.png)
+
+
