@@ -39,4 +39,7 @@ fill in all wizard options as desired, then click continue
 wait until partitioning and rpm installation has been done.
 ![image](https://cloud.githubusercontent.com/assets/8255007/17022324/a29f5f7a-4f4d-11e6-8006-4e11b0f8f09f.png)
 if you want to run Networker Administrator from your VM Host, add the fqdn of your nve to your hosts file
+![image](https://cloud.githubusercontent.com/assets/8255007/17022378/f5d7586e-4f4d-11e6-9a6a-5bb1cb8038da.png)
+
+![image](https://cloud.githubusercontent.com/assets/8255007/17022492/8100f77e-4f4e-11e6-9624-7b4aa2241394.png)
 
