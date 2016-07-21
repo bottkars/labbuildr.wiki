@@ -24,4 +24,17 @@ when the import is successfull, the command for creating a default ScaleIO Clust
 
 ![image](https://cloud.githubusercontent.com/assets/8255007/17014369/8937e4ae-4f24-11e6-9e04-7509cecafe44.png)
  
-## install
+## install 
+the installaion is started with 
+```Powershell
+.\install-scaleiosvm.ps1 -ScaleIOMaster C:\SharedMaster\ScaleIOVM_2nics_2.0.6035.0
+```
+labbuildr will first will check for the specified master and cerate a base snapshot.
+after the basesnapshot is done, 3 VM´s are cerated, and each get a default of 3 additional diskdrives
+
+![image](https://cloud.githubusercontent.com/assets/8255007/17014512/3c8c9072-4f25-11e6-95fe-94dad028c770.png)
+
+in the node configuration sequence, labbuildr will show the commands issued to the nodes for base configuration and scaleio software installation  
+![image](https://cloud.githubusercontent.com/assets/8255007/17014792/dc52ed8a-4f26-11e6-9a70-064997d7739a.png)
+
+
