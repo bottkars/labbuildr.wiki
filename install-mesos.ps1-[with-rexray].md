@@ -42,7 +42,7 @@ each individual node configuration is finished once docker and zookeper are conf
 ![image](https://cloud.githubusercontent.com/assets/8255007/17049283/a5d571a8-4fec-11e6-8bd7-c2c7412c5b1b.png)
 
 once all nodes are configured, the rexray configuration is pushed to the hosts and the rexray service is enabled.
-![image](https://cloud.githubusercontent.com/assets/8255007/17049333/0048dd50-4fed-11e6-9b5f-1a178dc4c686.png)
+![image](https://cloud.githubusercontent.com/assets/8255007/17051495/585c718a-4ff9-11e6-8768-edb87deb2947.png)
 
 a default application not using volume persistence, and a docker postgres container is created using marathon
 
