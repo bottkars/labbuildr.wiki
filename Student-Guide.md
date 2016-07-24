@@ -21,6 +21,8 @@ Prereq for Powershell 3.0/4.0 is Net Framework 4.5
 ````Powershell
 (Get-ItemProperty -Path 'HKLM:\Software\Microsoft\NET Framework Setup\NDP\v4\Full' -ErrorAction SilentlyContinue).Version -ge '4.5*'
 ```
-if the answer is tru, skip to step [0.1.3 Install Powershell](https://github.com/bottkars/labbuildr/wiki/Student-Guide#013-powershell)
-## 0.1.3 Install Powershell 4.0
+if the answer is tru, skip to step [0.1.3 Install Powershell](https://github.com/bottkars/labbuildr/wiki/Student-Guide#013-install-powershell-40) 
+for any other answers, download and run [.Net 4.5.2 Installer](        $Url = "http://download.microsoft.com/download/E/2/1/E21644B5-2DF2-47C2-91BD-63C560427900/NDP452-KB2901907-x86-x64-AllOS-ENU.exe")
+## 0.1.3 install Powershell 4.0
+
 ## 0.1.4 Execution Policy
