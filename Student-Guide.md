@@ -73,3 +73,8 @@ with
 .\install-labbuildr.ps1 -Installpath [path]
 ```
 you may want to set your own path. You can have multiple instances of labbuildr running on your machine, each should get it´s own Path
+start your installation by hitting enter
+![image](https://cloud.githubusercontent.com/assets/8255007/17082574/1c7241ae-5184-11e6-90f6-a1df255e0e7d.png)   
+
+after the installation is finished, read the message that is displayed, and press return to continue. 
+![image](https://cloud.githubusercontent.com/assets/8255007/17082584/53e0cda4-5184-11e6-8c2c-8d3037bbdd87.png)  
