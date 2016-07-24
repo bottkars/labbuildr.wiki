@@ -3,9 +3,15 @@ Manadatory in each class is the preparation of Student Laptops/pc´s
 For Windows 10 users, please make sure no not use edge browser for copy paste operations 
 
 This Guide is divided in Multiple Chapters
-* 
+* [Prerequirements](https://github.com/bottkars/labbuildr/wiki/Student-Guide#01-prerequirements)
 
 ## 0.1 Prerequirements
+In this part, students check / install the required software
+requirements are
+* VMware version 12
+* Powershell Version 3.0 or greater ( 4 gets installed in this guide )
+
+## 0.1.0 VMware 12
 VMware Workstation 12 is recommended for the class. get you eval copy here [VMware 12 eval](https://download3.vmware.com/software/wkst/file/VMware-workstation-full-12.1.1-3770994.exe) 
 EMCer can get their Licence Key here: [EMC VMware eval Keys](https://community.emc.com/docs/DOC-36202) ( login required )  
 ## 0.1.1 Check Powershell Version
@@ -46,3 +52,16 @@ in the new powershell window, enter
 Set-ExecutionPolicy -ExecutionPolicy Unrestricted
 ```
 ![image](https://cloud.githubusercontent.com/assets/8255007/17082406/3a145c1c-517d-11e6-8626-7d39d91d297a.png)
+close the admin window.  
+from the other powershell session, enter
+```Powershell
+Get-ExecutionPolicy
+```
+_hint: use up / down keys :-) _  
+it should be unrestricted now
+![image](https://cloud.githubusercontent.com/assets/8255007/17082427/4831ce0a-517e-11e6-848a-343f3db854ce.png) 
+## 1.0 install labbuildr
+now we are going to install labbuildr
+
+copy the content of [labbuildr installer](https://gist.githubusercontent.com/bottkars/212bc227190f47dbe4ef71b4bc5c1f9a/raw/labbuildr%2520installer) to your powershell window ( note: edge might block this )
+
