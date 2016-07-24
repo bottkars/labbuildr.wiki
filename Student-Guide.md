@@ -60,7 +60,10 @@ Get-ExecutionPolicy
 _hint: use up / down keys_  
 it should be set to _unrestricted_ now
 ![image](https://cloud.githubusercontent.com/assets/8255007/17082427/4831ce0a-517e-11e6-848a-343f3db854ce.png)   
-## 1.0 install labbuildr
+## 1.0 install and run labbuildr
+In this section Studends wll install labbuildr, review basic settings and get introduced to some basic commands  
+
+## 1.1 installation
 in this chapter, students will learn how to install labbuildr.  
 this section can be re-used as a guide to install multiple instances of labbuildr
 to install labbuildr, copy the content of [ get labbuildr installer](https://gist.githubusercontent.com/bottkars/212bc227190f47dbe4ef71b4bc5c1f9a/raw/labbuildr%2520installer) to your powershell window ( note: edge might block this )
@@ -78,3 +81,4 @@ start your installation by hitting enter
 
 after the installation is finished, read the message that is displayed, and press return to continue. 
 ![image](https://cloud.githubusercontent.com/assets/8255007/17082584/53e0cda4-5184-11e6-8c2c-8d3037bbdd87.png)  
+you should now have a labbuildr2016 icon on your desktop ( the name of the icon indicates the directory name )
