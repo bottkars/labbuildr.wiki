@@ -90,3 +90,17 @@ double click on the labbuildr icon on your desktop
 your labbuildr window should start.  
 the actual version(s) will be displayed, and a summary of current labbuildr settings ( labdefaults )
 ![image](https://cloud.githubusercontent.com/assets/8255007/17082739/3a29dedc-5189-11e6-865c-b72caa1ce39f.png)  
+
+some defaults can now be adjusted to your needs
+## 1.2 adjusting defaults
+## 1.2.1 Masterpath
+a central part of labbuildr are MASTER images, wich represent the Base for OS installations.
+to be space effective, linked clones are used.  
+the MASTERS are stored in a Central repo. the default is c:\sharedmaster
+you can adjust the setting wit 
+´´´Powershell
+Set-LABMasterpath -Masterpath [your path]
+´´´
+Note: use a fast ssd drive, and do NOT use usb, as disconnects will fail you VM.
+
+## 1.2.2 Sources
