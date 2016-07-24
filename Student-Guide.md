@@ -43,15 +43,15 @@ enter
 ```Powershell
  Get-ExecutionPolicy
 ```
-![image](https://cloud.githubusercontent.com/assets/8255007/17082394/c225b6e2-517c-11e6-9f9e-316a67e2cb8d.png)
+![image](https://cloud.githubusercontent.com/assets/8255007/17082394/c225b6e2-517c-11e6-9f9e-316a67e2cb8d.png)  
 If the answer is not unrestricted, we have to set the execution policy. this can only be done as administrator.
 from the taskbar, right-click on your powershell session and select "Run as Administrator"
-![image](https://cloud.githubusercontent.com/assets/8255007/17082399/04bd889a-517d-11e6-9f11-b21ec0053abb.png)
+![image](https://cloud.githubusercontent.com/assets/8255007/17082399/04bd889a-517d-11e6-9f11-b21ec0053abb.png)  
 in the new powershell window, enter
 ```Powershell
 Set-ExecutionPolicy -ExecutionPolicy Unrestricted
 ```
-![image](https://cloud.githubusercontent.com/assets/8255007/17082406/3a145c1c-517d-11e6-8626-7d39d91d297a.png)
+![image](https://cloud.githubusercontent.com/assets/8255007/17082406/3a145c1c-517d-11e6-8626-7d39d91d297a.png)  
 close the admin window.  
 from the other powershell session, enter
 ```Powershell
@@ -59,10 +59,12 @@ Get-ExecutionPolicy
 ```
 _hint: use up / down keys :-) _  
 it should be unrestricted now
-![image](https://cloud.githubusercontent.com/assets/8255007/17082427/4831ce0a-517e-11e6-848a-343f3db854ce.png) 
+![image](https://cloud.githubusercontent.com/assets/8255007/17082427/4831ce0a-517e-11e6-848a-343f3db854ce.png)   
 ## 1.0 install labbuildr
 now we are going to install labbuildr
 
-copy the content of [labbuildr installer](https://gist.githubusercontent.com/bottkars/212bc227190f47dbe4ef71b4bc5c1f9a/raw/labbuildr%2520installer) to your powershell window ( note: edge might block this )
+copy the content of [ get labbuildr installer](https://gist.githubusercontent.com/bottkars/212bc227190f47dbe4ef71b4bc5c1f9a/raw/labbuildr%2520installer) to your powershell window ( note: edge might block this )
 ![image](https://cloud.githubusercontent.com/assets/8255007/17082498/9f4200fa-5180-11e6-96be-7c393cdb5ade.png)
 
+the tool will download the installer from git, and will end with the default installation program.  
+before starting the insta
