@@ -57,14 +57,19 @@ from the other powershell session, enter
 ```Powershell
 Get-ExecutionPolicy
 ```
-_hint: use up / down keys :-) _  
-it should be unrestricted now
+_hint: use up / down keys_  
+it should be set to _unrestricted_ now
 ![image](https://cloud.githubusercontent.com/assets/8255007/17082427/4831ce0a-517e-11e6-848a-343f3db854ce.png)   
 ## 1.0 install labbuildr
-now we are going to install labbuildr
-
-copy the content of [ get labbuildr installer](https://gist.githubusercontent.com/bottkars/212bc227190f47dbe4ef71b4bc5c1f9a/raw/labbuildr%2520installer) to your powershell window ( note: edge might block this )
+in this chapter, students will learn how to install labbuildr.  
+this section can be re-used as a guide to install multiple instances of labbuildr
+to install labbuildr, copy the content of [ get labbuildr installer](https://gist.githubusercontent.com/bottkars/212bc227190f47dbe4ef71b4bc5c1f9a/raw/labbuildr%2520installer) to your powershell window ( note: edge might block this )
 ![image](https://cloud.githubusercontent.com/assets/8255007/17082498/9f4200fa-5180-11e6-96be-7c393cdb5ade.png)
 
 the tool will download the installer from git, and will end with the default installation program.  
-before starting the insta
+before starting the installer, check where you want to install. the default location is c:\labbuildr2016 
+with 
+```Powershell
+.\install-labbuildr.ps1 -Installpath [path]
+```
+you may want to set your own path. You can have multiple instances of labbuildr running on your machine, each should get it´s own Path
