@@ -64,4 +64,5 @@ it should be unrestricted now
 now we are going to install labbuildr
 
 copy the content of [labbuildr installer](https://gist.githubusercontent.com/bottkars/212bc227190f47dbe4ef71b4bc5c1f9a/raw/labbuildr%2520installer) to your powershell window ( note: edge might block this )
+![image](https://cloud.githubusercontent.com/assets/8255007/17082498/9f4200fa-5180-11e6-96be-7c393cdb5ade.png)
 
