@@ -7,7 +7,7 @@ VMware Workstation 12 is recommended for the class. get you eval copy here [VMwa
 EMCer can get their Licence Key here: [EMC VMware eval Keys](https://community.emc.com/docs/DOC-36202) ( login required )  
 ## 0.1.1 Check Powershell Version
 labbuildr uses powershell for all automation tasks. A minimum Version of 3.0 is required.    
-to check the powershell version, use [win+R] to open a run prompt, and enter "powershell.exe"
+to check the powershell version, use keyboard shortcut [WIN+R] to open a run prompt, and enter "powershell.exe"
 ![image](https://cloud.githubusercontent.com/assets/8255007/17082305/27b8e622-5179-11e6-9800-f7ee6c4d6ada.png)
 a new powershell window opens.
 at the prompt, enter
@@ -24,5 +24,22 @@ Prereq for Powershell 3.0/4.0 is Net Framework 4.5
 if the answer is tru, skip to step [0.1.3 Install Powershell](https://github.com/bottkars/labbuildr/wiki/Student-Guide#013-install-powershell-40) 
 for any other answers, download and run [.Net 4.5.2 Installer](        $Url = "http://download.microsoft.com/download/E/2/1/E21644B5-2DF2-47C2-91BD-63C560427900/NDP452-KB2901907-x86-x64-AllOS-ENU.exe")
 ## 0.1.3 install Powershell 4.0
+Powershell (4.0) is part of Windows Management Framework (WMF) 4.0.   
+Download and run WMF 4.0  from here [WMF 4.0 x64](https://download.microsoft.com/download/3/D/6/3D61D262-8549-4769-A660-230B67E15B25/Windows6.1-KB2819745-x64-MultiPkg.msu)
 
 ## 0.1.4 Execution Policy
+Powershell resticts the execution of scripts with Execution Policy´s. Depending on your Version of OS, this might be a different setting. We need an unrestricted setting for labbuildr, to allow for run the downloaded code from GitHub.
+If you do not have a Powershell Windows Open, do so now with [WIN+R] powershell.exe
+enter
+```Powershell
+ Get-ExecutionPolicy
+```
+![image](https://cloud.githubusercontent.com/assets/8255007/17082394/c225b6e2-517c-11e6-9f9e-316a67e2cb8d.png)
+If the answer is not unrestricted, we have to set the execution policy. this can only be done as administrator.
+from the taskbar, right-click on your powershell session and select "Run as Administrator"
+![image](https://cloud.githubusercontent.com/assets/8255007/17082399/04bd889a-517d-11e6-9f11-b21ec0053abb.png)
+in the new powershell window, enter
+```Powershell
+Set-ExecutionPolicy -ExecutionPolicy Unrestricted
+```
+![image](https://cloud.githubusercontent.com/assets/8255007/17082406/3a145c1c-517d-11e6-8626-7d39d91d297a.png)
