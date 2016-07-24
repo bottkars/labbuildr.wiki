@@ -2,7 +2,10 @@ This Student Guide is used to run labbuildr classes.
 Manadatory in each class is the preparation of Student Laptops/pc´s
 For Windows 10 users, please make sure no not use edge browser for copy paste operations 
 
-## 0.1 Install required Software
+This Guide is divided in Multiple Chapters
+* 
+
+## 0.1 Prerequirements
 VMware Workstation 12 is recommended for the class. get you eval copy here [VMware 12 eval](https://download3.vmware.com/software/wkst/file/VMware-workstation-full-12.1.1-3770994.exe) 
 EMCer can get their Licence Key here: [EMC VMware eval Keys](https://community.emc.com/docs/DOC-36202) ( login required )  
 ## 0.1.1 Check Powershell Version
