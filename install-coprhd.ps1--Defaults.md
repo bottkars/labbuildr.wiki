@@ -1,6 +1,10 @@
 ## install-coprhd
 
 install-coprhd.ps1 will install the latest coprhd ( open-source emc vipr, see )
+start the deployment with  
+```Powershell
+.\install-coprhd.ps1 -Defaults
+```
 as a base, an OpenSuse Master image is required and will be downloaded from labbuildr repo on azure.  
 ![image](https://cloud.githubusercontent.com/assets/8255007/17092565/dcacb8cc-5243-11e6-9ae2-3f62bdd652e9.png)  
 
