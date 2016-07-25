@@ -20,32 +20,6 @@ once the build of CoprHD ( StorageOS ) is finished, it will be installed by defa
 a reboot may be required after installation.
 
 
-![image](https://cloud.githubusercontent.com/assets/8255007/17093022/cdac3f20-5246-11e6-90e1-419351fb7be8.png)
 
 ![image](https://cloud.githubusercontent.com/assets/8255007/17093640/bbdccc98-524a-11e6-8a7f-c515f20d026b.png)
-
-
-right after the basic network configs and ssh configuration is finished, the machine will clone into CoprHD on GitHub
-all bash command issued will be displayed form invoke-vmxbash ( vmxtoolkit bash for powershell ) with a state of success or failed.   
-
-![image](https://cloud.githubusercontent.com/assets/8255007/17092792/400b9bc6-5245-11e6-9dab-8c0204eb6c7c.png)    
-the log written under /tmp for the installation can be viewed from inside the vm with
-```bash
-tail -f /tmp/installPackages.log
-```
-the log used can be taken form the powershell command ( in this example installPackages.log ).  
-![image](https://cloud.githubusercontent.com/assets/8255007/17092863/c2c79056-5245-11e6-983f-be7b7d32b946.png)   
-
-a zypper cache is installed in your sources directory, to speed up subsequent deployments of coprhd.  
-![image](https://cloud.githubusercontent.com/assets/8255007/17092915/1a1be35c-5246-11e6-8d21-3a65cd2ceff1.png)  
-
-the same applies to the build process of CoprHD  
-![image](https://cloud.githubusercontent.com/assets/8255007/17092991/a6017a58-5246-11e6-9bc8-8b21658aae8e.png)  
-
-![image](https://cloud.githubusercontent.com/assets/8255007/17093022/cdac3f20-5246-11e6-90e1-419351fb7be8.png)
-
-
- 
-
-
 
