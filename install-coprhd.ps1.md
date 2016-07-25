@@ -31,15 +31,20 @@ a zypper cache is installed in your sources directory, to speed up subsequent de
 ![image](https://cloud.githubusercontent.com/assets/8255007/17092915/1a1be35c-5246-11e6-8d21-3a65cd2ceff1.png)  
 
 the same applies to the build process of CoprHD  
-![image](https://cloud.githubusercontent.com/assets/8255007/17092991/a6017a58-5246-11e6-9bc8-8b21658aae8e.png)  
+![image](https://cloud.githubusercontent.com/assets/8255007/17092991/a6017a58-5246-11e6-9bc8-8b21658aae8e.png)    
 
-![image](https://cloud.githubusercontent.com/assets/8255007/17093022/cdac3f20-5246-11e6-90e1-419351fb7be8.png)
+![image](https://cloud.githubusercontent.com/assets/8255007/17093022/cdac3f20-5246-11e6-90e1-419351fb7be8.png)  
 
 once CoprHD is installed, the deployment has finished.  
-![image](https://cloud.githubusercontent.com/assets/8255007/17093875/2cf0a188-524c-11e6-8e03-bcb603f67dc0.png)
+![image](https://cloud.githubusercontent.com/assets/8255007/17093875/2cf0a188-524c-11e6-8e03-bcb603f67dc0.png)  
 in order to access the UI for further configuration, you may need to restart the vm.
+login to the ui with root/ChangeMe
+![image](https://cloud.githubusercontent.com/assets/8255007/17093640/bbdccc98-524a-11e6-8a7f-c515f20d026b.png)  
+during the initail setup, you are asked to change the passwords:  
+![image](https://cloud.githubusercontent.com/assets/8255007/17093970/b1d5da58-524c-11e6-86b4-c54383b262a5.png)  
+enter your dns server ( e.g. dcnode and or OpenWRT ) as well as ntp server. if building in default labbuildr environment, the dcnode can be used as ntp.  
+![image](https://cloud.githubusercontent.com/assets/8255007/17094033/fee1e8a0-524c-11e6-8977-f30009eddf5b.png)  
 
-![image](https://cloud.githubusercontent.com/assets/8255007/17093640/bbdccc98-524a-11e6-8a7f-c515f20d026b.png)
 
  
 
