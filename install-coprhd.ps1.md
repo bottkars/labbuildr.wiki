@@ -1,6 +1,6 @@
 ## install-coprhd
 
-install-coprhd.ps1 will install the latest coprhd ( open-source emc vipr, see https://coprhd.github.io/ )
+install-coprhd.ps1 will install the latest coprhd ( open-source emc vipr, see https://coprhd.github.io/ ).  
 start the deployment with  
 ```Powershell
 .\install-coprhd.ps1 -Defaults
