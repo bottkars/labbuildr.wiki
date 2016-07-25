@@ -85,10 +85,10 @@ you should now have a labbuildr2016 icon on your desktop ( the name of the icon 
 
 ## 1.2 run labbuildr
 double click on the labbuildr icon on your desktop
-![image](https://cloud.githubusercontent.com/assets/8255007/17082705/d46c0c74-5187-11e6-9934-5b57f990d139.png)
+![image](https://cloud.githubusercontent.com/assets/8255007/17082705/d46c0c74-5187-11e6-9934-5b57f990d139.png)  
 
 your labbuildr window should start.  
-the actual version(s) will be displayed, and a summary of current labbuildr settings ( labdefaults )
+the actual version(s) will be displayed, and a summary of current labbuildr settings ( labdefaults )  
 ![image](https://cloud.githubusercontent.com/assets/8255007/17082739/3a29dedc-5189-11e6-865c-b72caa1ce39f.png)  
 
 some defaults can now be adjusted to your needs
@@ -103,4 +103,17 @@ Set-LABMasterpath -Masterpath [your path]
 ´´´
 Note: use a fast ssd drive, and do NOT use usb, as disconnects will fail you VM.
 
-## 1.2.2 Sources
+## 1.2.2 Sources  
+sources are the place where software for add on installations like SQL, Sharepoint, ScaleIO, Networker etc are downloaded to.
+Should be on a drive with enough space, USB Stick etc. UNC currently not tested.  
+Default is c:\sources  
+## 1.2.3 MySubnet
+192.168.2.0 is default for all Machines Subnet
+## 1.2.4 vmnet
+Virtual net used by labbuildr machines. doess not need to exist unless you want to connect to your machines from your host  
+for host connection, add the netwwok using the vmware virtual network editor. Create vmnet2 with  
+* dhcp disabled
+* connect host virtual adapte
+
+![image](https://cloud.githubusercontent.com/assets/8255007/17090582/243470fc-5232-11e6-87f5-f8c576eb8690.png)
+ 
