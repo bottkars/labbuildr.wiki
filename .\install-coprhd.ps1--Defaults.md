@@ -28,7 +28,9 @@ a zypper cache is installed in your sources directory, to speed up subsequent de
 
 the same applies to the build process of CoprHD  
 ![image](https://cloud.githubusercontent.com/assets/8255007/17092991/a6017a58-5246-11e6-9bc8-8b21658aae8e.png)  
-![image](https://cloud.githubusercontent.com/assets/8255007/17092996/ad007b10-5246-11e6-9d59-675daca61622.png)
+
+![image](https://cloud.githubusercontent.com/assets/8255007/17093022/cdac3f20-5246-11e6-90e1-419351fb7be8.png)
+
 
  
 
