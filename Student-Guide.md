@@ -4,7 +4,9 @@ For Windows 10 users, please make sure no not use edge browser for copy paste op
 
 This Guide is divided in Multiple Chapters
 * [Prerequirements](https://github.com/bottkars/labbuildr/wiki/Student-Guide#01-prerequirements)
-* [install and run labbuildr](https://github.com/bottkars/labbuildr/wiki/Student-Guide#10-install-and-run-labbuildr)    
+* [install and run labbuildr](https://github.com/bottkars/labbuildr/wiki/Student-Guide#10-install-and-run-labbuildr)  
+* [defaults](https://github.com/bottkars/labbuildr/wiki/Student-Guide#12-adjusting-defaults)
+* [Running VM´s](https://github.com/bottkars/labbuildr/wiki/Student-Guide#13-running-vms)  
 ## 0.1 Prerequirements
 In this part, students check / install the required software
 requirements are
