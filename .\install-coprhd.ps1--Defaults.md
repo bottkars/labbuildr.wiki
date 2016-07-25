@@ -21,10 +21,16 @@ the log written under /tmp for the installation can be viewed from inside the vm
 tail -f /tmp/installPackages.log
 ```
 the log used can be taken form the powershell command ( in this example installPackages.log ).  
+![image](https://cloud.githubusercontent.com/assets/8255007/17092863/c2c79056-5245-11e6-983f-be7b7d32b946.png)   
+
 a zypper cache is installed in your sources directory, to speed up subsequent deployments of coprhd.  
 ![image](https://cloud.githubusercontent.com/assets/8255007/17092915/1a1be35c-5246-11e6-8d21-3a65cd2ceff1.png)  
+
+the same applies to the build process of CoprHD  
+![image](https://cloud.githubusercontent.com/assets/8255007/17092991/a6017a58-5246-11e6-9bc8-8b21658aae8e.png)  
+![image](https://cloud.githubusercontent.com/assets/8255007/17092996/ad007b10-5246-11e6-9d59-675daca61622.png)
+
  
 
 
-![image](https://cloud.githubusercontent.com/assets/8255007/17092863/c2c79056-5245-11e6-983f-be7b7d32b946.png)
 
