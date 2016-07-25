@@ -35,6 +35,11 @@ the same applies to the build process of CoprHD
 
 ![image](https://cloud.githubusercontent.com/assets/8255007/17093022/cdac3f20-5246-11e6-90e1-419351fb7be8.png)
 
+once CoprHD is installed, the deployment has finished.  
+![image](https://cloud.githubusercontent.com/assets/8255007/17093875/2cf0a188-524c-11e6-8e03-bcb603f67dc0.png)
+in order to access the UI for further configuration, you may need to restart the vm.
+
+![image](https://cloud.githubusercontent.com/assets/8255007/17093640/bbdccc98-524a-11e6-8a7f-c515f20d026b.png)
 
  
 
