@@ -15,5 +15,12 @@ make sure to have a proper default gateway / openwrt installed for the virtual m
 right after the basic network configs and ssh configuration is finished, the machine will clone into CoprHD on GitHub
 all bash command issued will be displayed form invoke-vmxbash ( vmxtoolkit bash for powershell ) with a state of success or failed
 
-![image](https://cloud.githubusercontent.com/assets/8255007/17092792/400b9bc6-5245-11e6-9dab-8c0204eb6c7c.png)
+![image](https://cloud.githubusercontent.com/assets/8255007/17092792/400b9bc6-5245-11e6-9dab-8c0204eb6c7c.png)  
+the log written under /tmp for the installation can be viewed from inside the vm with
+```bash
+tail -f /tmp/installPackages.log
+```
+the log used can be taken form the powershell command
+
+![image](https://cloud.githubusercontent.com/assets/8255007/17092863/c2c79056-5245-11e6-983f-be7b7d32b946.png)
 
