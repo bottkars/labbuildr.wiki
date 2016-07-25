@@ -44,6 +44,8 @@ during the initail setup, you are asked to change the passwords:
 ![image](https://cloud.githubusercontent.com/assets/8255007/17093970/b1d5da58-524c-11e6-86b4-c54383b262a5.png)  
 enter your dns server ( e.g. dcnode and or OpenWRT ) as well as ntp server. if building in default labbuildr environment, the dcnode can be used as ntp.  
 ![image](https://cloud.githubusercontent.com/assets/8255007/17094033/fee1e8a0-524c-11e6-8977-f30009eddf5b.png)  
+you may finish now or enter an smtp server. here is an example for using Office365 as smtp relay:  
+![image](https://cloud.githubusercontent.com/assets/8255007/17094103/637494ca-524d-11e6-8b00-0f3980caa0eb.png)
 
 
  
