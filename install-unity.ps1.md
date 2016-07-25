@@ -24,6 +24,10 @@ a new linked clone is created, drives are added ( a default of 2 drives, may be 
 ![image](https://cloud.githubusercontent.com/assets/8255007/17103417/7b6a2816-527e-11e6-9da7-69a5d8960707.png)
 
 allow for the vm to boot, than start with the displayed confif commands on the vm console.
-fro the console, login with service/service
+from the console, login with service/service and run    
+```bash
+svc_initial_config -4 "192.168.2.85 255.255.255.0 192.168.2.4"
+```
+where adding your specific IP requirements
 
 
