@@ -30,4 +30,8 @@ svc_initial_config -4 "192.168.2.85 255.255.255.0 192.168.2.4"
 ```
 where adding your specific IP requirements
 
+the command may fail, if the system is not fully initialized. Just wait some more minites and repeat  
+![image](https://cloud.githubusercontent.com/assets/8255007/17103703/eeeabe76-527f-11e6-8c06-04ef201aee98.png)
+
+
 
