@@ -85,7 +85,7 @@ after the installation is finished, read the message that is displayed, and pres
 you should now have a labbuildr2016 icon on your desktop ( the name of the icon indicates the directory name )
 
 ## 1.2 run labbuildr
-double click on the labbuildr icon on your desktop
+double click on the labbuildr icon on your desktop  
 ![image](https://cloud.githubusercontent.com/assets/8255007/17082705/d46c0c74-5187-11e6-9934-5b57f990d139.png)  
 
 your labbuildr window should start.  
