@@ -22,5 +22,19 @@ you may want to follow the processes inside the vm, but make sure _not_ to click
 
 ![image](https://cloud.githubusercontent.com/assets/8255007/17091388/2fbe3446-523a-11e6-9e7a-2198ff65e50c.png)
 
+each installation step / script is displayed with parameters. a failing script is retryable, or might be re-kicked with different parameters fro within the vm. it is also possible to update a script in failure scenario´s
+
+![image](https://cloud.githubusercontent.com/assets/8255007/17091501/35d6e2dc-523b-11e6-962f-76c530d77fa2.png) 
+
+
+the vm hosts a labbuildr powershell icon on the desktop. this will directly open the scripts directory. dcnode scripts are located in the dcnode folder
+
+![image](https://cloud.githubusercontent.com/assets/8255007/17091624/3fd3295c-523c-11e6-8bc8-ec4de000be80.png)  
+
+![image](https://cloud.githubusercontent.com/assets/8255007/17091643/66d6fb14-523c-11e6-8cd7-a5fccc287e16.png)
+
+
+
+
 
 
