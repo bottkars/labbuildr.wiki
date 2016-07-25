@@ -4,7 +4,7 @@ a domaincontroller is required for a windows based labs an labs requiring servic
 to install a DC, simply enter
 
 ```Powershell
-.\build-lab.ps1 -defaults -DConly
+.\build-lab.ps1 -DConly -defaults 
 ```
 if the default master is not found, labbuildr will ask you for download permission to download from the labbuildr repository on azure.  
 the download may take some minutes depending on your network speed
