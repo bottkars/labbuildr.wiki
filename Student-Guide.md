@@ -65,6 +65,7 @@ In this section Studends wll install labbuildr, review basic settings and get in
 
 ## 1.1 installation
 in this chapter, students will learn how to install labbuildr.  
+make shure vmware workstation is closed. this will allow for deletion of vm´s if required.  
 this section can be re-used as a guide to install multiple instances of labbuildr
 to install labbuildr, copy the content of [ get labbuildr installer](https://gist.githubusercontent.com/bottkars/212bc227190f47dbe4ef71b4bc5c1f9a/raw/labbuildr%2520installer) to your powershell window ( note: edge might block this )
 ![image](https://cloud.githubusercontent.com/assets/8255007/17082498/9f4200fa-5180-11e6-96be-7c393cdb5ade.png)
@@ -113,7 +114,29 @@ Default is c:\sources
 Virtual net used by labbuildr machines. doess not need to exist unless you want to connect to your machines from your host  
 for host connection, add the netwwok using the vmware virtual network editor. Create vmnet2 with  
 * dhcp disabled
-* connect host virtual adapte
+* connect host virtual adapter
+* subnet ip 192.168.2.0
 
 ![image](https://cloud.githubusercontent.com/assets/8255007/17090582/243470fc-5232-11e6-87f5-f8c576eb8690.png)
  
+## 1.3 running vm´s
+in this chapter students will run / download their first vm(s) 
+## 1.3.1 OpenWRT
+OpenWRT is used as a tiny NAT gateway. it routes traffic from your vm´s subnet to the internet and allows VM´s to register ( windows 180 days license ) or download packages ( mainly linux )
+to download an unzip OpenWRT use  
+```Powershell
+![image](https://cloud.githubusercontent.com/assets/8255007/17090679/193660ec-5233-11e6-8724-0f5b3102634e.png)
+Receive-LABOpenWRT -unzip
+```
+once download and extraction is completed, start the OpenWRT VM with
+```Powershell
+start-vmx .\OpenWRT_15_5
+```
+this will start you OpenWRT vm. 
+![image](https://cloud.githubusercontent.com/assets/8255007/17090792/6855e228-5234-11e6-9ad7-de0d5287a8c5.png)  
+in the vm´s console, enter  
+```bash
+ifconfig eth1
+```
+this will show you the dhcp address received by your host  
+![image](https://cloud.githubusercontent.com/assets/8255007/17090840/d67ee196-5234-11e6-84f0-bb85aa812fc1.png)  
