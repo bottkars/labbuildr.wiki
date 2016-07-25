@@ -33,7 +33,7 @@ Prereq for Powershell 3.0/4.0 is Net Framework 4.5
 ````Powershell
 (Get-ItemProperty -Path 'HKLM:\Software\Microsoft\NET Framework Setup\NDP\v4\Full' -ErrorAction SilentlyContinue).Version -ge '4.5*'
 ```
-if the answer is tru, skip to step [0.1.3 Install Powershell](https://github.com/bottkars/labbuildr/wiki/Student-Guide#013-install-powershell-40) 
+if the answer is true, skip to step [0.1.3 Install Powershell](https://github.com/bottkars/labbuildr/wiki/Student-Guide#013-install-powershell-40) 
 for any other answers, download and run [.Net 4.5.2 Installer](        $Url = "http://download.microsoft.com/download/E/2/1/E21644B5-2DF2-47C2-91BD-63C560427900/NDP452-KB2901907-x86-x64-AllOS-ENU.exe")
 ## 0.1.3 install Powershell 4.0
 Powershell (4.0) is part of Windows Management Framework (WMF) 4.0.   
@@ -62,7 +62,14 @@ Get-ExecutionPolicy
 ```
 _hint: use up / down keys_  
 it should be set to _unrestricted_ now
-![image](https://cloud.githubusercontent.com/assets/8255007/17082427/4831ce0a-517e-11e6-848a-343f3db854ce.png)   
+![image](https://cloud.githubusercontent.com/assets/8255007/17082427/4831ce0a-517e-11e6-848a-343f3db854ce.png)  
+## 0.1.5 sign into labbuildr slack channel
+register yourself at http://community.emccode.com/ to get access to the emccode slack.
+once registered, join the labbuildr slack channel at https://codecommunity.slack.com/archives/labbuildr 
+that way i can check students completed the prework. we will use slack during the class for shareing of snippets etc
+
+![image](https://cloud.githubusercontent.com/assets/8255007/17097122/adf88290-525c-11e6-8d9d-0b834c6fd9b0.png)
+ 
 ## 1.0 install and run labbuildr
 In this section Studends wll install labbuildr, review basic settings and get introduced to some basic commands  
 
