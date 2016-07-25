@@ -1,4 +1,4 @@
 you will find support for labbuildr via   
 twitter @sddc_guy    
-(slack tbd. )  
+#slack https://codecommunity.slack.com/archives/labbuildr
 https://community.emc.com/blogs/bottk  
