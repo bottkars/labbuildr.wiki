@@ -146,3 +146,5 @@ this will show you the dhcp address received by your host
 use this ip address ( or MySubnet.4) with your browser to connect to the admin interface 
 ![image](https://cloud.githubusercontent.com/assets/8255007/17090880/2e162586-5235-11e6-8c5f-fd0dcf0e55fb.png)  
 ## 1.3.2 Build a domain controller
+to build the domain controller, follow
+[Build-lab.ps1 -DConly](https://github.com/bottkars/labbuildr/wiki/build-lab.ps1--defaults--DConly)
