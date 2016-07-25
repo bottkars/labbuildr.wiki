@@ -12,11 +12,15 @@ the download may take some minutes depending on your network speed
 once the download has finished, labbuildr will extract the master. please be patient during extraction, as it may take a while.  
 the extracted size of a Server2012R2 base image is approximately 10GB in size.   
 ![image](https://cloud.githubusercontent.com/assets/8255007/17091348/de00a79c-5239-11e6-92fb-37f33850ca56.png)  
-after extraction, labbuildr will create a basenapshot of you master, create a linked clone and start the installtion. it will run in several phases:  
+after extraction, labbuildr will create a basenapshot of you master, create a linked clone and start the installtion.  
+![image](https://cloud.githubusercontent.com/assets/8255007/17091368/0caf97ce-523a-11e6-9243-faf591287f60.png)  
+labbuildr will run several phases:  
 * finish sysprep and configure
 * install ad required roles and features  
-* create ad with required rorles and features  
+* create ad with required rorles and features   
 you may want to follow the processes inside the vm, but make sure _not_ to click into the powershell windows inside the vm. this may pause the running process. 
-![image](https://cloud.githubusercontent.com/assets/8255007/17091368/0caf97ce-523a-11e6-9243-faf591287f60.png)
+
+![image](https://cloud.githubusercontent.com/assets/8255007/17091388/2fbe3446-523a-11e6-9e7a-2198ff65e50c.png)
+
 
 
