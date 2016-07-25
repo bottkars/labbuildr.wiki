@@ -5,5 +5,15 @@ as a base, an OpenSuse Master image is required and will be downloaded from labb
 ![image](https://cloud.githubusercontent.com/assets/8255007/17092565/dcacb8cc-5243-11e6-9ae2-3f62bdd652e9.png)  
 
 after successful download, the base machine is built  
-![image](https://cloud.githubusercontent.com/assets/8255007/17092632/37609630-5244-11e6-89ee-a5f9f41c7bb8.png)  
+![image](https://cloud.githubusercontent.com/assets/8255007/17092632/37609630-5244-11e6-89ee-a5f9f41c7bb8.png)
+the configuration of the machine will be adjusted to meet the requirements of CoprHD
+once the basic machine config is done, the machine will be started and the basic network  configuration is done.
+make sure to have a proper default gateway / openwrt installed for the virtual machine to access the internet.  
+
 ![image](https://cloud.githubusercontent.com/assets/8255007/17092656/559cb00c-5244-11e6-88fb-b70573a27b5f.png)  
+
+right after the basic network configs and ssh configuration is finished, the machine will clone into CoprHD on GitHub
+all bash command issued will be displayed form invoke-vmxbash ( vmxtoolkit bash for powershell ) with a state of success or failed
+
+![image](https://cloud.githubusercontent.com/assets/8255007/17092792/400b9bc6-5245-11e6-9dab-8c0204eb6c7c.png)
+
