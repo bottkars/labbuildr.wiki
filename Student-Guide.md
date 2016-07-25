@@ -65,7 +65,7 @@ it should be set to _unrestricted_ now
 ![image](https://cloud.githubusercontent.com/assets/8255007/17082427/4831ce0a-517e-11e6-848a-343f3db854ce.png)  
 ## 0.1.5 sign into labbuildr slack channel
 register yourself at http://community.emccode.com/ to get access to the emccode slack.
-once registered, join the labbuildr slack channel at https://codecommunity.slack.com/archives/labbuildr 
+once registered, join the labbuildr slack channel at https://codecommunity.slack.com/messages/labbuildr/ 
 that way i can check students completed the prework. we will use slack during the class for shareing of snippets etc
 
 ![image](https://cloud.githubusercontent.com/assets/8255007/17097122/adf88290-525c-11e6-8d9d-0b834c6fd9b0.png)
