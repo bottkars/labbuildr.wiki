@@ -10,10 +10,10 @@ This Guide is divided in Multiple Chapters
 ## 0.1 Prerequirements
 In this part, students check / install the required software
 requirements are
-* VMware version 12
+* VMware Workstationversion 12
 * Powershell Version 3.0 or greater ( 4 gets installed in this guide )
 
-## 0.1.0 VMware 12
+## 0.1.0 VMware Workstation 12
 VMware Workstation 12 is recommended for the class. get you eval copy here [VMware 12 eval](https://download3.vmware.com/software/wkst/file/VMware-workstation-full-12.1.1-3770994.exe) 
 EMCer can get their Licence Key here: [EMC VMware eval Keys](https://community.emc.com/docs/DOC-36202) ( login required )  
 ## 0.1.1 Check Powershell Version
