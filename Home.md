@@ -14,13 +14,10 @@ i recommend reading the [student guide](https://github.com/bottkars/labbuildr/wi
 
 ### Internet / NAT Connection
 Internet can be served with three methods:
-- using the default method with the labbuildr provided OpenWRT
+- using the default method with the labbuildr provided OpenWRT (pre-configured for bridge ip 192.168.2.4 on vmnet2 and routes / nats to vmnet8 device) , see [OpenWRT](https://github.com/bottkars/labbuildr/wiki/Student-Guide#131-openwrt)
 - using a nat gateway on networker server (Gateway Switch installs a default gateway on nwserver (.11)) 
 - setting an own gateway with set-labdefaultgateway [GatewayIP]
 
-####Internet Access via NAT Gateway
-An own Gateway ca be provided via an [Labbuildr OpenWRT](https://my.syncplicity.com/share/brnanwsqe0n6wg3/OpenWRT) Image or any other router / nat gateway.
-The [Labbuildr OpenWRT](https://my.syncplicity.com/share/brnanwsqe0n6wg3/OpenWRT) Image simply hast to be extracted. it is pre-configured for bridge ip 192.168.2.4 on vmnet2 and routes / nats to vmnet8 device
 ####Scenarios 
 Lab´s in labbuildr are called [Scenarios](https://github.com/bottkars/labbuildr/wiki/Scenarios), and may use multiple VM´s to funfction.  
 the base of each lab in labbuildr is the Domain Controller, referred as DCnode. It also serves DNS amd NTP to all other machines
