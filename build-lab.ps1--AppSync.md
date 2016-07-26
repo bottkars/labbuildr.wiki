@@ -1,9 +1,9 @@
 ## using build-lab to  add an appsync server
 labbuildr can automatically build an appsync server. i expects the appsync software extracted in [sources]  
-a appsync supported iscsi target is required, currently only unity is available from labbuildr  
-see to  [install-unity](https://github.com/bottkars/labbuildr/wiki/install-unity.ps1)install a unity vsa  
-see [labbuildr-iscsi](https://github.com/bottkars/labbuildr/wiki/install-unity.ps1#labbuildr-iscsi) to register iscsi initiators
-###
+an appsync supported iscsi target is required, currently only unity is available from labbuildr  
+* see to  [install-unity](https://github.com/bottkars/labbuildr/wiki/install-unity.ps1)install a unity vsa  
+* see [labbuildr-iscsi](https://github.com/bottkars/labbuildr/wiki/install-unity.ps1#labbuildr-iscsi) to register iscsi initiators
+###  
 at the labbuildr shell enter
 ```Powershell
 .\build-lab.ps1 -AppSync -APPSYNC_VER '3.0.0' -defaults
