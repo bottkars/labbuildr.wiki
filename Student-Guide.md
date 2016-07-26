@@ -155,7 +155,11 @@ use this ip address ( or MySubnet.4) with your browser to connect to the admin i
 ## 1.3.2 Build a domain controller
 to build the domain controller, follow
 [Build-lab.ps1 -DConly](https://github.com/bottkars/labbuildr/wiki/build-lab.ps1---DConly)
-# 2.0 Managing VM´s
+# 2.0 Managing VM´s  
+get a list of all all labbuildr commands  
+```Powershell
+get-command -module labtools
+```
 getting a list of running vm´s  
 ```Powershell
 get-vmx | where state -Match running  | ft
