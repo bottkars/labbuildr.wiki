@@ -105,6 +105,7 @@ to enable / register iscsi targets with your labbuildr [windows] hosts, a helper
 ```
 where target_ip should represent the Target IP you specified for unity.  
 proceed in your unisphere management station.
+##register initiator
 go to access-->iscsi. you should see your newly registered iscsi connection(s)
 ![image](https://cloud.githubusercontent.com/assets/8255007/17141183/7b2c9424-534b-11e6-891b-06db37479695.png)  
 from access-->host add a new iSCSI host:  
@@ -121,8 +122,25 @@ once completed, the initiatore is registered and ready to acces luns
 the initiator should have a green checkmark now  
 ![image](https://cloud.githubusercontent.com/assets/8255007/17142303/ec4a9404-534f-11e6-80ba-7e228068e949.png)
 
+##create and map lun(s)
+in the unity ui go to storage-->block-->LUNs and click the + sign  
+enter lun name and description  
+![image](https://cloud.githubusercontent.com/assets/8255007/17150425/b670660e-536f-11e6-937f-4971fc11c3eb.png)  
+select pool and size  
+![image](https://cloud.githubusercontent.com/assets/8255007/17150650/8523213a-5370-11e6-8a44-7da66bfcb6e2.png)  
+in configure access, add desired host  
+![image](https://cloud.githubusercontent.com/assets/8255007/17150699/b98547b4-5370-11e6-8981-f18cec8cc139.png)  
 
-## options
+finish the wizard without adding replica´s or snapshots´s   
+![image](https://cloud.githubusercontent.com/assets/8255007/17150913/93a2ddee-5371-11e6-829d-89de8c3825ca.png)
+
+from the host, use diskpart/powershel/diskmgmt.msc to add the new disk
+
+example powershell:
+
+
+
+##options
 ```
 Powershell
 SYNTAX
