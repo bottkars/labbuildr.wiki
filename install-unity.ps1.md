@@ -35,10 +35,26 @@ the command may fail, if the system is not fully initialized. Just wait some mor
 once the configuration was sucessfull, you can proceed with your browser to configure unity 
 ![image](https://cloud.githubusercontent.com/assets/8255007/17103809/68ef5d30-5280-11e6-8aa1-65a9c2a71bdb.png)
   
-
+### starting the initial installation wizard
 login to https://unity_ip:443 with admin/Password123#
 
 ![image](https://cloud.githubusercontent.com/assets/8255007/17103898/d51ac1fc-5280-11e6-97f7-c340c3524e2e.png)
 
+the installation wizard will welcome you   
+![image](https://cloud.githubusercontent.com/assets/8255007/17126207/44063540-52fb-11e6-8c4f-89b95b3ecea0.png)   
+Accept the license agreement   
+![image](https://cloud.githubusercontent.com/assets/8255007/17126228/76a4b6d4-52fb-11e6-9672-74c9413dd866.png)  
+change your password (s)   
+![image](https://cloud.githubusercontent.com/assets/8255007/17126237/9070af1e-52fb-11e6-815e-1630f287db54.png)
+upload your licensefile
+![image](https://cloud.githubusercontent.com/assets/8255007/17126241/98f1e31a-52fb-11e6-974f-154e8e554f57.png)
+view results
+![image](https://cloud.githubusercontent.com/assets/8255007/17126245/a5f93ef0-52fb-11e6-82c7-04477b04b654.png)  
+continue to with the wizard
+![image](https://cloud.githubusercontent.com/assets/8255007/17126253/bc8dab88-52fb-11e6-9ba8-19b114facf1f.png)
 
+add your dns servers  
+![image](https://cloud.githubusercontent.com/assets/8255007/17126259/c568380e-52fb-11e6-9bc7-11ba1dea7695.png)  
+proceed to create pools  
+![image](https://cloud.githubusercontent.com/assets/8255007/17126268/e0a57226-52fb-11e6-9851-afbda60a1c5f.png)
 
