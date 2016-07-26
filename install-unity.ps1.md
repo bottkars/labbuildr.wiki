@@ -4,7 +4,7 @@ requirements:
 > Processor          : 2
 Memory             : 12288  
 VirtualMemory      : 12562  
-PhysicalMemory     : 8095     <
+PhysicalMemory     : 8095     
 
 you must download you version of unity vsa from http://www.emc.com/products-solutions/trial-software-download/unity-vsa.htm  
 a login / registration is required for download, that is why an automatic download is not provided.  
