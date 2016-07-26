@@ -1,6 +1,11 @@
 ## install-unity
 install-unity is the import / installation tool for emc unity vsa
-
+requirements:  
+> Processor          : 2
+Memory             : 12288
+ProcessName        : vmware-vmx
+VirtualMemory      : 12562
+PhysicalMemory     : 8095   
 you must download you version of unity vsa from http://www.emc.com/products-solutions/trial-software-download/unity-vsa.htm  
 a login / registration is required for download, that is why an automatic download is not provided.  
 the installation runs in 3 steps
