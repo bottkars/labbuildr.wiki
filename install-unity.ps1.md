@@ -6,7 +6,7 @@ a login / registration is required for download, that is why an automatic downlo
 the installation runs in 3 steps
 * [import](https://github.com/bottkars/labbuildr/wiki/install-unity.ps1#import)  
 * [install](https://github.com/bottkars/labbuildr/wiki/install-unity.ps1#install)  
-* [initial Setup Wizard](https://github.com/bottkars/labbuildr/wiki/install-unity.ps1#starting-the-initial-installation-wizard)
+* [initial setup wizard](https://github.com/bottkars/labbuildr/wiki/install-unity.ps1#starting-the-initial-installation-wizard)
 
 also, view the [options](https://github.com/bottkars/labbuildr/wiki/install-unity.ps1#options) for unity install
 ## import
