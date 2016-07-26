@@ -5,7 +5,7 @@ Find all important Information about labbuildr on the next Pages.
 labbuildr is a powershell based automation tool for building demolabs on VMware Workstation. in order to automate creation of vm´s, i have written a powershelltoolkit for vmware workstation, the [vmxtoolkit](https://github.com/bottkars/labbuildr/wiki#vmxtoolkit)  
 A demolab is a abstracted virtual datacenter that is made upon netowrk/domain name, ip address ( class-c  ) segement, dns/ad, vitual VMware Network
 the Description for a lab environment is stored in an [Lab-Defaults](https://github.com/bottkars/labbuildr/wiki/labtools#get-labdefaults) file that is used to identify base lab parameters. 
-####Master Images 
+### Master Images 
 Master Images are PreBuild, sysprepped Images running Windows Eval Builds or Open Linux Distros.
 In case of Windows Master Images, they will expire after 180Days, but need an Internet Connection one Time. 
 
@@ -18,14 +18,14 @@ Internet can be served with three methods:
 - using a nat gateway on networker server (Gateway Switch installs a default gateway on nwserver (.11)) 
 - setting an own gateway with set-labdefaultgateway [GatewayIP]
 
-####Scenarios 
+### Scenarios 
 Lab´s in labbuildr are called [Scenarios](https://github.com/bottkars/labbuildr/wiki/Scenarios), and may use multiple VM´s to funfction.  
 the base of each lab in labbuildr is the Domain Controller, referred as DCnode. It also serves DNS amd NTP to all other machines
 Virtual Machines in a Scenario are linked Clones of [Master](https://github.com/bottkars/labbuildr/wiki/Master)  Virtual Machines, typically a late Version of Windows Server 2012R2
-####Solution Packs
+### Solution Packs
 [Solution Packs](https://github.com/bottkars/labbuildr/wiki/SolutionPacks) are Standalone Installers for many different kinds of (EMC) Appliances.The can Leverage the default Labbuildr infrastructure, but can also be "Standalone" installed 
 
-####vmxtoolkit
+### vmxtoolkit
 labbuildr uses and requires the [vmxtoolkit](https://github.com/bottkars/vmxtoolkit/wiki), which is a Powershell extension to VMware Workstation, and free of charge.
 It is part of the Download and the automated Update Process
   
