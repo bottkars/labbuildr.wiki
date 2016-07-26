@@ -1,7 +1,7 @@
 Welcome to the labbuildr wiki!
 
 Find all important Information about labbuildr on the next Pages.
-## about labbuildr
+### about labbuildr
 labbuildr is a powershell based automation tool for building demolabs on VMware Workstation. in order to automate creation of vm´s, i have written a powershelltoolkit for vmware workstation, the [vmxtoolkit](https://github.com/bottkars/labbuildr/wiki#vmxtoolkit)  
 A demolab is a abstracted virtual datacenter that is made upon netowrk/domain name, ip address ( class-c  ) segement, dns/ad, vitual VMware Network
 the Description for a lab environment is stored in an [Lab-Defaults](https://github.com/bottkars/labbuildr/wiki/labtools#get-labdefaults) file that is used to identify base lab parameters. 
