@@ -91,8 +91,8 @@ click the + sign to add iSCSI interfaces
 fill in the information, this example  is a labbuildr default setup:
 ![image](https://cloud.githubusercontent.com/assets/8255007/17126707/e558bca2-52ff-11e6-8c5c-38151d435ac4.png)  
 finish the iSCSI Wizard
-
-
+we skip the nas wizard for now and quit to get to the Unity Dashboard  
+![image](https://cloud.githubusercontent.com/assets/8255007/17126875/76027af8-5301-11e6-8191-465b2390ddc0.png)
 
 ## options
 ```
