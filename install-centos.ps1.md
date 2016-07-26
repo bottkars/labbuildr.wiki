@@ -14,9 +14,17 @@ once the master is extracted an prepared, the vm will be prepared and boot for c
 during the node configuration, all bash commands with return state are beeing displayed  
 ![image](https://cloud.githubusercontent.com/assets/8255007/17127109/689bce6c-5303-11e6-90ee-b4d1de22b77e.png)  
 
+to view the passwords of the vm in the annotation, just enter:  
+```Powershell
+Get-VMX .\Centos1\ | Get-VMXAnnotation
+```
+![image](https://cloud.githubusercontent.com/assets/8255007/17129181/e9da5e18-5311-11e6-9d41-468719266a10.png)
+
+passwordless authentication is supported vi ssh rsa keys. see https://community.emc.com/blogs/bottk/2016/01/31/labbuildrthe-hidden-secrets-connect-linux-vm-with-putty-and-private-key
+
 
 ## options
-```Powershell```
+```Powershell
 SYNTAX
     C:\labbuildr2016\install-centos.ps1 -Defaults [-Disks <Int32>] [-centos_ver <String>] [-Desktop <String>] [-Nodes <Int32>] [-Startnode
     <Int32>] [-Defaultsfile <Object>] [-forcedownload] [-ip_startrange <Int32>] [-WhatIf] [-Confirm] [<CommonParameters>]
@@ -24,3 +32,4 @@ SYNTAX
     C:\labbuildr2016\install-centos.ps1 [-Disks <Int32>] [-centos_ver <String>] [-Desktop <String>] [-Sourcedir <Object>] [-Nodes <Int32>]
     [-Startnode <Int32>] [-subnet <IPAddress>] [-BuildDomain <String>] [-vmnet <Object>] [-forcedownload] [-ip_startrange <Int32>] [-WhatIf]
     [-Confirm] [<CommonParameters>]
+```
