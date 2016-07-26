@@ -1,7 +1,7 @@
 install-centos is used to install a new, blank centos system.  
 it is a general purpose machine to be used for sdc / networker storage node / iscsi or other things.  
 options to pre-install a praphical ui like cinnamon desktop are available.  
-the sources directory is available via _/mnt/hgfs_
+the sources directory is available via _/mnt/hgfs_   
 start the installer with  
 ```Powershell
 .\install-centos.ps1 -Defaults -centos_ver 7
