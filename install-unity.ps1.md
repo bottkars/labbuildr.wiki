@@ -99,6 +99,28 @@ we skip the nas wizard for now and quit to get to the Unity Dashboard
 ![image](https://cloud.githubusercontent.com/assets/8255007/17126875/76027af8-5301-11e6-8191-465b2390ddc0.png)
 
 ## labbuildr-iscsi
+to enable / register iscsi targets with your labbuildr [windows] hosts, a helper script is available. open a labbuildr command prompt from the desktop link.cd into the node directoy and run  
+```Powershell
+.\enable-labiscsi.ps1 -target_ip 192.168.2.201
+```
+where target_ip should represent the Target IP you specified for unity.  
+proceed in your unisphere management station.
+go to access-->iscsi. you should see your newly registered iscsi connection(s)
+![image](https://cloud.githubusercontent.com/assets/8255007/17141183/7b2c9424-534b-11e6-891b-06db37479695.png)  
+from access-->host add a new iSCSI host:  
+enter the host name  
+![image](https://cloud.githubusercontent.com/assets/8255007/17142115/3a513366-534f-11e6-937a-4d97abab33a7.png)  
+specify type an ip address  
+![image](https://cloud.githubusercontent.com/assets/8255007/17142149/5b684698-534f-11e6-822e-fd465ba95376.png)  
+select initiator from the list  
+![image](https://cloud.githubusercontent.com/assets/8255007/17142184/76d2221e-534f-11e6-8530-feba01cf88f3.png)  
+review settings and finish   
+![image](https://cloud.githubusercontent.com/assets/8255007/17142254/bb6fd56a-534f-11e6-83e8-7b196c40fbc8.png)  
+once completed, the initiatore is registered and ready to acces luns
+![image](https://cloud.githubusercontent.com/assets/8255007/17142298/e72d583a-534f-11e6-974e-885df599a507.png)  
+the initiator should have a green checkmark now  
+![image](https://cloud.githubusercontent.com/assets/8255007/17142303/ec4a9404-534f-11e6-80ba-7e228068e949.png)
+
 
 ## options
 ```
