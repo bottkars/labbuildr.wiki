@@ -12,8 +12,8 @@ the installation runs in 3 steps
 * [install](https://github.com/bottkars/labbuildr/wiki/install-unity.ps1#install)  
 * [initial setup wizard](https://github.com/bottkars/labbuildr/wiki/install-unity.ps1#starting-the-initial-installation-wizard)
 
-also, view the [options](https://github.com/bottkars/labbuildr/wiki/install-unity.ps1#options) for unity install
-for labbuildr windows machines, there is a powershell scripot to configure iSCSI
+also, view the [options](https://github.com/bottkars/labbuildr/wiki/install-unity.ps1#options) for unity install  
+for labbuildr windows machines, there is a powershell script to configure iSCSI  
 * [labbuildr-iscsi](https://github.com/bottkars/labbuildr/wiki/install-unity.ps1#labbuildr-iscsi)  
 ## import  
 you must download you version of unity vsa from http://www.emc.com/products-solutions/trial-software-download/unity-vsa.htm  
