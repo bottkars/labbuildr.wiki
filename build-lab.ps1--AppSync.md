@@ -12,5 +12,10 @@ than appsync unattended install starts
 you can monitor the vm for warnings / corrective actions 
 ![image](https://cloud.githubusercontent.com/assets/8255007/17136676/0b894c84-5337-11e6-9e70-6baa9d0ca17a.png)
 once the installer has finished, the installation is done.
-you can click on the AppSync Icon on the Desktop to connect or use http://192.168.2.14:8085/appsync (or your subnet.14 )
+you can click on the AppSync Icon on the Desktop to connect or use http://192.168.2.14:8085/appsync  after adding appsync server to your local hosts file (or your subnet.14 )
 ![image](https://cloud.githubusercontent.com/assets/8255007/17137183/1bbf5bae-533a-11e6-859f-08e1e6b31536.png)
+first task in appsync after installation is adding storage. the wizard will guide you trough the process.
+![image](https://cloud.githubusercontent.com/assets/8255007/17137364/1b56ae6e-533b-11e6-99e1-60f3b2c3e1e0.png)  
+in settings -->storage infrastructure, click on add unity
+![image](https://cloud.githubusercontent.com/assets/8255007/17137426/6a3df5b4-533b-11e6-9bba-516e1f5508f5.png)
+
