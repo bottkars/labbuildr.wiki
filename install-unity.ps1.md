@@ -1,7 +1,7 @@
 ## install-unity
 install-unity is the import / installation tool for emc unity vsa
 requirements:  
-> Processor          : 2
+> Processor          : 2  
 Memory             : 12288  
 VirtualMemory      : 12562  
 PhysicalMemory     : 8095     
@@ -70,6 +70,27 @@ add your dns servers
 proceed to create pools  
 ![image](https://cloud.githubusercontent.com/assets/8255007/17126268/e0a57226-52fb-11e6-9851-afbda60a1c5f.png)
 
+
+
+specify a name for the new pool to be created
+![image](https://cloud.githubusercontent.com/assets/8255007/17126452/bf2357b0-52fd-11e6-9e24-82b1532fdca3.png)  
+assign available drives to their tiers
+![image](https://cloud.githubusercontent.com/assets/8255007/17126613/1b533c3e-52ff-11e6-88db-b2419d7ba699.png)
+and then select a tier from the abvailable tiers
+![image](https://cloud.githubusercontent.com/assets/8255007/17126642/4f4834ea-52ff-11e6-96bf-a8a7934376dc.png)  
+select the virtual disks to use  
+![image](https://cloud.githubusercontent.com/assets/8255007/17126655/7e058710-52ff-11e6-8dae-28c8c2b66918.png)  
+review your selection  
+![image](https://cloud.githubusercontent.com/assets/8255007/17126663/8aca18bc-52ff-11e6-866b-655d519ce0f9.png)  
+wait for the pool wizard to finish creation    
+![image](https://cloud.githubusercontent.com/assets/8255007/17126674/a499625c-52ff-11e6-88b2-47c64cee7dc2.png)  
+procced to next step
+![image](https://cloud.githubusercontent.com/assets/8255007/17126680/ae0fa148-52ff-11e6-92be-d1f03ca6d24b.png)  
+click the + sign to add iSCSI interfaces
+![image](https://cloud.githubusercontent.com/assets/8255007/17126699/d19c2af0-52ff-11e6-8636-a6cdad2873e3.png)  
+fill in the information, this example  is a labbuildr default setup:
+![image](https://cloud.githubusercontent.com/assets/8255007/17126707/e558bca2-52ff-11e6-8c5c-38151d435ac4.png)  
+finish the iSCSI Wizard
 
 
 
