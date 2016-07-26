@@ -3,6 +3,13 @@ install-unity is the import / installation tool for emc unity vsa
 
 you must download you version of unity vsa from http://www.emc.com/products-solutions/trial-software-download/unity-vsa.htm  
 a login / registration is required for download, that is why an automatic download is not provided.  
+the installation runs in 3 steps
+* [import](https://github.com/bottkars/labbuildr/wiki/install-unity.ps1#import)  
+* [install](https://github.com/bottkars/labbuildr/wiki/install-unity.ps1#install)  
+* [initial Setup Wizard](https://github.com/bottkars/labbuildr/wiki/install-unity.ps1#starting-the-initial-installation-wizard)
+
+also, view the [options](https://github.com/bottkars/labbuildr/wiki/install-unity.ps1#options) for unity install
+## import
 once the download has finished, simply enter
 ```Powershell
 .\install-unity.ps1 -ovf D:\EMC_VAs\UnityVSA-4.0.0.7329527.ova
@@ -13,8 +20,8 @@ labbuildr then uses vmxtoolkit to convert the OVA image to a vmware workstation 
 
 ![image](https://cloud.githubusercontent.com/assets/8255007/17103322/17b92e8e-527e-11e6-9e26-560b8059eff5.png)
 
-once finished, the command to continue is displayed
-
+once finished, the command to continue with install is displayed
+## install
 for easy install, just use
 ```Powershell
 .\install-unity.ps1 -Defaults
@@ -58,3 +65,20 @@ add your dns servers
 proceed to create pools  
 ![image](https://cloud.githubusercontent.com/assets/8255007/17126268/e0a57226-52fb-11e6-9851-afbda60a1c5f.png)
 
+
+
+
+## options
+```
+Powershell
+SYNTAX
+    C:\labbuildr2016\install-unity.ps1 [-Disks <Int32>] [<CommonParameters>]
+
+    C:\labbuildr2016\install-unity.ps1 -ovf <String> [-Mastername <String>] [-MasterPath <Object>] [-Disks <Int32>] [<CommonParameters>]
+
+    C:\labbuildr2016\install-unity.ps1 -Mastername <String> -MasterPath <Object> [-subnet <IPAddress>] [-BuildDomain <String>] [-VMnet
+    <Object>] [-Disks <Int32>] [<CommonParameters>]
+
+    C:\labbuildr2016\install-unity.ps1 [-Mastername <String>] [-MasterPath <Object>] -Defaults [-Defaultsfile <Object>] [-Disks <Int32>]
+    [<CommonParameters>]
+```
