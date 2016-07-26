@@ -8,7 +8,7 @@ This Guide is divided in Multiple Chapters
 * [defaults](https://github.com/bottkars/labbuildr/wiki/Student-Guide#12-adjusting-defaults)
 * [Running VM´s](https://github.com/bottkars/labbuildr/wiki/Student-Guide#13-running-vms)    
 
-### 0.1 Prerequirements
+# 0.1 Prerequirements
 In this part, students check / install the required software
 requirements are
 * VMware Workstationversion 12
@@ -70,7 +70,7 @@ that way i can check students completed the prework. we will use slack during th
 
 ![image](https://cloud.githubusercontent.com/assets/8255007/17097122/adf88290-525c-11e6-8d9d-0b834c6fd9b0.png)
  
-### 1.0 install and run labbuildr
+# 1.0 install and run labbuildr
 In this section Studends wll install labbuildr, review basic settings and get introduced to some basic commands  
 
 ## 1.1 installation
@@ -155,7 +155,7 @@ use this ip address ( or MySubnet.4) with your browser to connect to the admin i
 ## 1.3.2 Build a domain controller
 to build the domain controller, follow
 [Build-lab.ps1 -DConly](https://github.com/bottkars/labbuildr/wiki/build-lab.ps1---DConly)
-### 2.0 Managing VM´s
+# 2.0 Managing VM´s
 getting a list of running vm´s  
 ```Powershell
 get-vmx | where state -Match running  | ft
