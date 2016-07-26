@@ -6,15 +6,18 @@ Memory             : 12288
 VirtualMemory      : 12562  
 PhysicalMemory     : 8095     
 
-you must download you version of unity vsa from http://www.emc.com/products-solutions/trial-software-download/unity-vsa.htm  
-a login / registration is required for download, that is why an automatic download is not provided.  
+ 
 the installation runs in 3 steps
 * [import](https://github.com/bottkars/labbuildr/wiki/install-unity.ps1#import)  
 * [install](https://github.com/bottkars/labbuildr/wiki/install-unity.ps1#install)  
 * [initial setup wizard](https://github.com/bottkars/labbuildr/wiki/install-unity.ps1#starting-the-initial-installation-wizard)
 
 also, view the [options](https://github.com/bottkars/labbuildr/wiki/install-unity.ps1#options) for unity install
-## import
+for labbuildr windows machines, there is a powershell scripot to configure iSCSI
+* [labbuildr-iscsi](https://github.com/bottkars/labbuildr/wiki/install-unity.ps1#labbuildr-iscsi)  
+## import  
+you must download you version of unity vsa from http://www.emc.com/products-solutions/trial-software-download/unity-vsa.htm  
+a login / registration is required for download, that is why an automatic download is not provided. 
 once the download has finished, simply enter
 ```Powershell
 .\install-unity.ps1 -ovf D:\EMC_VAs\UnityVSA-4.0.0.7329527.ova
@@ -93,6 +96,8 @@ fill in the information, this example  is a labbuildr default setup:
 finish the iSCSI Wizard
 we skip the nas wizard for now and quit to get to the Unity Dashboard  
 ![image](https://cloud.githubusercontent.com/assets/8255007/17126875/76027af8-5301-11e6-8191-465b2390ddc0.png)
+
+## labbuildr-iscsi
 
 ## options
 ```
