@@ -18,4 +18,6 @@ first task in appsync after installation is adding storage. the wizard will guid
 ![image](https://cloud.githubusercontent.com/assets/8255007/17137364/1b56ae6e-533b-11e6-99e1-60f3b2c3e1e0.png)  
 in settings -->storage infrastructure, click on add unity
 ![image](https://cloud.githubusercontent.com/assets/8255007/17137426/6a3df5b4-533b-11e6-9bba-516e1f5508f5.png)
+the new unity should be displayed
+![image](https://cloud.githubusercontent.com/assets/8255007/17139407/8fc6774e-5344-11e6-890a-be75900a39d4.png)
 
