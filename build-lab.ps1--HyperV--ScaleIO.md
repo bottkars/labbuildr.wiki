@@ -26,7 +26,7 @@ scaleio is beeing installed
 
 the 3rd node als is installed with the scaleio gateway  
 ![image](https://cloud.githubusercontent.com/assets/8255007/17187342/21ec5a7c-5439-11e6-8fd6-ef51ffca1c4b.png)   
-![image](https://cloud.githubusercontent.com/assets/8255007/17187178/7d39e486-5438-11e6-9028-782bd50c2ab4.png)  
+
 once all 3 nodes are installed, the hyper-v cluster is created.  
 ![image](https://cloud.githubusercontent.com/assets/8255007/17187132/464e340e-5438-11e6-93b7-f6e0c2b4ff81.png)  
 next step is the automatic setup of the scaleio system. this is started start again from node one by querying all hyper-v nodes in the cluster.  
