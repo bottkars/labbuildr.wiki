@@ -17,20 +17,22 @@ once all downloads are done, the domain controller will be checked (and installe
 3 nodes will be setup per default. each node gets installed roles and features required after sysprep
 
 ![image](https://cloud.githubusercontent.com/assets/8255007/17181674/399c32ae-5421-11e6-880a-f0ecbdb9b43d.png)  
-once all roles are installed and the node has joined the domain, all scaleio software required for the nodes role are installed
-
+once all roles are installed and the node has joined the domain, openssl and scaleio is going to be installed  
 ![image](https://cloud.githubusercontent.com/assets/8255007/17181807/a4ef1756-5421-11e6-85d9-41a268052a4b.png)   
-next, openssl installed on the nodes as prereq for scaleio  
+openssl installed on the nodes as prereq for scaleio  
 ![image](https://cloud.githubusercontent.com/assets/8255007/17182100/b30b3abc-5422-11e6-91d9-c8ff81e1e298.png)  
+scaleio is beeing installed   
+![image](https://cloud.githubusercontent.com/assets/8255007/17182059/88fa2e90-5422-11e6-9302-8082e143baf1.png)   
 
-this also includes the configuration of raw disks to be used for the sds   
-![image](https://cloud.githubusercontent.com/assets/8255007/17182059/88fa2e90-5422-11e6-9302-8082e143baf1.png)  
-
-
+the 3rd node als is installed with the scaleio gateway  
+![image](https://cloud.githubusercontent.com/assets/8255007/17187168/6e5f243a-5438-11e6-9475-a1ef44a86596.png)  
+![image](https://cloud.githubusercontent.com/assets/8255007/17187178/7d39e486-5438-11e6-9028-782bd50c2ab4.png)  
 once all 3 nodes are installed, the hyper-v cluster is created.  
-
-
-next step is the automatic setup of the scaleio system. this start again from node one by quierying all hyper-v nodes in the cluster.  
+![image](https://cloud.githubusercontent.com/assets/8255007/17187132/464e340e-5438-11e6-93b7-f6e0c2b4ff81.png)  
+next step is the automatic setup of the scaleio system. this is started start again from node one by querying all hyper-v nodes in the cluster.  
+![image](https://cloud.githubusercontent.com/assets/8255007/17187228/b31e9420-5438-11e6-92cb-757b1e60247b.png)  
+![image](https://cloud.githubusercontent.com/assets/8255007/17187264/d49a5a26-5438-11e6-98a8-0c335be4e40d.png)  
+during the setup, CSV´s vill be bublished from ScaleIO to all 3 Nodes
 
 
 
