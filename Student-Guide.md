@@ -108,7 +108,7 @@ some defaults can now be adjusted to your needs
 a central part of labbuildr are MASTER images, wich represent the Base for OS installations.
 to be space effective, linked clones are used.  
 the MASTERS are stored in a Central repo. the default is c:\sharedmaster
-you can adjust the setting wit 
+you can adjust the setting with    
 ´´´Powershell
 Set-LABMasterpath -Masterpath [your path]
 ´´´
