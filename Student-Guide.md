@@ -109,9 +109,9 @@ a central part of labbuildr are MASTER images, wich represent the Base for OS in
 to be space effective, linked clones are used.  
 the MASTERS are stored in a Central repo. the default is c:\sharedmaster
 you can adjust the setting with    
-´´´Powershell
+```Powershell
 Set-LABMasterpath -Masterpath [your path]
-´´´
+```
 Note: use a fast ssd drive, and do NOT use usb, as disconnects will fail you VM.
 
 ## 1.2.2 Sources  
@@ -135,10 +135,9 @@ in this chapter students will run / download their first vm(s)
 OpenWRT is used as a tiny NAT gateway. it routes traffic from your vm´s subnet to the internet and allows VM´s to register ( windows 180 days license ) or download packages ( mainly linux )
 to download an unzip OpenWRT use  
 ```Powershell
-![image](https://cloud.githubusercontent.com/assets/8255007/17090679/193660ec-5233-11e6-8724-0f5b3102634e.png)
 Receive-LABOpenWRT -unzip
 ```
-once download and extraction is completed, start the OpenWRT VM with
+![image](https://cloud.githubusercontent.com/assets/8255007/17090679/193660ec-5233-11e6-8724-0f5b3102634e.png)once download and extraction is completed, start the OpenWRT VM with
 ```Powershell
 start-vmx .\OpenWRT_15_5
 ```
