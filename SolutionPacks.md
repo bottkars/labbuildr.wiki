@@ -16,7 +16,7 @@ Here is a list of available Solution Packs:
 [install-hadoop.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-hadoop)  
 [install-isi.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-isi)  
 [install-isi8.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-isi8)  
-[install-mesos.ps1](https://github.com/bottkars/labbuildr/wiki/install-mesos.ps1-%5Bwith-rexray%5D)
+[install-mesos.ps1](https://github.com/bottkars/labbuildr/wiki/install-mesos.ps1-%5Bwith-rexray%5D)  
 [install-openstack.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-openstack)  
 [install-scaleiosvm.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-scaleiosvm)  
 [install-unity.ps1](https://github.com/bottkars/labbuildr/wiki/install-unity.ps1)  
