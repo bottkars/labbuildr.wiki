@@ -3,7 +3,7 @@ Solution Packs are standalone builds of VM´s that may run with Labbuildr labs, 
 They can leverage the DCnode and DNS infrastructure, but also can use your own Settings.
 By using the -Defaults Switch, Solution Packs will Point to the (LAB) infrastructure described in Defaults.xml
 see [Get-Labdefaults](https://github.com/bottkars/LABbuildr/wiki/LABtools#get-labdefaults)  
-### the solution packs guide will be single pages from labbuild 6. see install-xxx   
+### the solution packs guide will be single pages from labbuildr 6. see install-xxx   
 Here is a list of available Solution Packs:
 
 [install-ave.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-ave)  
@@ -16,8 +16,10 @@ Here is a list of available Solution Packs:
 [install-hadoop.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-hadoop)  
 [install-isi.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-isi)  
 [install-isi8.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-isi8)  
+[install-mesos.ps1](https://github.com/bottkars/labbuildr/wiki/install-mesos.ps1-%5Bwith-rexray%5D)
 [install-openstack.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-openstack)  
 [install-scaleiosvm.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-scaleiosvm)  
+[install-unity.ps1](https://github.com/bottkars/labbuildr/wiki/install-unity)  
 [install-vipr.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-vipr)  
 [install-vnx.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-vnx)  
 
