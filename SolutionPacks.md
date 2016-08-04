@@ -11,7 +11,7 @@ Here is a list of available Solution Packs:
 [install-cloudarray.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-cloudarray)  
 [install-coprhd.ps1](https://github.com/bottkars/labbuildr/wiki/install-coprhd.ps1)  
 [install-ddve.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-ddve)  
-[install-ecs.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-ecs)  
+[install-ecs.ps1](https://github.com/bottkars/labbuildr/wiki/install-ecs.ps1)  
 [install-esxi.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-esxi)  
 [install-hadoop.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-hadoop)  
 [install-isi.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-isi)  
@@ -45,71 +45,6 @@ then a new vm is provisioned.
 after the vm is up and running, configure the vm according to the config sheet:  
 ![ddve_finish](https://github.com/bottkars/training/blob/master/blob/ddve_finish.png)
   
-
-<h2 id="install-ecs">install-ecs</h2>
-Install-ecs.ps1 installs an EMC Elastic Cloud Storage 2.1 / 2.2 Community Edition single node onto your VMware Workstation.
-besides standard installing the "standard" form emccode, i added some net fetures to be used with my installer:  
-* Customizable Memory
-* Customizable Disk Size
-* Offline store of ECS Docker Container ( great if you want o deploy on slow networks )
-* Offline store of the Centos7 repository on Sources ( shared amongst all CentOS Scenarios )
-###requirements
-* Memory:   
-* ECS 2.2 Single node requires 16GB, but we can downsize to 12GB.  
-* ECS 2.1 Single node is a heavy Hit on Memory and requires 30GB, but we can downsize to 20GB.So make sure your System meets these requirements  
-* OS: Centos7 is required, so please download my Centos7 Master from [master](https://github.com/bottkars/labbuildr/wiki/Master)
-* Networking: You will need an Internet Connection, so make sure a gateway is in place ( nwserver or openwrt/ipcop or whatever you wish )
-
-###Install Options 
-
-install-ecs supports labbuuildr Defaults file with -Defaults  
-
--fullclone creates a full clone instead of a linked, if you want to transfer the vm to another System
-
--update runs a package update of installed packages for CentOS during install  
-
-To start the install , simply type   
-```Powershell
-.\install-ecs.ps1  -Defaults -FullClone -Update
-``` 
-After Cloning the Base VM, the preparation phase starts to customize the CentOS Master for ECS. This might take a while, and the progress is logged in the VM in /tmp/1_prepare.log
-
-The Powershell window opts out each command, and asks you for retry on failures.
-![ecs_preinstall](https://github.com/bottkars/training/blob/master/blob/ecs_preinstall.png)
-
-You might open putty and monitor the Progress:
-
-![ecs_pre_log](https://github.com/bottkars/training/blob/master/blob/ecs_pre_log.png).
-
-Once the preinstallation has finished, the installer continues with the ECS step 1 install, then downloads and configures the Docker container.
-This step can be monitored as well in /tmp/ecsinst_step1.log 
-![ecs_prepare_docker](https://github.com/bottkars/training/blob/master/blob/ecs_prepare_docker.png)
-
-The installation may take a few moments and then brings up a Docker container.
-The first boot of the ECS Container may take up to 5 Minutes, and the installer pauses for you to upload the license file of the ECS Appliance
-![ecs_warning_step2](https://github.com/bottkars/training/blob/master/blob/ecs_warning_step2.png)
-
-To upload the license, login to the ECS Appliance as written in the above output using **root:ChangeMe**
-![ecs_login](https://github.com/bottkars/training/blob/master/blob/ecs_login.png)
-
-Go to Settings -->Licensing to uplod the license file from the source directory
-![ecs_license](https://github.com/bottkars/training/blob/master/blob/ecs_license.png)
-
-Your ECS should now be fully licensed
-
-![ecs_licensed](https://github.com/bottkars/training/blob/master/blob/ecs_licensed.png)
-
-You may now continue with Step 2 ( or hit Ctrl-C to configure ECS from the user interface )
-
-A default configuration set aligned with labbuildr naming will create a VDC and storage resources.
-The process might take up to **45 Minutes**, so stay calm and relax
-
-![ecs_step2](https://github.com/bottkars/training/blob/master/blob/ecs_step2.png)
-This step can be monitored as well in /tmp/_method_.log  
-you can monitor object creation with
-```Bash
-tail -f /var/log/vipr/emcvipr-object/ssm.log
-```  
 
 
 <h2 id="install-esxi">install-esxi</h2>
