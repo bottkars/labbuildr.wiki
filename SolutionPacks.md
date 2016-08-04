@@ -19,7 +19,7 @@ Here is a list of available Solution Packs:
 [install-mesos.ps1](https://github.com/bottkars/labbuildr/wiki/install-mesos.ps1-%5Bwith-rexray%5D)
 [install-openstack.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-openstack)  
 [install-scaleiosvm.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-scaleiosvm)  
-[install-unity.ps1](https://github.com/bottkars/labbuildr/wiki/install-unity)  
+[install-unity.ps1](https://github.com/bottkars/labbuildr/wiki/install-unity.ps1)  
 [install-vipr.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-vipr)  
 [install-vnx.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-vnx)  
 
