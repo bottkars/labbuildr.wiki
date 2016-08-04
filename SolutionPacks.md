@@ -6,7 +6,8 @@ see [Get-Labdefaults](https://github.com/bottkars/LABbuildr/wiki/LABtools#get-la
 ### the solution packs guide will be single pages from labbuildr 6. see install-xxx   
 Here is a list of available Solution Packs:
 
-[install-ave.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-ave)  
+[install-ave.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-ave)
+[install-centos.ps1](https://github.com/bottkars/labbuildr/wiki/install-centos.ps1)  
 [install-centos4scaleio.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-centos4scaleio)  
 [install-cloudarray.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-cloudarray)  
 [install-coprhd.ps1](https://github.com/bottkars/labbuildr/wiki/install-coprhd.ps1)  
@@ -19,6 +20,7 @@ Here is a list of available Solution Packs:
 [install-mesos.ps1](https://github.com/bottkars/labbuildr/wiki/install-mesos.ps1-%5Bwith-rexray%5D)  
 [install-openstack.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-openstack)  
 [install-scaleiosvm.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-scaleiosvm)  
+[install-ubuntu.ps1](https://github.com/bottkars/labbuildr/wiki/install-ubuntu.ps1)  
 [install-unity.ps1](https://github.com/bottkars/labbuildr/wiki/install-unity.ps1)  
 [install-vipr.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-vipr)  
 [install-vnx.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-vnx)  
