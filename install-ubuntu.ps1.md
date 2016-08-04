@@ -1,0 +1,1 @@
+this page will explain how to install ubuntu
