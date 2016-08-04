@@ -1,4 +1,10 @@
-this page will explain how to install ubuntu
+## install-ubuntu.ps1 will install a Default ubuntu minimal System   
+currently, ubuntu 14_1,15_4 and 16_4 can be deployed.  
+Masters are automatically downloaded from Azure labbuildr repo
+A cinnamon Desktop can be installed.
+
+```Powershell
+```
 
 ```Powershell
 SYNTAX
