@@ -9,7 +9,7 @@ Here is a list of available Solution Packs:
 [install-ave.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-ave)  
 [install-centos4scaleio.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-centos4scaleio)  
 [install-cloudarray.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-cloudarray)  
-[install-coprhd.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-coprhd)  
+[install-coprhd.ps1](https://github.com/bottkars/labbuildr/wiki/install-coprhd.ps1)  
 [install-ddve.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-ddve)  
 [install-ecs.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-ecs)  
 [install-esxi.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-esxi)  
@@ -26,50 +26,6 @@ Here is a list of available Solution Packs:
 <h2 id="install-ave">install-ave</h2>
 <h2 id="install-centos4scaleio">install-centos4scaleio</h2>
 <h2 id="install-cloudarray">install-cloudarray</h2>
-<h2 id="install-coprhd">install-coprhd</h2>
-### about
-install-coprhd is an automated installation of EMC´s [Open Source CoprHD](http://coprhd.github.io/) controller    
-###requirements  
-requires the OpenSuse 13.2 Master from [Master](https://github.com/bottkars/labbuildr/wiki/Master)   
-requires internet connection ( recommend openwrt as gateway from [Master](https://github.com/bottkars/labbuildr/wiki/Master)  )   
-### defaults
-coprhd uses the ip of xxx.xxx.xxx.245
-### installation
-optionally align your defaults dettings with [labtools]() 
-( if not applying defaults, labbuildr standards will be used )
-then run
-```Powershell
-.\install-coprhd.ps1 -Defaults
-```  
-The installer will create a linked clone of the suse master. After vmtoolsd is reached, network will be configured automatically.   the  repository cache will be configured to the sourcedir to reduce downloads  
-![coprhd_inst_pre](https://github.com/bottkars/training/blob/master/blob/coprhd_inst_pre.png).
-
-
-After cloning into the CoprHD repository, install-coprhd will call the required Installation and build steps as outlined below,   
-
-![coprhd_repos](https://github.com/bottkars/training/blob/master/blob/coprhd_repos.png).
-
-
-
-
-you can also monitor the Installation steps by going into the console/ ssh into .245 and do a 
-```bash
-tail -f /tmp/installxxx.log
-```
-![tail_pre](https://github.com/bottkars/training/blob/master/blob/tail_pre.png). 
-the main compilation starts now for the build of the storageos rpm. depending on your internet connection, it may take a wile and may not work from corporate vpn´s (we are accessing blobs on amazon / azure )  
-a detailed log is written to _/tmp/build_coprhd.sh.log_  
-if everything runs fine, the final rpm located in _/root/coprhd-controller/build/RPMS/x86_64/_ will be installed automatically.  
-You have to reboot the Host now  
-Browse to https://xxx.xxx.xxx.245 ( give storageos 5 Minutes to warm up )
-login with _root:ChangeMe_ 
-![coprhd_login](https://github.com/bottkars/training/blob/master/blob/coprhd_login.png).  
-the next step is changing he password
-![coprhd_passwd](https://github.com/bottkars/training/blob/master/blob/coprhd_passwd.png).  
-for dns and ntp, use the dcnodes settings
-![coprhd_dns](https://github.com/bottkars/training/blob/master/blob/coprhd_dns.png).  
-Click finish and you are done !
-![coprhd_dash](https://github.com/bottkars/training/blob/master/blob/coprhd_dash.png).  
 <h2 id="install-ddve">install-ddve</h2>
 In order to install DDVE, you first need to signup for the preview on here: [DDVE Trial](http://www.emc.com/products-solutions/trial-software-download/data-domain-virtual-edition.htm):
 
