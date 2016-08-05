@@ -20,3 +20,9 @@ once the docker Service is up and running, it will pull the nano Server Containe
 once the Container finished downloading, the installation will start a nano Server as hyper-v Container  
 ![image](https://cloud.githubusercontent.com/assets/8255007/17430500/d3119724-5af4-11e6-9db6-7aa0479fcb11.png)
 
+```Powershell
+SYNTAX
+       
+    C:\GitHub\labbuildr\build-lab.ps1 [-Dockerhost] [-Docker_VER <Object>] [-defaults] [-Toolsupdate] [-Master <Object>] [-Masterpath <Object>] [-VMnet <Object>] [-savedefaults] [-Size <Object>] 
+    [-BuildDomain <String>] [-NW] [-nw_ver <Object>] [-NoDomainCheck] [-MySubnet <Object>] [-AddressFamily <Object>] [-IPV6Prefix <Object>] [-IPv6PrefixLength <Object>] [-Sourcedir <String>] 
+    [-ConsoleLog] [-WhatIf] [-Confirm] [<CommonParameters>]```
