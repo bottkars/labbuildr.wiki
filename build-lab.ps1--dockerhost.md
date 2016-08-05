@@ -12,6 +12,7 @@ once the System has joined to the Domain, it will configure required roles and f
 docker on Windows Server requires the Container Feature and hyper-v role installed.
 as Addition, the original docker daemons form docker need to be installed 
 the latest docker binaries ( dockerd, docker and ... ) will be downloaded and installed automatically.
+![image](https://cloud.githubusercontent.com/assets/8255007/17431043/21e0203e-5af8-11e6-8fe9-34ea3c6e5f15.png)
 
 once the docker Service is up and running, it will pull the nano Server Container from docker hub
 
