@@ -16,11 +16,7 @@ the latest docker binaries ( dockerd, docker and ... ) will be downloaded and in
 once the docker Service is up and running, it will pull the nano Server Container from docker hub
 
 
-![image](https://cloud.githubusercontent.com/assets/8255007/17429642/00bac970-5af0-11e6-95ba-29d7ab9384cc.png)
-
-
-once the Container finished downloading, the installation will start a nano Server as hyper-v Container 
-
-
-![image](https://cloud.githubusercontent.com/assets/8255007/17428391/5f97ad6c-5ae8-11e6-8146-8056eb0c9527.png)
+![image](https://cloud.githubusercontent.com/assets/8255007/17430370/14e9064c-5af4-11e6-966d-61459529705c.png)  
+once the Container finished downloading, the installation will start a nano Server as hyper-v Container  
+![image](https://cloud.githubusercontent.com/assets/8255007/17430500/d3119724-5af4-11e6-9db6-7aa0479fcb11.png)
 
