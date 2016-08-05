@@ -1,4 +1,4 @@
-# install-mesos including support for emc rexry volume driver and scaleio
+# install-mesos including support for emc rexray volume driver and scaleio
 
 mesos with rexray requires a running scaleio environment. i recommend [ScaleIO SVM Solutionpack](https://github.com/bottkars/labbuildr/wiki/install-scaleiosvm.ps1)
 In this example, ScleIO SVM was deployed and now additional Volumes / SDC´s are created.  
