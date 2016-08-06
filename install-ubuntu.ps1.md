@@ -18,7 +18,7 @@ examples for desktops:
 ```Powershell
 .\install-ubuntu.ps1 -Defaults -ubuntu_ver 16_4 -Desktop lxde -Startnode 2
 ```  
-![image](https://cloud.githubusercontent.com/assets/8255007/17455067/8b4eed1a-5bad-11e6-8ef2-3fc36e77664f.png)   
+![image](https://cloud.githubusercontent.com/assets/8255007/17455101/246d6e5e-5bae-11e6-9073-8d1082322933.png)    
 
 ```Powershell
 .\install-ubuntu.ps1 -Defaults -ubuntu_ver 16_4 -Desktop xfce4  -Startnode 3
