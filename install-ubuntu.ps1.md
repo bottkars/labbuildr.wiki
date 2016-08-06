@@ -2,6 +2,8 @@
 currently, ubuntu 14_1,15_10 and 16_4 can be deployed.  
 Masters are automatically downloaded from Azure labbuildr repo
 A grapical Desktop can be installed.
+The size can be controlled with [-Size](https://github.com/bottkars/vmxtoolkit/wiki/Commands#set-vmxsize), Disks can be added with -Disks ( e.g. for ScaleIO testing )
+the Option -docker adds the latest docker-engine
 
 examples for desktops:
 
