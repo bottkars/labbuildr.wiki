@@ -11,10 +11,14 @@ examples for desktops:
 
 ```Powershell
 .\install-ubuntu.ps1 -Defaults -ubuntu_ver 16_4 -Desktop cinnamon-desktop-environment
-```  
+```    
+
+![image](https://cloud.githubusercontent.com/assets/8255007/17455084/f3086620-5bad-11e6-8d44-3a40e58a1155.png)  
+  
 ```Powershell
 .\install-ubuntu.ps1 -Defaults -ubuntu_ver 16_4 -Desktop lxde -Startnode 2
 ```  
+![image](https://cloud.githubusercontent.com/assets/8255007/17455067/8b4eed1a-5bad-11e6-8ef2-3fc36e77664f.png)   
 
 ```Powershell
 .\install-ubuntu.ps1 -Defaults -ubuntu_ver 16_4 -Desktop xfce4  -Startnode 3
@@ -23,7 +27,7 @@ examples for desktops:
 ```Powershell
 .\install-ubuntu.ps1 -Defaults -ubuntu_ver 16_4 -Desktop cinnamon -Startnode 4
 ```
-
+![image](https://cloud.githubusercontent.com/assets/8255007/17455078/d8e7ffee-5bad-11e6-80f6-33cdeb372f3a.png)  
 ```Powershell
 SYNTAX
     C:\labbuildr2016\install-ubuntu.ps1 -Defaults [-Disks <Int32>] [-ubuntu_ver <String>] [-Desktop <String>] [-Nodes
