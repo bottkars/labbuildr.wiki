@@ -23,6 +23,7 @@ examples for desktops:
 ```Powershell
 .\install-ubuntu.ps1 -Defaults -ubuntu_ver 16_4 -Desktop xfce4  -Startnode 3
 ``` 
+![image](https://cloud.githubusercontent.com/assets/8255007/17455139/23bac26c-5baf-11e6-9a4e-64f72b7ca5fe.png)  
 
 ```Powershell
 .\install-ubuntu.ps1 -Defaults -ubuntu_ver 16_4 -Desktop cinnamon -Startnode 4
