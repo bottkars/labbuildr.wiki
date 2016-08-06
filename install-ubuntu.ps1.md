@@ -1,9 +1,24 @@
 ## install-ubuntu.ps1 will install a Default ubuntu minimal System   
-currently, ubuntu 14_1,15_4 and 16_4 can be deployed.  
+currently, ubuntu 14_1,15_10 and 16_4 can be deployed.  
 Masters are automatically downloaded from Azure labbuildr repo
-A cinnamon Desktop can be installed.
+A grapical Desktop can be installed.
+
+examples for desktops:
+
 
 ```Powershell
+.\install-ubuntu.ps1 -Defaults -ubuntu_ver 16_4 -Desktop cinnamon
+```  
+```Powershell
+.\install-ubuntu.ps1 -Defaults -ubuntu_ver 16_4 -Desktop lxde -Startnode 2
+```  
+
+```Powershell
+.\install-ubuntu.ps1 -Defaults -ubuntu_ver 16_4 -Desktop xfce4  -Startnode 3
+``` 
+
+```Powershell
+.\install-ubuntu.ps1 -Defaults -ubuntu_ver 16_4 -Desktop cinnamon-desktop-environment -Startnode 4
 ```
 
 ```Powershell
