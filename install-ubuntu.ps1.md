@@ -10,7 +10,7 @@ examples for desktops:
 
 
 ```Powershell
-.\install-ubuntu.ps1 -Defaults -ubuntu_ver 16_4 -Desktop cinnamon
+.\install-ubuntu.ps1 -Defaults -ubuntu_ver 16_4 -Desktop cinnamon-desktop-environment
 ```  
 ```Powershell
 .\install-ubuntu.ps1 -Defaults -ubuntu_ver 16_4 -Desktop lxde -Startnode 2
@@ -21,7 +21,7 @@ examples for desktops:
 ``` 
 
 ```Powershell
-.\install-ubuntu.ps1 -Defaults -ubuntu_ver 16_4 -Desktop cinnamon-desktop-environment -Startnode 4
+.\install-ubuntu.ps1 -Defaults -ubuntu_ver 16_4 -Desktop cinnamon -Startnode 4
 ```
 
 ```Powershell
