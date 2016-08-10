@@ -13,7 +13,11 @@ In this part, students check / install the required software
 requirements are
 * VMware Workstationversion 12
 * Powershell Version 3.0 or greater ( 4 gets installed in this guide )
-
+* Virtualization enbled in Bios 
+Check that VT Bit and virtualization is enabled in you Computers Bios   
+***For Lenovo:***  
+Press enter to interrupt Startup, the F1 for BIOS  
+In Security enable both, Intel Virtualization Technology and VT-d Feature
 ## 0.1.0 VMware Workstation 12
 VMware Workstation 12 is recommended for the class. get you eval copy here [VMware 12 eval](https://download3.vmware.com/software/wkst/file/VMware-workstation-full-12.1.1-3770994.exe) 
 EMCer can get their Licence Key here: [EMC VMware eval Keys](https://community.emc.com/docs/DOC-36202) ( login required )  
