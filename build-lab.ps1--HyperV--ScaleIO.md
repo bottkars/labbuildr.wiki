@@ -1,8 +1,14 @@
 ##  build a hyper-v lab with scaleio 
-
+to build a ScaleIO Hyper-V CLuster using Defaults, run
 ```Powershell
 .\build-lab.ps1 -HyperV -ScaleIO -defaults
 ```
+
+if you want to run a Specific Version / specific master, you may try
+```Powershell
+.\build-lab.ps1 -HyperV -ScaleIO -defaults -ScaleIOVer '2.0-7120.0' -Master 2016TP5
+```
+
 when installing hyper-v cluster with scaleio in labbuildr, first task is to check available software
 if scaleio for windows is not found in sources, the latest version is downloaded from emc.com
 
