@@ -124,6 +124,16 @@ Note: use a fast ssd drive, and do NOT use usb, as disconnects will fail you VM.
 sources are the place where software for add on installations like SQL, Sharepoint, ScaleIO, Networker etc are downloaded to.
 Should be on a drive with enough space, USB Stick etc. UNC currently not tested.  
 Default is c:\sources  
+create the desired Directory with   
+```Powershell
+New-Item -ItemType Directory C:\sources
+```
+if you choose another path // stick, adjust with
+
+create the desired Directory with   
+```Powershell
+Set-LABSources d:\sources
+```
 ## 1.2.3 MySubnet
 192.168.2.0 is default for all Machines Subnet
 ## 1.2.4 vmnet
