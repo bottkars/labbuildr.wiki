@@ -14,7 +14,7 @@ requirements are
 * VMware Workstationversion 12
 * Powershell Version 3.0 or greater ( 4 gets installed in this guide )
 * Virtualization enbled in Bios   
-Check that VT Bit and virtualization is enabled in you Computers Bios - [ ]   
+Check that VT Bit and virtualization is enabled in you Computers Bios    
 ***For Lenovo:***  
 Press enter to interrupt Startup, the F1 for BIOS   
 In Security enable both, Intel Virtualization Technology and VT-d Feature   
