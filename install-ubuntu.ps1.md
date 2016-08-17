@@ -1,6 +1,7 @@
 ## install-ubuntu.ps1 will install a Default ubuntu minimal System   
 currently, ubuntu 14_1,15_10 and 16_4 can be deployed.  
-Masters are automatically downloaded from Azure labbuildr repo
+Masters are automatically downloaded from Azure labbuildr repo   
+![labbuildr_ubuntu_nowatermark](https://cloud.githubusercontent.com/assets/8255007/17725857/106c9cbe-644f-11e6-9b2f-6e1d7b67815a.gif)
 A grapical Desktop can be installed.  
 The size can be controlled with [-Size](https://github.com/bottkars/vmxtoolkit/wiki/Commands#set-vmxsize)  
 Disks can be added with -Disks ( e.g. for ScaleIO testing )  
