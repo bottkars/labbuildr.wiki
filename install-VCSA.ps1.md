@@ -24,7 +24,13 @@ once installed, give it 10 minutes to configure / warm up.
 the systgem is ready once you see the Login Screen
 ![image](https://cloud.githubusercontent.com/assets/8255007/17772660/4fe21a44-654a-11e6-997d-cf2d23ac209a.png)  
 
+###Welcome Page  
+![image](https://cloud.githubusercontent.com/assets/8255007/17772700/94d9f41e-654a-11e6-9184-e6f1f0476f99.png)
+
 Connect to the System using the proposed credentials
+
+![image](https://cloud.githubusercontent.com/assets/8255007/17772719/b068c746-654a-11e6-8f77-8bb672a8b998.png)
+You may now customize your Vcenter for your needs
 
 ![image](https://cloud.githubusercontent.com/assets/8255007/17770692/69625b42-653f-11e6-84ee-679982517342.png)  
 
