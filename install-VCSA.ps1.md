@@ -13,7 +13,7 @@ run
 ```Powershell
 .\install-vcsa.ps1 -ovf C:\Sources\vmware-vcsa.ova
 ```
-![import-vcsa](https://cloud.githubusercontent.com/assets/8255007/17771676/9f20bc56-6544-11e6-99a6-ccde7a1acc33.gif)  
+![import-vcsa](https://cloud.githubusercontent.com/assets/8255007/17772123/4856fc7a-6547-11e6-8c5c-4a83c980e9b2.gif)  
 
 ##Install VCSA Node
 ```Powershell
