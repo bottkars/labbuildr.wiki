@@ -26,7 +26,7 @@ this example installs 3 nodes.
 ![nested_esxi_3_nodes](https://cloud.githubusercontent.com/assets/8255007/17780248/fce5219e-656a-11e6-9439-14fcd4925267.gif)
 
 ##Syntax
-`C:\labbuildr2016\install-esxova.ps1 [<CommonParameters>]
+`
 
     C:\labbuildr2016\install-esxova.ps1 [-ovf <String>] [-Mastername <String>] [-MasterPath <Object>]
     [<CommonParameters>]
