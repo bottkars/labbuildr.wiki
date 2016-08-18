@@ -13,10 +13,16 @@ run
 ```Powershell
 .\install-vcsa.ps1 -ovf C:\Sources\vmware-vcsa.ova
 ```
+![import-vcsa](https://cloud.githubusercontent.com/assets/8255007/17771676/9f20bc56-6544-11e6-99a6-ccde7a1acc33.gif)  
+
 ##Install VCSA Node
 ```Powershell
-.\install-vcsa.ps1 -ovf C:\Users\bottk\Desktop\vmware-vcsa.ova
+.\install-vcsa.ps1 -Masterpath c:\SharedMaster -Mastername vmware-vcsa
 ```
+
+once installed, give it 10 minutes to configure / warm up.
+Connect to the System using the proposed credentials
+
 ![image](https://cloud.githubusercontent.com/assets/8255007/17770692/69625b42-653f-11e6-84ee-679982517342.png)  
 
 Special thanks to @liamw for his awesoome work.
