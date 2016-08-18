@@ -23,10 +23,12 @@ run
 once installed, give it 10 minutes to configure / warm up.
 the systgem is ready once you see the Login Screen
 ![image](https://cloud.githubusercontent.com/assets/8255007/17772660/4fe21a44-654a-11e6-997d-cf2d23ac209a.png)  
-
-###Welcome Page  
+you can no browse to the welcome page   
+##Welcome Page  
 ![image](https://cloud.githubusercontent.com/assets/8255007/17772700/94d9f41e-654a-11e6-9184-e6f1f0476f99.png)
 
+
+##Login page
 Connect to the System using the proposed credentials
 
 ![image](https://cloud.githubusercontent.com/assets/8255007/17772719/b068c746-654a-11e6-8f77-8bb672a8b998.png)
