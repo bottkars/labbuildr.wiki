@@ -19,8 +19,11 @@ run
 ```Powershell
 .\install-vcsa.ps1 -Masterpath c:\SharedMaster -Mastername vmware-vcsa
 ```
-
+![install-vcsa](https://cloud.githubusercontent.com/assets/8255007/17772592/f324f6f0-6549-11e6-80e7-b06656f82c5f.gif)
 once installed, give it 10 minutes to configure / warm up.
+the systgem is ready once you see the Login Screen
+![image](https://cloud.githubusercontent.com/assets/8255007/17772660/4fe21a44-654a-11e6-997d-cf2d23ac209a.png)  
+
 Connect to the System using the proposed credentials
 
 ![image](https://cloud.githubusercontent.com/assets/8255007/17770692/69625b42-653f-11e6-84ee-679982517342.png)  
