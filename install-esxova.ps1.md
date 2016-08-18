@@ -1,6 +1,6 @@
 ##about
-install-esxiova.ps1 installs nested ESX Servers using  William Lam´s templates from [VirtuallyGhetto](http://www.virtuallyghetto.com/2015/12/deploying-nested-esxi-is-even-easier-now-with-the-esxi-virtual-appliance.html)  
-Installation is in t steps:
+install-esxiova.ps1 installs nested ESX Servers using  William Lam´s templates from [VirtuallyGhetto](http://www.virtuallyghetto.com/2015/12/deploying-nested-esxi-is-even-easier-now-with-the-esxi-virtual-appliance.html)    
+Installation is in 2 steps:
 * download and Import template
 *  install machine(s)
 
