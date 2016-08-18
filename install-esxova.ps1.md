@@ -1,8 +1,8 @@
 ##about
 install-esxiova.ps1 installs nested ESX Servers using  William Lam´s templates from [VirtuallyGhetto](http://www.virtuallyghetto.com/2015/12/deploying-nested-esxi-is-even-easier-now-with-the-esxi-virtual-appliance.html)    
-Installation is in 2 steps:
+the installation is in 2 steps:
 * download and Import template
-*  install machine(s)
+* install machine(s)
 
 ##Import
 to download and Import the ova, simply enter
@@ -24,3 +24,17 @@ to start the Installation, use
 ```
 this example installs 3 nodes.   
 ![nested_esxi_3_nodes](https://cloud.githubusercontent.com/assets/8255007/17780248/fce5219e-656a-11e6-9439-14fcd4925267.gif)
+
+##Syntax
+`C:\labbuildr2016\install-esxova.ps1 [<CommonParameters>]
+
+    C:\labbuildr2016\install-esxova.ps1 [-ovf <String>] [-Mastername <String>] [-MasterPath <Object>]
+    [<CommonParameters>]
+
+    C:\labbuildr2016\install-esxova.ps1 -nestedesx_ver <String> [<CommonParameters>]
+
+    C:\labbuildr2016\install-esxova.ps1 -Mastername <String> -MasterPath <Object> [-Startnode <Int32>] [-Nodes
+    <Int32>] [-subnet <IPAddress>] [-BuildDomain <String>] [-VMnet <Object>] [<CommonParameters>]
+
+    C:\labbuildr2016\install-esxova.ps1 [-Mastername <String>] [-MasterPath <Object>] [-Startnode <Int32>] [-Nodes
+    <Int32>] -Defaults [-Defaultsfile <Object>] [<CommonParameters>]`
