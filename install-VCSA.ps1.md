@@ -6,7 +6,7 @@ It is a 2 Step process:
 * Create a VCSA Appliance from Master
 
 ##Import the OVA
-Prior Import, you Need to download the ![VCSA Appliance ISO from VMware](https://my.vmware.com/de/web/vmware/details?productId=491&downloadGroup=VC60U2)  ( Login required )
+Prior Import, you Need to download the ![VCSA Appliance ISO from VMware](https://my.vmware.com/de/web/vmware/details?productId=491&downloadGroup=VC60U2)   ( Login required )
 once downloaded, extract the VMware-vcsa file and save it with Extension.ova  
 ![image](https://cloud.githubusercontent.com/assets/8255007/17770991/12cda41a-6541-11e6-81df-97c0b676c564.png)
 run
