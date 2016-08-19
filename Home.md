@@ -4,7 +4,7 @@ Welcome to the labbuildr wiki!
 Find all important Information about labbuildr on the next Pages.
 ### about labbuildr
 labbuildr is a powershell based automation tool for building demolabs on VMware Workstation.  
-the heart ov labbuildr is the [vmxtoolkit](https://github.com/bottkars/labbuildr/wiki#vmxtoolkit), a wpowershell wrapper for vmware´s [VIX API](https://www.vmware.com/support/developer/vix-api/) 
+the heart ov labbuildr is the [vmxtoolkit](https://github.com/bottkars/labbuildr/wiki#vmxtoolkit), a Windows (osx in design as of August 17.th 2016 ) powershell wrapper for vmware´s [VIX API](https://www.vmware.com/support/developer/vix-api/) 
 labbuildr creates "demolab" environments. A demolab is a abstracted virtual datacenter that is made upon network/domain name, ipv4/ipv6 segment, dns/ad and virtual VMware Network definitions. internet access is granted to the vm´s using a nat gateway running OpenWRT  
 the Description for a lab environment is stored in an [Lab-Defaults](https://github.com/bottkars/labbuildr/wiki/labtools#get-labdefaults) file that is used to identify base lab parameters. 
 ### Master Images 
