@@ -13,7 +13,8 @@ Here is a list of available Solution Packs:
 [install-coprhd.ps1](https://github.com/bottkars/labbuildr/wiki/install-coprhd.ps1)  
 [install-ddve.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-ddve)  
 [install-ecs.ps1](https://github.com/bottkars/labbuildr/wiki/install-ecs.ps1)  
-[install-esxi.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-esxi)  
+[install-esxi.ps1](https://github.com/bottkars/labbuildr/wiki/install-esxi.ps1)
+[install-esxova.ps1](https://github.com/bottkars/labbuildr/wiki/install-esxova.ps1)  
 [install-hadoop.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-hadoop)  
 [install-isi.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-isi)  
 [install-isi8.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-isi8)  
@@ -24,6 +25,7 @@ Here is a list of available Solution Packs:
 [install-unity.ps1](https://github.com/bottkars/labbuildr/wiki/install-unity.ps1)  
 [install-vipr.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-vipr)  
 [install-vnx.ps1](https://github.com/bottkars/labbuildr/wiki/SolutionPacks#install-vnx)  
+[install-vcsa.ps1](https://github.com/bottkars/labbuildr/wiki/install-vcsa.ps1)  
 
 <h2 id="install-ave">install-ave</h2>
 <h2 id="install-centos4scaleio">install-centos4scaleio</h2>
