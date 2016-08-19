@@ -30,6 +30,18 @@ labbuildr then uses vmxtoolkit to convert the OVA image to a vmware workstation 
 ![image](https://cloud.githubusercontent.com/assets/8255007/17103322/17b92e8e-527e-11e6-9e26-560b8059eff5.png)
 
 once finished, the command to continue with install is displayed
+## fully automated install ( configures System with user / Password / eula )
+
+for easy install, just use
+```Powershell
+.\install-unity.ps1 -Defaults -configure 
+```
+you may also add an existing lic file if you re-install a previous registered system
+```Powershell
+.\install-unity.ps1 -Defaults -configure -Lic_file D:\Downloads\564D1FA6-F3C4-A7BC-EC74-D7943BC7ABB
+A_2777136_15-Jul-2016.lic
+```
+![unity_labbuildr_way](https://cloud.githubusercontent.com/assets/8255007/17815471/bc0112f8-6634-11e6-9b5d-df075bdd10f4.gif)
 ## install
 for easy install, just use
 ```Powershell
