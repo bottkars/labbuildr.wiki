@@ -3,13 +3,15 @@ Welcome to the labbuildr wiki!
 ####NEW, FOLLOW [STUDENT GUIDE](https://github.com/bottkars/labbuildr/wiki/Student-Guide) FOR SETUP
 Find all important Information about labbuildr on the next Pages.
 ### about labbuildr
-labbuildr is a powershell based automation tool for building demolabs on VMware Workstation. in order to automate creation of vm´s, i have written a powershelltoolkit for vmware workstation, the [vmxtoolkit](https://github.com/bottkars/labbuildr/wiki#vmxtoolkit)  
-A demolab is a abstracted virtual datacenter that is made upon netowrk/domain name, ip address ( class-c  ) segement, dns/ad, vitual VMware Network
+labbuildr is a powershell based automation tool for building demolabs on VMware Workstation.  
+the heart ov labbuildr is the [vmxtoolkit](https://github.com/bottkars/labbuildr/wiki#vmxtoolkit), a wpowershell wrapper for vmware´s [VIX API](https://www.vmware.com/support/developer/vix-api/) 
+labbuildr creates "demolab" environments. A demolab is a abstracted virtual datacenter that is made upon network/domain name, ipv4/ipv6 segment, dns/ad and virtual VMware Network definitions. internet access is granted to the vm´s using a nat gateway running OpenWRT  
 the Description for a lab environment is stored in an [Lab-Defaults](https://github.com/bottkars/labbuildr/wiki/labtools#get-labdefaults) file that is used to identify base lab parameters. 
 ### Master Images 
-Master Images are PreBuild, sysprepped Images running Windows Eval Builds or Open Linux Distros.
+Master Images are PreBuild, sysprepped Images running Windows Eval Builds or Open Linux Distros and VMware ISO´s/OVA´s.
 In case of Windows Master Images, they will expire after 180Days, but need an Internet Connection one Time. 
-
+### Sources
+Sources are essentially a Software Repository, where all required Software is automatically downloaded by labbuildr´s receive-xxx commands.  
 ### Student Guide
 i recommend reading the [student guide](https://github.com/bottkars/labbuildr/wiki/Student-Guide) for installation instructions and getting started   
 
