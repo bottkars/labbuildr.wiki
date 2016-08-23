@@ -75,7 +75,10 @@ once registered, join the labbuildr slack channel at https://codecommunity.slack
 that way i can check students completed the prework. we will use slack during the class for shareing of snippets etc
 
 ![image](https://cloud.githubusercontent.com/assets/8255007/17097122/adf88290-525c-11e6-8d9d-0b834c6fd9b0.png)
- 
+
+## 0.1.6  Optional
+create your github account to be able to submit issues and  
+do not Forget to star labbuildr :-) [star](https://github.com/bottkars/labbuildr/star) 
 # 1.0 install and run labbuildr
 In this section Studends wll install labbuildr, review basic settings and get introduced to some basic commands  
 
