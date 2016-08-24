@@ -72,4 +72,16 @@ SYNTAX
 A heavy loaded System was crashed by Powwer outage. The vm doesn not boot, error message
 > the specified virtual disk needs repair (0x3e86)
 
-![image](https://cloud.githubusercontent.com/assets/8255007/17942625/79cf5112-6a38-11e6-983d-287916050999.png)
+
+use vmxtoolkit to get the vm, disks, and initiate Repair
+```Powershell
+get-vmx .\ECSNode1\ | Get-VMXScsiDisk | Repair-VMXDisk
+```
+![image](https://cloud.githubusercontent.com/assets/8255007/17942625/79cf5112-6a38-11e6-983d-287916050999.png)  
+
+##Trick 👍 defrach the Drives
+```Powershell
+get-vmx .\ECSNode1\ | Get-VMXScsiDisk | Optimize-VMXDisk
+```
+
+![image](https://cloud.githubusercontent.com/assets/8255007/17943298/1909f73a-6a3b-11e6-8cd8-29ad09ba9a58.png) 
