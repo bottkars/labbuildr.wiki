@@ -67,3 +67,9 @@ SYNTAX
     Set-VMXAnnotation -config <Object> -Line1 <Object> [-VMXName <Object>] [-Line2 <Object>] [-Line3 <Object>] [-Line4 <Object>]
     [-Line5 <Object>] [-builddate]  [<CommonParameters>]
 ``` 
+
+##Trick 👍 Repair, defrag an shrink disk
+A heavy loaded System was crashed by Powwer outage. The vm doesn not boot, error message
+> the specified virtual disk needs repair (0x3e86)
+
+![image](https://cloud.githubusercontent.com/assets/8255007/17942625/79cf5112-6a38-11e6-983d-287916050999.png)
