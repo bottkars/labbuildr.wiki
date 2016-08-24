@@ -79,9 +79,15 @@ get-vmx .\ECSNode1\ | Get-VMXScsiDisk | Repair-VMXDisk
 ```
 ![image](https://cloud.githubusercontent.com/assets/8255007/17942625/79cf5112-6a38-11e6-983d-287916050999.png)  
 
-##Trick 👍 defrach the Drives
+##Trick 👍 defrag of all SCSI disk belonging to a specific VM
 ```Powershell
 get-vmx .\ECSNode1\ | Get-VMXScsiDisk | Optimize-VMXDisk
 ```
 
 ![image](https://cloud.githubusercontent.com/assets/8255007/17943298/1909f73a-6a3b-11e6-8cd8-29ad09ba9a58.png) 
+
+##Trick 👍 shrink Diskfile of all SCSI disk belonging to a specific VM
+![image](https://cloud.githubusercontent.com/assets/8255007/17943525/130c69d4-6a3c-11e6-961c-cb8e19db9d39.png)  
+```Powershell
+get-vmx .\ECSNode1\ | Get-VMXScsiDisk | Resize-VMXDiskfile
+```
