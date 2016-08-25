@@ -145,7 +145,7 @@ for host connection, add the netwwok using the vmware virtual network editor. Cr
 * dhcp disabled
 * connect host virtual adapter
 * subnet ip 192.168.2.0
-
+<script src="https://gist.github.com/bottkars/212bc227190f47dbe4ef71b4bc5c1f9a.js"></script>   
 ![image](https://cloud.githubusercontent.com/assets/8255007/17090582/243470fc-5232-11e6-87f5-f8c576eb8690.png)
  
 ## 1.3 running vm´s
