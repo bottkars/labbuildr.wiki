@@ -25,12 +25,13 @@ it is also recommended to install .NET Core for OSX from for details on installa
 
 #LINUX/OSX port is currently only available via Git clone, no auto installer 
 ##Install labbuildr on OSX/LINUX
-to clone vmxtoolkit, use  
+to clone vmxtoolkit, use    
 
 ```Bash
 git clone https://github.com/bottkars/vmxtoolkit --branch develop
 ```
-to clone labbuildr for VMware/Fusion and required Tools and scripts, use   ```Bash
+to clone labbuildr for VMware/Fusion and required Tools and scripts, use   
+```Bash
 git clone https://github.com/bottkars/labbuildr --branch develop
 cd labbuildr
 git clone https://github.com/bottkars/labbuildr-scripts --branch develop 
