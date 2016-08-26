@@ -20,6 +20,7 @@ OSX port is currently only available via Git clone, no auto installer
 to run vmxtoolkit on LINUX, you need to have PowerShell for OSX installed  
 see [PowerShell for LINUX](https://github.com/PowerShell/PowerShell/blob/master/docs/installation/linux.md) for instructions
 it is also recommended to install .NET Core for OSX from for details on installation of .NET Core LIBS see [.NET Core on LINUX](https://www.microsoft.com/net/core#LINUX)   
+as i want to make my life easier, please install unrar using package Manager on LINUX currently
 
 
 
@@ -59,13 +60,14 @@ when running Get-VMX without parameter, i will use this Directory as Base Search
 **NOTE RELOAD Modules with -Force on every pull**
 to update the modules / scripts, just do
 
-```Bash
+```Powershell
 git -C /[dir to]/labbuildr pull
 git -C /[dir to]/labbuildr-scripts pull
 git -C /[dir to]/vmxtoolkit pull
 git -C /[dir to]/labtools pull
 ipmo /[dir to]/vmxtoolkit -ArgumentList "/Users/bottk/labbuildr-test" -Force
-ipmo /[dir to/labtools -Force
+ipmo /[dir to/labtools -Force  
+```
 ##progress
 * a list of tested Command is checked in [Issue 8](https://github.com/bottkars/vmxtoolkit/issues/8)   
 * a list of OS relevant changes can be found here [Issue 9](https://github.com/bottkars/vmxtoolkit/issues/9)   
