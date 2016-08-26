@@ -10,12 +10,17 @@ however, as not jet ready for prime with many changes, it is only available via 
 
 ![github_osx_powershell_vmxtoolkit](https://cloud.githubusercontent.com/assets/8255007/17848963/c08f8588-6856-11e6-8714-82d50f96dc93.gif)
 
-##Installation on OSX
+##Requirements on OSX
 to run vmxtoolkit on OSX, you need to have PowerShell for OSX installed  
 see [PowerShell for OSX](https://github.com/PowerShell/PowerShell/blob/master/docs/installation/linux.md#os-x-1011) for instructions
 it is also recommended to install .NET Core for OSX from for details on installation of .NET Core LIBS see [.NET Core on MACOS](https://www.microsoft.com/net/core#macos)   
 OSX port is currently only available via Git clone, no auto installer  
 
+##Requirements on LINUX
+to run vmxtoolkit on OSX, you need to have PowerShell for OSX installed  
+see [PowerShell for OSX](https://github.com/PowerShell/PowerShell/blob/master/docs/installation/linux.md#os-x-1011) for instructions
+it is also recommended to install .NET Core for OSX from for details on installation of .NET Core LIBS see [.NET Core on MACOS](https://www.microsoft.com/net/core#macos)   
+OSX port is currently only available via Git clone, no auto installer 
 
 
 
