@@ -1,0 +1,52 @@
+##labbuildr beta Support for LINUX/OSX
+with powershell on OSX/LINUX labbuildr will start to support labbuildr on OSX and Linux
+this will incude:
+* vmxtoolkit
+* labbuildr-scripts
+* labtools
+* labbuildr
+
+however, as not jet ready for prime with many changes, it is only available via git pull from the development branch
+
+![github_osx_powershell_vmxtoolkit](https://cloud.githubusercontent.com/assets/8255007/17848963/c08f8588-6856-11e6-8714-82d50f96dc93.gif)
+
+##Installation on OSX
+to run vmxtoolkit on OSX, you need to have PowerShell for OSX installed  
+see [PowerShell for OSX](https://github.com/PowerShell/PowerShell/blob/master/docs/installation/linux.md#os-x-1011) for instructions
+it is also recommended to install .NET Core for OSX from for details on installation of .NET Core LIBS see [.NET Core on MACOS](https://www.microsoft.com/net/core#macos)   
+OSX port is currently only available via Git clone, no auto installer  
+
+
+
+
+##Install labbuildr on OSX/LINUX
+to clone vmxtoolkit, use  
+
+```Bash
+git clone https://github.com/bottkars/vmxtoolkit --branch develop
+```
+to clone labbuildr for VMware/Fusion and required Tools and scripts, use   ```Bash
+git clone https://github.com/bottkars/labbuildr --branch develop
+cd labbuildr
+git clone https://github.com/bottkars/labbuildr-scripts --branch develop 
+git clone https://github.com/bottkars/labtools --branch develop 
+git clone https://github.com/bottkars/vmxtoolkit --branch develop 
+```
+
+
+
+##USAGE
+with vmxtookit on OSX, i will change the way the modules are loaded  
+vmxtoolkit will use the OS specific User Homedirectory to browse vm´s.  
+
+For OSX, this is $HOME/Documents/Virtual Machines.localized, for Windows $ENV:HOME/Virtual Machines, for Linux 
+if you want to use another VM Directory as search base, load vmxtoolkit with -ArgumentList [Directory]
+```Powershell
+ipmo /Users/bottk/vmxtoolkit -ArgumentList "/Users/bottk/labbuildr" -Force
+```
+this will set the $Global:vmxdir to /Users/bottk/labbuildr.osx  
+when running Get-VMX without parameter, i will use this Directory as Base Search path for VM´s.
+
+##progress
+* a list of tested Command is checked in [Issue 8](https://github.com/bottkars/vmxtoolkit/issues/8)   
+* a list of OS relevant changes can be found here [Issue 9](https://github.com/bottkars/vmxtoolkit/issues/9)   
