@@ -20,7 +20,7 @@ OSX port is currently only available via Git clone, no auto installer
 to run vmxtoolkit on LINUX, you need to have PowerShell for OSX installed  
 see [PowerShell for LINUX](https://github.com/PowerShell/PowerShell/blob/master/docs/installation/linux.md) for instructions
 it is also recommended to install .NET Core for OSX from for details on installation of .NET Core LIBS see [.NET Core on LINUX](https://www.microsoft.com/net/core#LINUX)   
-as i want to make my life easier, please install unrar using package Manager on LINUX currently
+as i want to make my life easier, please install 7za on your Linux distribution
 
 
 
