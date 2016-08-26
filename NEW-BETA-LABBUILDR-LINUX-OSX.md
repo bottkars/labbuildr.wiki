@@ -45,14 +45,27 @@ git clone https://github.com/bottkars/vmxtoolkit --branch develop
 with vmxtookit on OSX, i will change the way the modules are loaded  
 vmxtoolkit will use the OS specific User Homedirectory to browse vm´s.  
 
-For OSX, this is $HOME/Documents/Virtual Machines.localized, for Windows $ENV:HOME/Virtual Machines, for Linux 
+*for OSX, this is $HOME/Documents/Virtual Machines.localized
+*for Windows $ENV:HOME/Virtual Machines
+*for Linux /var/lib/vmware/Shared VMs'   
 if you want to use another VM Directory as search base, load vmxtoolkit with -ArgumentList [Directory]
 ```Powershell
-ipmo /Users/bottk/vmxtoolkit -ArgumentList "/Users/bottk/labbuildr" -Force
+ipmo /Users/bottk/vmxtoolkit -ArgumentList "/Users/bottk/labbuildr-test" -Force
+ipmo /Users/bottk/labbuildr/labtools -Force
 ```
-this will set the $Global:vmxdir to /Users/bottk/labbuildr.osx  
-when running Get-VMX without parameter, i will use this Directory as Base Search path for VM´s.
 
+this will set the $Global:vmxdir to /Users/bottk/labbuildr
+when running Get-VMX without parameter, i will use this Directory as Base Search path for VM´s.
+**NOTE RELOAD Modules with -Force on every pull**
+to update the modules / scripts, just do
+
+```Bash
+git -C /[dir to]/labbuildr pull
+git -C /[dir to]/labbuildr-scripts pull
+git -C /[dir to]/vmxtoolkit pull
+git -C /[dir to]/labtools pull
+ipmo /[dir to]/vmxtoolkit -ArgumentList "/Users/bottk/labbuildr-test" -Force
+ipmo /[dir to/labtools -Force
 ##progress
 * a list of tested Command is checked in [Issue 8](https://github.com/bottkars/vmxtoolkit/issues/8)   
 * a list of OS relevant changes can be found here [Issue 9](https://github.com/bottkars/vmxtoolkit/issues/9)   
