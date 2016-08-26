@@ -17,13 +17,13 @@ it is also recommended to install .NET Core for OSX from for details on installa
 OSX port is currently only available via Git clone, no auto installer  
 
 ##Requirements on LINUX
-to run vmxtoolkit on OSX, you need to have PowerShell for OSX installed  
-see [PowerShell for OSX](https://github.com/PowerShell/PowerShell/blob/master/docs/installation/linux.md#os-x-1011) for instructions
-it is also recommended to install .NET Core for OSX from for details on installation of .NET Core LIBS see [.NET Core on MACOS](https://www.microsoft.com/net/core#macos)   
-OSX port is currently only available via Git clone, no auto installer 
+to run vmxtoolkit on LINUX, you need to have PowerShell for OSX installed  
+see [PowerShell for LINUX](https://github.com/PowerShell/PowerShell/blob/master/docs/installation/linux.md) for instructions
+it is also recommended to install .NET Core for OSX from for details on installation of .NET Core LIBS see [.NET Core on LINUX](https://www.microsoft.com/net/core#LINUX)   
 
 
 
+#LINUX/OSX port is currently only available via Git clone, no auto installer 
 ##Install labbuildr on OSX/LINUX
 to clone vmxtoolkit, use  
 
