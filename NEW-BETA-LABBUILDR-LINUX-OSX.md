@@ -14,7 +14,15 @@ however, as not jet ready for prime with many changes, it is only available via 
 to run vmxtoolkit on OSX, you need to have PowerShell for OSX installed  
 see [PowerShell for OSX](https://github.com/PowerShell/PowerShell/blob/master/docs/installation/linux.md#os-x-1011) for instructions
 it is also recommended to install .NET Core for OSX from for details on installation of .NET Core LIBS see [.NET Core on MACOS](https://www.microsoft.com/net/core#macos)   
-OSX port is currently only available via Git clone, no auto installer  
+OSX port is currently only available via Git clone, no auto installer
+as i decided to use 7zip on all platforms as Primary master Distribution Format, please install p7zip !
+![image](https://cloud.githubusercontent.com/assets/8255007/18025670/62fe7e7c-6c31-11e6-9972-bbde6aa40d00.png)   
+```bash
+curl -s https://raw.githubusercontent.com/rudix-mac/rpm/2015.10.20/rudix.py | sudo python - install rudix
+sudo rudix install p7zip
+```
+
+  
 
 ##Requirements on LINUX
 to run vmxtoolkit on LINUX, you need to have PowerShell for OSX installed  
