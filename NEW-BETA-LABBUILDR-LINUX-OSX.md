@@ -59,8 +59,8 @@ vmxtoolkit will use the OS specific User Homedirectory to browse vm´s.
 *for Linux /var/lib/vmware/Shared VMs'   
 if you want to use another VM Directory as search base, load vmxtoolkit with -ArgumentList [Directory]
 ```Powershell
-ipmo /$HOME/vmxtoolkit -ArgumentList "/$HOME/labbuildr" -Force
-ipmo /$HOME/labbuildr/labtools -Force
+ipmo $HOME/vmxtoolkit -ArgumentList "/$HOME/labbuildr" -Force
+ipmo $HOME/labbuildr/labtools -Force
 ```
 
 this will set the $Global:vmxdir to /Users/bottk/labbuildr
