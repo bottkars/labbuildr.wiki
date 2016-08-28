@@ -69,7 +69,7 @@ when running Get-VMX without parameter, i will use this Directory as Base Search
 to update the modules / scripts, just do
 
 ```Powershell
-git -C $HOMElabbuildr pull
+git -C $HOME/labbuildr pull
 git -C $HOME/labbuildr/labbuildr-scripts pull
 git -C $HOME/labbuildr/vmxtoolkit pull
 git -C $HOME/labbuildr/labtools pull
