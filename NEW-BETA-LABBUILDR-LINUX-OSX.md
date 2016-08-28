@@ -41,11 +41,7 @@ sudo apt-get install p7zip
 
 #LINUX/OSX port is currently only available via Git clone, no auto installer 
 ##Install labbuildr on OSX/LINUX
-to clone vmxtoolkit, use    
 
-```Bash
-git clone https://github.com/bottkars/vmxtoolkit --branch develop
-```
 to clone labbuildr for VMware/Fusion and required Tools and scripts, use   
 ```Bash
 git clone https://github.com/bottkars/labbuildr --branch develop
@@ -54,9 +50,6 @@ git clone https://github.com/bottkars/labbuildr-scripts --branch develop
 git clone https://github.com/bottkars/labtools --branch develop 
 git clone https://github.com/bottkars/vmxtoolkit --branch develop 
 ```
-
-
-
 ##USAGE
 with vmxtookit on OSX, i will change the way the modules are loaded  
 vmxtoolkit will use the OS specific User Homedirectory to browse vm´s.  
@@ -66,8 +59,8 @@ vmxtoolkit will use the OS specific User Homedirectory to browse vm´s.
 *for Linux /var/lib/vmware/Shared VMs'   
 if you want to use another VM Directory as search base, load vmxtoolkit with -ArgumentList [Directory]
 ```Powershell
-ipmo /Users/bottk/vmxtoolkit -ArgumentList "/Users/bottk/labbuildr-test" -Force
-ipmo /Users/bottk/labbuildr/labtools -Force
+ipmo /$HOME/vmxtoolkit -ArgumentList "/$HOME/labbuildr" -Force
+ipmo /$HOME/labbuildr/labtools -Force
 ```
 
 this will set the $Global:vmxdir to /Users/bottk/labbuildr
@@ -76,12 +69,12 @@ when running Get-VMX without parameter, i will use this Directory as Base Search
 to update the modules / scripts, just do
 
 ```Powershell
-git -C /[dir to]/labbuildr pull
-git -C /[dir to]/labbuildr-scripts pull
-git -C /[dir to]/vmxtoolkit pull
-git -C /[dir to]/labtools pull
-ipmo /[dir to]/vmxtoolkit -ArgumentList "/Users/bottk/labbuildr-test" -Force
-ipmo /[dir to/labtools -Force  
+git -C $HOMElabbuildr pull
+git -C $HOME/labbuildr/labbuildr-scripts pull
+git -C $HOME/labbuildr/vmxtoolkit pull
+git -C $HOME/labbuildr/labtools pull
+ipmo $HOME/labbuildr/vmxtoolkit -ArgumentList "$HOME/labbuildr/" -Force
+ipmo $HOME/labbuildr/labtools -Force  
 ```
 ##progress
 * a list of tested Command is checked in [Issue 8](https://github.com/bottkars/vmxtoolkit/issues/8)   
