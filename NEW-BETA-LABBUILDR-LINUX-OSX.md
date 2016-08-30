@@ -52,7 +52,7 @@ git clone https://github.com/bottkars/vmxtoolkit --branch develop
 ```
 #USAGE
 ##Automatic start via profile.ps1
-one powereshell is started, labbuildr can set your environment with the included profile.ps1   
+once powereshell is installed and the repos are pulled,, labbuildr can set your environment with the included profile.ps1   
 ```Powershell
 powershell
 ./profile.ps1
