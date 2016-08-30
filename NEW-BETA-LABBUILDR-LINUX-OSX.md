@@ -60,7 +60,7 @@ powershell
 
 test your deployment with
 ```Powershell
-Receive-LABOpenWRT -unzip
+Receive-LABOpenWRT -unzip | Start-VMX
 ```
 
 
