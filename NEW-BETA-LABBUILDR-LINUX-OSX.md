@@ -58,6 +58,12 @@ powershell
 ./profile.ps1
 ```
 
+test your deployment with
+```Powershell
+Receive-LABOpenWRT -unzip
+```
+
+
 updates can be run by  
 ```Powershell
 ./update.ps1
