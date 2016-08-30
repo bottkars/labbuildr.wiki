@@ -34,7 +34,7 @@ it is also recommended to install .NET Core for OSX from for details on installa
 as i want to make my life easier, please install p7zip on your Linux Distribution
 Ubuntu
 ```bash
-sudo apt-get install p7zip
+sudo apt-get install p7zip-full
 ```
 
 
