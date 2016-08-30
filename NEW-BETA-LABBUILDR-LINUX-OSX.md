@@ -50,8 +50,22 @@ git clone https://github.com/bottkars/labbuildr-scripts --branch develop
 git clone https://github.com/bottkars/labtools --branch develop 
 git clone https://github.com/bottkars/vmxtoolkit --branch develop 
 ```
-##USAGE
-with vmxtookit on OSX, i will change the way the modules are loaded  
+#USAGE
+##Automatic start via profile.ps1
+one powereshell is started, labbuildr can set your environment with the included profile.ps1   
+```Powershell
+powershell
+./profile.ps1
+```
+
+updates can be run by  
+```Powershell
+./update.ps1
+```
+
+##Manually loading
+
+with vmxtookit on OSX and LINUX, i will change the way the modules are loaded  
 vmxtoolkit will use the OS specific User Homedirectory to browse vm´s.  
 
 *for OSX, this is $HOME/Documents/Virtual Machines.localized
