@@ -6,6 +6,7 @@ this will incude:
 * labtools
 * labbuildr
 
+See [LINUX VIDEO](https://www.youtube.com/watch?v=ZjXEVWe9KU4) for a demo  
 however, as not jet ready for prime with many changes, it is only available via git pull from the development branch
 
 ![github_osx_powershell_vmxtoolkit](https://cloud.githubusercontent.com/assets/8255007/17848963/c08f8588-6856-11e6-8714-82d50f96dc93.gif)
