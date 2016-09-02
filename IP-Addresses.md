@@ -43,8 +43,8 @@ Adress | Usage | Type
 .17x | Storage Spaces
 .18x | Blank Nodes
 .19x | ScaleIO SVM | Static A-Record
-.20x | ---
+.20x | Linux, ubuntu, centos
 .21x | SOFS | 
-.22x | CentOS Nodes | Static A-Record
+.22x | CentOS Nodes for SIO | Static A-Record
 .245 | CoprHD | Static A-Record 
 .246-249 | ECS 
