@@ -7,7 +7,7 @@ this will incude:
 * labbuildr
 
 See [LINUX VIDEO](https://www.youtube.com/watch?v=ZjXEVWe9KU4) for a demo  
-however, as not jet ready for prime with many changes, it is only available via git pull from the development branch
+however, as not jet ready for prime with many changes, it is only available via git pull from the current master branch
 
 ![github_osx_powershell_vmxtoolkit](https://cloud.githubusercontent.com/assets/8255007/17848963/c08f8588-6856-11e6-8714-82d50f96dc93.gif)
 
@@ -45,11 +45,11 @@ sudo apt-get install p7zip-full
 
 to clone labbuildr for VMware/Fusion and required Tools and scripts, use   
 ```Bash
-git clone https://github.com/bottkars/labbuildr --branch develop
+git clone https://github.com/bottkars/labbuildr
 cd labbuildr
-git clone https://github.com/bottkars/labbuildr-scripts --branch develop 
-git clone https://github.com/bottkars/labtools --branch develop 
-git clone https://github.com/bottkars/vmxtoolkit --branch develop 
+git clone https://github.com/bottkars/labbuildr-scripts 
+git clone https://github.com/bottkars/labtools
+git clone https://github.com/bottkars/vmxtoolkit
 ```
 #USAGE
 ##Automatic start via profile.ps1
