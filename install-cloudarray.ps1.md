@@ -65,12 +65,21 @@ enter your cloudportal details and license tag
 create and Administrator Account  
 ![image](https://cloud.githubusercontent.com/assets/8255007/18386564/2466df12-7698-11e6-8152-242f34b1c3be.png)
   
-and accept the eula ( scrolll down )  
+and accept the eula ( scroll down )  
 ![image](https://cloud.githubusercontent.com/assets/8255007/18386587/416de150-7698-11e6-90a2-8995304fa8a4.png)
   
 start the configuration wizard
-
 ![image](https://cloud.githubusercontent.com/assets/8255007/18386621/608e4962-7698-11e6-80b1-3a09afe4a976.png)
+
+skip the managed cloud provider if you do not want to use google  
+![image](https://cloud.githubusercontent.com/assets/8255007/18386652/95905646-7698-11e6-8fc1-33fd0a9d0fa5.png)  
+
+## Configure EMC ECS
+select EMC ViPR as the cloud provider 
+![image](https://cloud.githubusercontent.com/assets/8255007/18386683/c7c5c7b8-7698-11e6-9c64-926873bf1035.png)  
+
+
+
   
 
   
