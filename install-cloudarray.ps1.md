@@ -50,6 +50,33 @@ and enter defaults for your primary nic
 
 save twice and continue configuration using the web ui.
 
+click on setup to start configuration  
+![image](https://cloud.githubusercontent.com/assets/8255007/18386408/2c675a58-7697-11e6-99c1-cf8bc41c2f81.png) 
+
+make sure to have your cloudprovider and cloudportal credentials  
+![image](https://cloud.githubusercontent.com/assets/8255007/18386447/7c7c93b4-7697-11e6-88a4-bf9d251a847a.png)  
+
+leave cloudportal enabled  
+![image](https://cloud.githubusercontent.com/assets/8255007/18386461/9ff99e54-7697-11e6-96f9-7c39aad7ccb3.png)  
+
+enter your cloudportal details and license tag
+![image](https://cloud.githubusercontent.com/assets/8255007/18386503/e2763ee0-7697-11e6-9fa9-790f90a4e1cd.png)  
+
+create and Administrator Account  
+![image](https://cloud.githubusercontent.com/assets/8255007/18386564/2466df12-7698-11e6-8152-242f34b1c3be.png)
+  
+and accept the eula ( scrolll down )  
+![image](https://cloud.githubusercontent.com/assets/8255007/18386587/416de150-7698-11e6-90a2-8995304fa8a4.png)
+  
+start the configuration wizard
+
+![image](https://cloud.githubusercontent.com/assets/8255007/18386621/608e4962-7698-11e6-80b1-3a09afe4a976.png)
+  
+
+  
+
+
+
 for provider setting examples ( ecs ) see 
 
 https://community.emc.com/blogs/bottk/2016/01/24/using-the-emc-elastic-cloud-storage-with-emc-software-and-appliances-part1-cloudarray
