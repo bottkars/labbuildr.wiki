@@ -25,3 +25,9 @@ this will create a new cloudarray instance with 3 Cachevolumes
 ![image](https://cloud.githubusercontent.com/assets/8255007/18386070/b0ba18d4-7694-11e6-9b0b-35286627fbe4.png)  
 
 
+proceed to the vm console
+
+
+login with admin password   
+![image](https://cloud.githubusercontent.com/assets/8255007/18386185/890802e6-7695-11e6-92f4-8d7e4177f479.png)  
+
