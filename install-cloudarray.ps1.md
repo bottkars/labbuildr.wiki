@@ -63,7 +63,7 @@ enter your cloudportal details and license tag
 ![image](https://cloud.githubusercontent.com/assets/8255007/18386503/e2763ee0-7697-11e6-9fa9-790f90a4e1cd.png)  
 
 create and Administrator Account  
-![image](https://cloud.githubusercontent.com/assets/8255007/18386564/2466df12-7698-11e6-8152-242f34b1c3be.png)
+[image missing]
   
 and accept the eula ( scroll down )  
 ![image](https://cloud.githubusercontent.com/assets/8255007/18386587/416de150-7698-11e6-90a2-8995304fa8a4.png)
@@ -78,7 +78,18 @@ skip the managed cloud provider if you do not want to use google
 select EMC ViPR as the cloud provider 
 ![image](https://cloud.githubusercontent.com/assets/8255007/18386683/c7c5c7b8-7698-11e6-9c64-926873bf1035.png)  
 
+enter your ecs details:  
+![image](https://cloud.githubusercontent.com/assets/8255007/18386780/64caf68c-7699-11e6-9f3a-e26cc988fbb0.png)
 
+if your ECS uses self-signed certificates, you will receive the following message  
+![image](https://cloud.githubusercontent.com/assets/8255007/18386803/7cb60d18-7699-11e6-87e7-fd1bda179927.png)
+
+in that case, open a new cloudarray tab end go user interface --> Administration -->  utilities  
+and enter the following code in the execute cli window
+```bash
+set_option disable_cloud_certs --disable false
+```
+![image](https://cloud.githubusercontent.com/assets/8255007/18386952/060ef160-769a-11e6-95d5-e246f59e2bdb.png)  
 
   
 
