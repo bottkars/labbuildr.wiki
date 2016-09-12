@@ -93,7 +93,11 @@ set_option disable_cloud_certs --disable false
 
   
 
-  
+## tips
+
+set ntp servers to a valid value !
+the pre-configured ntp server can not be used. use one of pooled dns server addresses
+![image](https://cloud.githubusercontent.com/assets/8255007/18430073/3bdb9192-78d7-11e6-8a94-e826afe8a8eb.png)  
 
 
 
