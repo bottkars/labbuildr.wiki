@@ -87,22 +87,9 @@ and select your Cache Volume:
 ![image](https://cloud.githubusercontent.com/assets/8255007/18433056/c8cf2588-78e5-11e6-817e-d756d07441a4.png)  
 
 
-the provider is configured for now:  
+the provider is configured for now 
+![image](https://cloud.githubusercontent.com/assets/8255007/18433078/f51e31ec-78e5-11e6-8914-1a31a49d52bb.png)
 
-
-
-
-if your ECS uses self-signed certificates, you will receive the following message  
-![image](https://cloud.githubusercontent.com/assets/8255007/18386803/7cb60d18-7699-11e6-87e7-fd1bda179927.png)
-
-in that case, open a new cloudarray tab end go user interface --> Administration -->  utilities  
-and enter the following code in the execute cli window
-```bash
-set_option disable_cloud_certs --disable true
-```
-![image](https://cloud.githubusercontent.com/assets/8255007/18386952/060ef160-769a-11e6-95d5-e246f59e2bdb.png)  
-
-  
 
 ## tips
 
@@ -120,9 +107,7 @@ set_option disable_cloud_certs --disable true
 ```
 ![image](https://cloud.githubusercontent.com/assets/8255007/18386952/060ef160-769a-11e6-95d5-e246f59e2bdb.png)  
 
-  
-
-for provider setting examples ( ecs ) see 
+  for provider setting examples ( ecs ) see 
 
 https://community.emc.com/blogs/bottk/2016/01/24/using-the-emc-elastic-cloud-storage-with-emc-software-and-appliances-part1-cloudarray
 
