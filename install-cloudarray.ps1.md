@@ -28,7 +28,6 @@ this will create a new cloudarray instance with 3 Cachevolumes
 proceed to the vm console
 ![image](https://cloud.githubusercontent.com/assets/8255007/18386144/35b44212-7695-11e6-8de9-6052aff852fe.png)  
 
-
 login with admin password   
 ![image](https://cloud.githubusercontent.com/assets/8255007/18386185/890802e6-7695-11e6-92f4-8d7e4177f479.png)  
 
@@ -56,7 +55,7 @@ click on setup to start configuration
 make sure to have your cloudprovider and cloudportal credentials  
 ![image](https://cloud.githubusercontent.com/assets/8255007/18386447/7c7c93b4-7697-11e6-88a4-bf9d251a847a.png)  
 
-leave cloudportal enabled  
+leave cloudportal enabled  ( this will give you a free trial account for google storage )
 ![image](https://cloud.githubusercontent.com/assets/8255007/18386461/9ff99e54-7697-11e6-96f9-7c39aad7ccb3.png)  
 
 enter your cloudportal details and license tag
@@ -81,12 +80,10 @@ select EMC ViPR as the cloud provider
 enter your ecs details:  
 ![image](https://cloud.githubusercontent.com/assets/8255007/18386780/64caf68c-7699-11e6-9f3a-e26cc988fbb0.png)
 
-
 confirm your Bandwith 
 ![image](https://cloud.githubusercontent.com/assets/8255007/18433012/7f3b95dc-78e5-11e6-81ec-a1576a7dc267.png)  
 
 and select your Cache Volume:
-
 ![image](https://cloud.githubusercontent.com/assets/8255007/18433056/c8cf2588-78e5-11e6-817e-d756d07441a4.png)  
 
 
