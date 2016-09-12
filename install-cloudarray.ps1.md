@@ -111,5 +111,8 @@ set_option disable_cloud_certs --disable true
 
 https://community.emc.com/blogs/bottk/2016/01/24/using-the-emc-elastic-cloud-storage-with-emc-software-and-appliances-part1-cloudarray
 
+If you retrieve access denied from ECS, it might be that your BASE URL in ECS is not configured correctly:
+
+![image](https://cloud.githubusercontent.com/assets/8255007/18433282/f8a10f1e-78e6-11e6-9907-bca28651c9c3.png)
 
 
