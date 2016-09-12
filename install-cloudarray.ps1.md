@@ -81,13 +81,27 @@ select EMC ViPR as the cloud provider
 enter your ecs details:  
 ![image](https://cloud.githubusercontent.com/assets/8255007/18386780/64caf68c-7699-11e6-9f3a-e26cc988fbb0.png)
 
+
+confirm your Bandwith 
+![image](https://cloud.githubusercontent.com/assets/8255007/18433012/7f3b95dc-78e5-11e6-81ec-a1576a7dc267.png)  
+
+and select your Cache Volume:
+
+![image](https://cloud.githubusercontent.com/assets/8255007/18433056/c8cf2588-78e5-11e6-817e-d756d07441a4.png)  
+
+
+the provider is configured for now:  
+
+
+
+
 if your ECS uses self-signed certificates, you will receive the following message  
 ![image](https://cloud.githubusercontent.com/assets/8255007/18386803/7cb60d18-7699-11e6-87e7-fd1bda179927.png)
 
 in that case, open a new cloudarray tab end go user interface --> Administration -->  utilities  
 and enter the following code in the execute cli window
 ```bash
-set_option disable_cloud_certs --disable false
+set_option disable_cloud_certs --disable true
 ```
 ![image](https://cloud.githubusercontent.com/assets/8255007/18386952/060ef160-769a-11e6-95d5-e246f59e2bdb.png)  
 
@@ -99,7 +113,17 @@ set ntp servers to a valid value !
 the pre-configured ntp server can not be used. use one of pooled dns server addresses
 ![image](https://cloud.githubusercontent.com/assets/8255007/18430073/3bdb9192-78d7-11e6-8a94-e826afe8a8eb.png)  
 
+if your ECS uses self-signed certificates, you will receive the following message  
+![image](https://cloud.githubusercontent.com/assets/8255007/18386803/7cb60d18-7699-11e6-87e7-fd1bda179927.png)
 
+in that case, open a new cloudarray tab end go user interface --> Administration -->  utilities  
+and enter the following code in the execute cli window
+```bash
+set_option disable_cloud_certs --disable true
+```
+![image](https://cloud.githubusercontent.com/assets/8255007/18386952/060ef160-769a-11e6-95d5-e246f59e2bdb.png)  
+
+  
 
 for provider setting examples ( ecs ) see 
 
