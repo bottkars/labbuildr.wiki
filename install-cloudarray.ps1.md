@@ -93,11 +93,11 @@ the provider is configured for now
 
 ## tips
 
-set ntp servers to a valid value !
+* set ntp servers to a valid value !
 the pre-configured ntp server can not be used. use one of pooled dns server addresses
 ![image](https://cloud.githubusercontent.com/assets/8255007/18430073/3bdb9192-78d7-11e6-8a94-e826afe8a8eb.png)  
 
-if your ECS uses self-signed certificates, you will receive the following message  
+* if your ECS uses self-signed certificates, you will receive the following message  
 ![image](https://cloud.githubusercontent.com/assets/8255007/18386803/7cb60d18-7699-11e6-87e7-fd1bda179927.png)
 
 in that case, open a new cloudarray tab end go user interface --> Administration -->  utilities  
@@ -107,12 +107,10 @@ set_option disable_cloud_certs --disable true
 ```
 ![image](https://cloud.githubusercontent.com/assets/8255007/18386952/060ef160-769a-11e6-95d5-e246f59e2bdb.png)  
 
-  for provider setting examples ( ecs ) see 
-
+* for provider setting examples ( ecs ) see 
 https://community.emc.com/blogs/bottk/2016/01/24/using-the-emc-elastic-cloud-storage-with-emc-software-and-appliances-part1-cloudarray
 
-If you retrieve access denied from ECS, it might be that your BASE URL in ECS is not configured correctly:
-
+* If you retrieve access denied from ECS, it might be that your BASE URL in ECS is not configured correctly:
 ![image](https://cloud.githubusercontent.com/assets/8255007/18433282/f8a10f1e-78e6-11e6-9907-bca28651c9c3.png)
 
 
