@@ -17,3 +17,19 @@ this will install:
 
 
 ![image](https://cloud.githubusercontent.com/assets/8255007/18465728/87da1d90-7998-11e6-90ae-759df4d285d6.png)
+
+
+## create a volume from Horizon Portal  
+![image](https://cloud.githubusercontent.com/assets/8255007/18466677/f1143b20-799c-11e6-89b6-b847262619da.png)  
+
+## create Snapshot from Horizon Portal  
+![image](https://cloud.githubusercontent.com/assets/8255007/18466722/146f0686-799d-11e6-97e4-5da2c0de81c5.png)
+## view Volume and Snap Properties
+![image](https://cloud.githubusercontent.com/assets/8255007/18466748/3168ab5c-799d-11e6-9bd6-d65264e8ffd2.png)  
+![image](https://cloud.githubusercontent.com/assets/8255007/18466766/4961d954-799d-11e6-89f6-6b920142c887.png)
+
+
+
+
+## view volume from ScaleIO Gui
+![image](https://cloud.githubusercontent.com/assets/8255007/18466621/b43b3992-799c-11e6-8092-5623e849a8b4.png)
