@@ -20,7 +20,7 @@ this will install:
 
 
 ## create a volume from Horizon Portal  
-![image](https://cloud.githubusercontent.com/assets/8255007/18466677/f1143b20-799c-11e6-89b6-b847262619da.png)  
+![image](https://cloud.githubusercontent.com/assets/8255007/18471448/34528fda-79b2-11e6-9731-788fb08b0f4a.png)   
 
 ## create Snapshot from Horizon Portal  
 ![image](https://cloud.githubusercontent.com/assets/8255007/18466722/146f0686-799d-11e6-97e4-5da2c0de81c5.png)
