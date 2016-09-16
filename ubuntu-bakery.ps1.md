@@ -1,7 +1,9 @@
 ##ubuntu-bakery.ps1
 
-ubuntu bakery is a Joint work fro Project dodo do deploy a simple, streamlined ´, Basic configuration of Openstack running on ubuntu including components like EMC SaleIO with Cinder Support.
-
+ubuntu bakery is a Joint work from Project dodo to provide a simple, streamlined, Basic configuration of Openstack running on ubuntu including components like EMC SaleIO with Cinder Support.
+##requirements
+* Internet Gateway, mos probably labbuildr´s openwrt
+* DNS Service, labbuild dcnode recommended 
 ##example
 ```Powershell
 .\ubuntu-bakery.ps1 -Openstack_Controller -scaleio -Defaults
@@ -14,21 +16,19 @@ this will install:
 * Horizon Dashborat on Ubuntu3
 * Nova Compute on Ubuntu1 and Ubuntu2
 
-
-
+you can tweak the Size of controllernodes with
+```Powershell
+.\ubuntu-bakery.ps1 -Defaults -Openstack_Controller -scaleio -Openstack_Baseconfig -Compute_Size TX
+```
+this will configure the  compute nodes with 6GB of Memory and will aslo install a base tenant config 
 ![image](https://cloud.githubusercontent.com/assets/8255007/18465728/87da1d90-7998-11e6-90ae-759df4d285d6.png)
-
-
 ## create a volume from Horizon Portal  
 ![image](https://cloud.githubusercontent.com/assets/8255007/18471448/34528fda-79b2-11e6-9731-788fb08b0f4a.png)   
-
 ## create Snapshot from Horizon Portal  
 ![image](https://cloud.githubusercontent.com/assets/8255007/18466722/146f0686-799d-11e6-97e4-5da2c0de81c5.png)
 ## view Volume and Snap Properties
 ![image](https://cloud.githubusercontent.com/assets/8255007/18466748/3168ab5c-799d-11e6-9bd6-d65264e8ffd2.png)  
 ![image](https://cloud.githubusercontent.com/assets/8255007/18466766/4961d954-799d-11e6-89f6-6b920142c887.png)
-
-
 
 
 ## view volume from ScaleIO Gui
