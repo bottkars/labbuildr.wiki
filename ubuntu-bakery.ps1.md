@@ -21,7 +21,7 @@ you can tweak the Size of controllernodes with
 .\ubuntu-bakery.ps1 -Defaults -Openstack_Controller -scaleio -Openstack_Baseconfig -Compute_Size TX
 ```
 this will configure the  compute nodes with 6GB of Memory and will aslo install a base tenant config 
-![image](https://cloud.githubusercontent.com/assets/8255007/18465728/87da1d90-7998-11e6-90ae-759df4d285d6.png)
+![image](https://cloud.githubusercontent.com/assets/8255007/18591664/c4d761ce-7c33-11e6-98c3-594f2ed6fd8f.png)
 ## create a volume from Horizon Portal  
 ![image](https://cloud.githubusercontent.com/assets/8255007/18471448/34528fda-79b2-11e6-9731-788fb08b0f4a.png)   
 ## create Snapshot from Horizon Portal  
@@ -33,3 +33,7 @@ this will configure the  compute nodes with 6GB of Memory and will aslo install 
 
 ## view volume from ScaleIO Gui
 ![image](https://cloud.githubusercontent.com/assets/8255007/18466621/b43b3992-799c-11e6-8092-5623e849a8b4.png)
+
+##troubleshooting
+for the bakery process of scaleio tail into /tmp/labbuildr.log on the Controller node:
+![image](https://cloud.githubusercontent.com/assets/8255007/18591724/0ec59ff8-7c34-11e6-9068-44e1653a6d22.png)
