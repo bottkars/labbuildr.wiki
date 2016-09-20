@@ -33,3 +33,35 @@ SYNTAX
     [-Startnode <Int32>] [-subnet <IPAddress>] [-BuildDomain <String>] [-vmnet <Object>] [-forcedownload] [-ip_startrange <Int32>] [-WhatIf]
     [-Confirm] [<CommonParameters>]
 ```
+
+```
+OPTIONS
+	  -Defaults 
+	  [-Disks <Int32>] 
+	  [-centos_ver <String>] 
+	      Centos Version to use. 
+		  Must correlate with version of an available source master
+	  [-Desktop <String>] 
+	      What desktop to install.
+		  Can be "cinnamon" or "none" (default: "none")
+	  [-Nodes <Int32>] 
+	      Number of nodes to install. Default is 1
+	  [-Startnode <Int32>] 
+	      Start numbering the nodes at this number.
+	  [-Defaultsfile <Object>] 
+	  [-forcedownload] 
+	  [-ip_startrange <Int32>] 
+	      Last octet of the ip address which to assign to the nodes.
+		  First ip assigned will be ip_startrange+startnode.
+		  I.e. if you start at startnode=1 and ip_startrange=100,
+		  the first IP will be X.X.X.101
+		  If you think this to be too confusing, just start your nodes at 0
+	  [-docker] 
+	  [-Size <Object>] 
+	      Choose a size for the VM. 
+		  See source code of build-lab for sizes and what they mean.
+	  [-WhatIf] 
+	      Does nothing. Not found in source code.
+	  [-Confirm] 
+	  [<CommonParameters>]
+```
