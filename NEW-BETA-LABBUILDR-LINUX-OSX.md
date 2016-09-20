@@ -38,7 +38,12 @@ Ubuntu
 ```bash
 sudo apt-get install p7zip-full curl git -y
 ```
+LINUX requires the vmnet´s to be configured in VMware Workstation  
 
+Before testing the first scenario you should create your VMnet ( default: VMnet2) with the VMware Virtual Network Editor. Labbuildr is using this net. 
+When you try to start you first test VM Receive-LABOpenWRT -unzip | Start-VMX
+VMware workstation is complaining that it is not possible to set a network adapter to Promiscuous Mode. Below a VMware KB how to fix that.
+https://kb.vmware.com/selfservice/microsites/search.do?language=en_US&cmd=displayKC&externalId=287#.V-De9Q28qRE.email
 
 
 #LINUX/OSX port is currently only available via Git clone, no auto installer 
