@@ -6,19 +6,20 @@ ubuntu bakery is a Joint work from Project dodo to provide a simple, streamlined
 * DNS Service, labbuild dcnode recommended 
 ##example
 ```Powershell
-.\ubuntu-bakery.ps1 -Openstack_Controller -scaleio -Defaults
+\ubuntu-bakery.ps1 -openstack -Defaults
 ```
 this will install:
 
 * 3 Ubuntu 14_4 Nodes
 * ScaleIO Configuration with MDM´s on Ubuntu1 and Ubuntu2, Gateway / TB on Ubuntu3
 * ScaleIO SDS on all 3 Nodes
-* Horizon Dashborat on Ubuntu3
+* Horizon Dashbord on Ubuntu3
 * Nova Compute on Ubuntu1 and Ubuntu2
+* Default Openstack liberty
 
-you can tweak the Size of controllernodes with
+you can tweak the Size of controllernodes / Openstack Release with
 ```Powershell
-.\ubuntu-bakery.ps1 -openstack -Defaults -openstack_release liberty -Compute_Size TXL
+.\ubuntu-bakery.ps1 -openstack -Defaults -openstack_release mitaka -Compute_Size TXL
 ```
 this will configure the  compute nodes with 6GB of Memory and will aslo install a base tenant config 
 ![image](https://cloud.githubusercontent.com/assets/8255007/18787425/28e0c696-81a3-11e6-972b-4006a2879a64.png)
