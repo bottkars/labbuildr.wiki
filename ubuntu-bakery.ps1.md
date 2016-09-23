@@ -18,10 +18,10 @@ this will install:
 
 you can tweak the Size of controllernodes with
 ```Powershell
-.\ubuntu-bakery.ps1 -Defaults -Openstack_Controller -scaleio -Openstack_Baseconfig -Compute_Size TX
+.\ubuntu-bakery.ps1 -openstack -Defaults -openstack_release liberty -Compute_Size TXL
 ```
 this will configure the  compute nodes with 6GB of Memory and will aslo install a base tenant config 
-![image](https://cloud.githubusercontent.com/assets/8255007/18591664/c4d761ce-7c33-11e6-98c3-594f2ed6fd8f.png)
+![image](https://cloud.githubusercontent.com/assets/8255007/18787425/28e0c696-81a3-11e6-972b-4006a2879a64.png)
 ## create a volume from Horizon Portal  
 ![image](https://cloud.githubusercontent.com/assets/8255007/18471448/34528fda-79b2-11e6-9731-788fb08b0f4a.png)   
 ## create Snapshot from Horizon Portal  
