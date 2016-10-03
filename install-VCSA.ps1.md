@@ -29,7 +29,7 @@ you can no browse to the welcome page
 
 
 ##Login page
-Connect to the System using the proposed credentials
+Connect to the System using the proposed credentials: Username "Administrator@labbuildr.vmware.local" Password "Password123!"
 
 ![image](https://cloud.githubusercontent.com/assets/8255007/17772719/b068c746-654a-11e6-8f77-8bb672a8b998.png)
 You may now customize your Vcenter for your needs
