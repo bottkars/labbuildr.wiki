@@ -40,7 +40,7 @@ Adress | Usage | Type
 .14x | Sharepoint
 .15x | HyperV
 .16x | SQL Always On
-.17x | Storage Spaces
+.17x | Unity Storage
 .18x | Blank Nodes
 .19x | ScaleIO SVM | Static A-Record
 .20x | Linux, ubuntu, centos
