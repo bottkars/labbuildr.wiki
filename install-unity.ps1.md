@@ -148,11 +148,24 @@ finish the wizard without adding replica´s or snapshots´s
 
 from the host, use diskpart/powershel/diskmgmt.msc to add the new disk
 
-example powershell:
 
 
 
 ##options
+
+Fully Automated installs require an existing license. The Fully Automated installs can pre-Configure Hosts, LUN and NAS Servers for Cifs and NFS, and pre -register iSCSI Hosts. This can be usefull in conjunction with other Scenario´s, such as Exchange 2016 or OpenStack.
+
+
+Example 
+```Powershell
+.\install-unity.ps1 -Defaults -MasterPath \UnityVSA-4.0.1.8404134\ -Lic_file .\564d9f7d-aa2a-deb6-569c-dcaa02d2e732_2871812_24-Oct-2016.lic -configure -Disks 6 -configure_iscsi_hosts -Protocols iscsi
+```
+this will configure a unity System including iSCSI Target Port
+-configure_iscsi_hosts will configure a set og Example Hosts and Luns ( DCnode, Exchange 2016 )
+
+![image](https://cloud.githubusercontent.com/assets/8255007/19850476/fa0ba09c-9f58-11e6-8259-ea9372c331e4.png)
+
+
 ```
 Powershell
 SYNTAX
