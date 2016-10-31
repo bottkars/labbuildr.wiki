@@ -158,10 +158,10 @@ Fully Automated installs require an existing license. The Fully Automated instal
 
 Example 
 ```Powershell
-.\install-unity.ps1 -Defaults -MasterPath \UnityVSA-4.0.1.8404134\ -Lic_file .\564d9f7d-aa2a-deb6-569c-dcaa02d2e732_2871812_24-Oct-2016.lic -configure -Disks 6 -configure_iscsi_hosts -Protocols iscsi
+ .\install-unity.ps1 -Defaults -MasterPath C:\Users\bottk\Master.labbuildr\UnityVSA-4.0.1.8404134\ -Lic_file .\564d9f7d-aa2a-deb6-569c-fdaa02d2e732_2871812_24-Oct-2016.lic -configure -Disks 6 -iscsi_hosts E2016 -Protocols iscsi
 ```
 this will configure a unity System including iSCSI Target Port
--configure_iscsi_hosts will configure a set og Example Hosts and Luns ( DCnode, Exchange 2016 )
+-iscsi_hosts will configure a set of Example Hosts and Luns ( DCnode, Exchange 2016, AlwaysOn )
 
 ![image](https://cloud.githubusercontent.com/assets/8255007/19850476/fa0ba09c-9f58-11e6-8259-ea9372c331e4.png)
 
