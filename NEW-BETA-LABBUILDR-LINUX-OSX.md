@@ -51,11 +51,11 @@ https://kb.vmware.com/selfservice/microsites/search.do?language=en_US&cmd=displa
 
 to clone labbuildr for VMware/Fusion and required Tools and scripts, use   
 ```Bash
-git clone https://github.com/bottkars/labbuildr
+sudo git clone https://github.com/bottkars/labbuildr
 cd labbuildr
-git clone https://github.com/bottkars/labbuildr-scripts 
-git clone https://github.com/bottkars/labtools
-git clone https://github.com/bottkars/vmxtoolkit
+sudo git clone https://github.com/bottkars/labbuildr-scripts 
+sudo git clone https://github.com/bottkars/labtools
+sudo git clone https://github.com/bottkars/vmxtoolkit
 ```
 #USAGE
 ##Automatic start via profile.ps1
