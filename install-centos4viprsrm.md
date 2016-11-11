@@ -4,7 +4,9 @@ I solved this with yet another wrapper script using the install_centos.ps1.
 It can install, start, stop and remove VMs for distributed and all-in-one setups.
 You will find your install sources mounted under /mnt/SRMshare (providing you tweak the script to your system)
 
-``
+The challenge for me was getting different sizes on the VMs and having the prereqs for SRM install present.
+
+````
 # Setup one or many Linux boxes to install ViPR SRM on
 #
 
@@ -141,4 +143,4 @@ if($Action -eq 'remove')
 if($Action -eq 'fixme')
 {
 }
-``
+````
