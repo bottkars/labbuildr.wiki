@@ -46,5 +46,7 @@ Adress | Usage | Type
 .20x | Linux, ubuntu, centos
 .21x | SOFS | 
 .22x | CentOS Nodes for SIO | Static A-Record
+.231-233 | Windows Docker Nodes  
 .245 | CoprHD | Static A-Record 
-.246-249 | ECS 
+.246-248 | ECS
+.249 | ansible | Static A-Record 
