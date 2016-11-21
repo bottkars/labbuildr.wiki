@@ -154,13 +154,9 @@ in this chapter students will run / download their first vm(s)
 OpenWRT is used as a tiny NAT gateway. it routes traffic from your vm´s subnet to the internet and allows VM´s to register ( windows 180 days license ) or download packages ( mainly linux )
 to download an unzip OpenWRT use  
 ```Powershell
-Receive-LABOpenWRT -unzip
+Receive-LABOpenWRT -start
 ```
-![image](https://cloud.githubusercontent.com/assets/8255007/17090679/193660ec-5233-11e6-8724-0f5b3102634e.png)once download and extraction is completed, start the OpenWRT VM with
-```Powershell
-start-vmx .\OpenWRT_15_5
-```
-this will start you OpenWRT vm. 
+![image](https://cloud.githubusercontent.com/assets/8255007/17090679/193660ec-5233-11e6-8724-0f5b3102634e.png)once this will start you OpenWRT vm. 
 ![image](https://cloud.githubusercontent.com/assets/8255007/17090792/6855e228-5234-11e6-9ad7-de0d5287a8c5.png)  
 in the vm´s console, enter  
 ```bash
