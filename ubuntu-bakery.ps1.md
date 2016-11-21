@@ -3,10 +3,16 @@
 ubuntu bakery is a Joint work from Project dodo to provide a simple, streamlined, Basic configuration of Openstack running on ubuntu including components like EMC SaleIO with Cinder Support.
 ##requirements
 * Internet Gateway, mos probably labbuildr´s openwrt
+```Powershell
+Receive-LabOpenWRT -start
+```
 * DNS Service, labbuild dcnode recommended 
+```Powershell
+.\build-lab.ps1 -Defaults -DConly
+```
 ##example
 ```Powershell
-\ubuntu-bakery.ps1 -openstack -Defaults
+\ubuntu-bakery.ps1 -openstack
 ```
 this will install:
 
@@ -17,9 +23,11 @@ this will install:
 * Nova Compute on Ubuntu1 and Ubuntu2
 * Default Openstack liberty
 
+_**You may want to select mitaka or even Newton, however, as netwon deploys Ubuntu16_4, you need to download and extrax ScaleIO 2.0-10000 manually from Support.emc.com **_
+
 you can tweak the Size of controllernodes / Openstack Release with
 ```Powershell
-.\ubuntu-bakery.ps1 -openstack -Defaults -openstack_release mitaka -Compute_Size TXL
+.\ubuntu-bakery.ps1 -openstack -openstack_release mitaka -Compute_Size TXL
 ```
 this will configure the  compute nodes with 6GB of Memory and will aslo install a base tenant config 
 ![image](https://cloud.githubusercontent.com/assets/8255007/18787425/28e0c696-81a3-11e6-972b-4006a2879a64.png)
