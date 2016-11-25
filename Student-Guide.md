@@ -108,8 +108,10 @@ double click on the labbuildr icon on your desktop
 ![image](https://cloud.githubusercontent.com/assets/8255007/17082705/d46c0c74-5187-11e6-9934-5b57f990d139.png)  
 
 your labbuildr window should start.  
-the actual version(s) will be displayed, and a summary of current labbuildr settings ( labdefaults )  
-![image](https://cloud.githubusercontent.com/assets/8255007/17082739/3a29dedc-5189-11e6-865c-b72caa1ce39f.png)  
+the actual version(s) will be displayed ( labdefaults )
+If OpenWRT is not Available, it will be loaded and started
+  
+![image](https://cloud.githubusercontent.com/assets/8255007/20619716/4390133c-b2f6-11e6-8924-8345406edb18.png)
 
 some defaults can now be adjusted to your needs
 ## 1.2 adjusting defaults
@@ -152,7 +154,7 @@ for host connection, add the netwwok using the vmware virtual network editor. Cr
 in this chapter students will run / download their first vm(s) 
 ## 1.3.1 OpenWRT
 OpenWRT is used as a tiny NAT gateway. it routes traffic from your vm´s subnet to the internet and allows VM´s to register ( windows 180 days license ) or download packages ( mainly linux )
-to download an unzip OpenWRT use  
+to manually download an unzip OpenWRT use  
 ```Powershell
 Receive-LABOpenWRT -start
 ```
