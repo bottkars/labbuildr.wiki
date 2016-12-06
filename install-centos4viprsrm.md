@@ -6,6 +6,10 @@ You will find your install sources mounted under /mnt/SRMshare (providing you tw
 
 The challenge for me was getting different sizes on the VMs and having the prereqs for SRM install present.
 
+Update: Installed ViPR SRM 4.0.1 on this setup.
+4.0.1 by default installs the health collectors on all hosts.
+Thus, increase memory for the two backends (viprsrm1 and 2) to 2 GB.
+
 ````
 # Setup one or many Linux boxes to install ViPR SRM on
 #
