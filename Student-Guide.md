@@ -19,7 +19,7 @@ Check that VT Bit and virtualization is enabled in you Computers Bios
 Press enter to interrupt Startup, the F1 for BIOS   
 In Security enable both, Intel Virtualization Technology and VT-d Feature   
 ##0.1.0 VMware Workstation 12
-VMware Workstation 12 is recommended for the class. get you eval copy here [VMware 12 eval](https://download3.vmware.com/software/wkst/file/VMware-workstation-full-12.1.1-3770994.exe) 
+VMware Workstation 12 is recommended for the class. get you eval copy here [VMware 12 eval]( http://www.vmware.com/go/tryworkstation-win) 
 EMCer can get their Licence Key here: [EMC VMware eval Keys](https://community.emc.com/docs/DOC-36202) ( login required )   
 
 ## 0.1.1 Check Powershell Version
