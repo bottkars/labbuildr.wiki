@@ -1,8 +1,8 @@
 ##ubuntu-bakery.ps1
 
-ubuntu bakery is a Joint work from Project dodo to provide a simple, streamlined, Basic configuration of Openstack running on ubuntu including components like EMC SaleIO with Cinder Support.
+ubuntu bakery is a Joint work from Project dodo to provide a simple, streamlined, basic configuration of Openstack running on ubuntu including components like EMC SaleIO with Cinder Support.
 ##requirements
-* Internet Gateway, mos probably labbuildr´s openwrt
+* Internet Gateway, most probably labbuildr´s openwrt
 ```Powershell
 Receive-LabOpenWRT -start
 ```
@@ -23,8 +23,7 @@ this will install:
 * Nova Compute on Ubuntu1 and Ubuntu2
 * Default Openstack liberty
 
-_**You may want to select mitaka or even Newton, however, as netwon deploys Ubuntu16_4, you need to download and extrax ScaleIO 2.0-10000 manually from Support.emc.com **_
-
+_**You may want to select mitaka or even Newton, however, as netwon deploys Ubuntu16_4**_
 you can tweak the Size of controllernodes / Openstack Release with
 ```Powershell
 .\ubuntu-bakery.ps1 -openstack -openstack_release mitaka -Compute_Size TXL
@@ -43,6 +42,10 @@ this will configure the  compute nodes with 6GB of Memory and will aslo install 
 ## view volume from ScaleIO Gui
 ![image](https://cloud.githubusercontent.com/assets/8255007/18466621/b43b3992-799c-11e6-8092-5623e849a8b4.png)
 
+
+## Options
+the Default configuration uses ScaleIO as a cinder Backend.
+you can Switch / add a backend / multi-backend with 
 ##troubleshooting
 for the bakery process of scaleio tail into /tmp/labbuildr.log on the Controller node:
 ![image](https://cloud.githubusercontent.com/assets/8255007/18591724/0ec59ff8-7c34-11e6-9068-44e1653a6d22.png)
