@@ -27,7 +27,8 @@ Adress | Usage | Type
 .17 | ViPR SRM Binary Install | Windows
 .18 | SCOM Server | Windows
 .19 | EMC Panorama Server | Windows
-.2x | Data DOmain | Static A-Record
+.20 | DDMCnode1 | Static A-Record
+.21-.22 | DDVENode | Static A-Record
 .3x | Avamar | Static A-Record
 .5x | CoreOS | Static A-Record
 .7x | Cloudboost | Static A-Record
