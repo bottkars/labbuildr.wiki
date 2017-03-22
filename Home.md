@@ -35,13 +35,13 @@ It is part of the Download and the automated Update Process
 labtools are common tools used to retrieve software from external sources and control lab settings like network parameters and download locations. for more info see [labtools](https://github.com/bottkars/labtools/wiki/)  
 <h2 id="Hardware Requirements">Hardware requirements</h2>
 
-* Drive techonology
+* Drive techonology  
 labbuildr uses VMware "linked clones" to build VM´s of a Master.
 Thus, a _**SSD is highly recommended**_.
-* ** Free Space**
+* Free Space   
 Depends on Scenraios to be Deployed. Minimum Recommendation is _**40GB free space**_.
 I use a Dedicated 1TB SSD´s Hosting Multiple Instances of labbuildr
-* **Memory**
+* Memory  
 The amount of Memory fairly Depends on how Many VM´s you will run. You may Start with a _**8GB Machine, but 16GB**_ on your PC is highly recommended  
 
 
