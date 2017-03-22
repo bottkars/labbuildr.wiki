@@ -34,7 +34,7 @@ iscsi,nfs -Disks 6 -iscsi_hosts all
 * **Masterpath** Directory where the master was deployed from the ova  
 * **Mastername** Name of the Mater to be picked
 * **configure** do a base configuration
-* **Protocols** if lic_dir is present, luns for iscsi, nfs and cifs Servers are deployed
+* **Protocols** if lic_dir is present, the provided protocols are deployed
 
 the workflow starts with the deployment and first boot of the unity System.
 the first boot may take up to 10 Minutes ( a lot of checks, key generation and image copies are taking place )
