@@ -1,6 +1,6 @@
 Welcome to the labbuildr wiki!
 ![logo](https://cloud.githubusercontent.com/assets/8255007/17669992/3d3a18ba-6310-11e6-829a-2d8fc7995712.jpg)  
-####NEW, FOLLOW [STUDENT GUIDE](https://github.com/bottkars/labbuildr/wiki/Student-Guide) FOR SETUP
+### NEW, FOLLOW [STUDENT GUIDE](https://github.com/bottkars/labbuildr/wiki/Student-Guide) FOR SETUP
 Find all important Information about labbuildr on the next Pages.
 ### about labbuildr
 labbuildr is a powershell based automation tool for building demolabs on VMware Workstation.  
