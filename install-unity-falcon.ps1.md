@@ -21,8 +21,8 @@ where you have to replace the ovf with your downloaded Version
 
 ## Deploy
 
-there are multiple Option to deploy a unity.
-a full flavored unity including join to an Active Directory can be done with:
+there are multiple options to deploy unity.  
+a full flavored unity including join to an active directory can be done with: 
 
 ````Powershell
 .\install-unity-falcon.ps1 -Masterpath C:\Users\KarstenBottlabbuildr\Master.labbuildr -Mastername UnityVSA-4.1.1* -configure -Defaults -lic_dir C:\labbuildr2017\ -Protocols cifs,
