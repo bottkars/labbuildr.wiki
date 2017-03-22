@@ -8,7 +8,7 @@ other than pre-falcon release, some tweaks have to be made.
 * only System disks are allowed at System boot time
 * uuid has changed from a SP uuid to a System UUID ( randomly changed with every deployment )
 
-this requires the deployment process to invoke at least one shutdown - reconfig and a incetion of the licfile in a "watched tray" ( only if you want to autoconfigure luns, iscsi and fileservices )
+this requires the deployment process to invoke at least one shutdown - reconfig and a injection of the lic_file from a "drop-in" Directory ( only if you want to autoconfigure luns, iscsi and fileservices )
 
 ## Import   
 to start a unity deployment, we have to initially Import the ova. simply run    
@@ -37,11 +37,20 @@ iscsi,nfs -Disks 6 -iscsi_hosts all
 * **Protocols if lic_dir is present, luns for iscsi, nfs and cifs Servers are deployed
 
 the workflow starts with the deployment and first boot of the unity System.
-the first boot may take up to 10 Minutes
+the first boot may take up to 10 Minutes ( a lot of checks, key generation and image copies are taking place )
 
 ![image](https://cloud.githubusercontent.com/assets/8255007/24214548/24c009b6-0f36-11e7-9fa0-9956beee042f.png)
+you may also watch the 27 Start steps in the VM´s console:   
+![image](https://cloud.githubusercontent.com/assets/8255007/24215091/f09b74de-0f37-11e7-981d-a6cbf7a21832.png)
+ip-addresses will
+
+once the first deployment Phase reached System ready, the System uuid is presented and the System reboots. Copy the UUID and paste it in https://www.emc.com/auth/elmeval.htm to get your license. download the license and copy the file into the drop-in Directory specified with -lic_dir
 
 
-once the first deployment Phase reached System ready, the System uuid is presented and the System reboots. you may now copy the UUID and paste it in https://www.emc.com/auth/elmeval.htm 
+
+
+
+
+
 
 
