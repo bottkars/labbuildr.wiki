@@ -29,5 +29,19 @@ a full flavored unity including join to an Active Directory can be done with:
 iscsi,nfs -Disks 6 -iscsi_hosts all
 ````
 
-where  **lic_dir** represnts the drop-in Directory fo the licence we have to download once we get the System uuid upon first reboot
+# used switches
+* **lic_dir**  drop-in Directory fo the licence we have to download once we get the System uuid upon first reboot
+* **Masterpath Directory where the master was deployed from the ova  
+* **Mastername Name of the Mater to be picked
+* **configure do a base configuration
+* **Protocols if lic_dir is present, luns for iscsi, nfs and cifs Servers are deployed
+
+the workflow starts with the deployment and first boot of the unity System.
+the first boot may take up to 10 Minutes
+
+![image](https://cloud.githubusercontent.com/assets/8255007/24214548/24c009b6-0f36-11e7-9fa0-9956beee042f.png)
+
+
+once the first deployment Phase reached System ready, the System uuid is presented and the System reboots. you may now copy the UUID and paste it in https://www.emc.com/auth/elmeval.htm 
+
 
