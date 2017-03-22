@@ -28,10 +28,10 @@ Virtual Machines in a Scenario are linked Clones of [Master](https://github.com/
 ### Solution Packs
 [Solution Packs](https://github.com/bottkars/labbuildr/wiki/SolutionPacks) are Standalone Installers for many different kinds of (EMC) Appliances.The can Leverage the default Labbuildr infrastructure, but can also be "Standalone" installed 
 
-###vmxtoolkit
+### vmxtoolkit
 labbuildr uses and requires the [vmxtoolkit](https://github.com/bottkars/vmxtoolkit/wiki), which is a Powershell extension to VMware Workstation, and free of charge.
 It is part of the Download and the automated Update Process
-###labtools
+### labtools
 labtools are common tools used to retrieve software from external sources and control lab settings like network parameters and download locations. for more info see [labtools](https://github.com/bottkars/labtools/wiki/)  
 <h2 id="Hardware Requirements">Hardware requirements</h2>
 **Drive techonology**
