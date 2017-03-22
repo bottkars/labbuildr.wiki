@@ -34,7 +34,8 @@ It is part of the Download and the automated Update Process
 ### labtools
 labtools are common tools used to retrieve software from external sources and control lab settings like network parameters and download locations. for more info see [labtools](https://github.com/bottkars/labtools/wiki/)  
 <h2 id="Hardware Requirements">Hardware requirements</h2>
-* ** Drive techonology **
+
+* Drive techonology
 labbuildr uses VMware "linked clones" to build VM´s of a Master.
 Thus, a _**SSD is highly recommended**_.
 * ** Free Space**
