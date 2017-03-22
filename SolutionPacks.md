@@ -1,4 +1,4 @@
-#about SolutionPacks#
+# about SolutionPacks #
 Solution Packs are standalone builds of VM´s that may run with Labbuildr labs, but do not require them.
 They can leverage the DCnode and DNS infrastructure, but also can use your own Settings.
 By using the -Defaults Switch, Solution Packs will Point to the (LAB) infrastructure described in Defaults.xml
