@@ -29,5 +29,5 @@ a full flavored unity including join to an Active Directory can be done with:
 iscsi,nfs -Disks 6 -iscsi_hosts all
 ````
 
-where _* lic_dir *_ represnts the drop-in Directory fo the licence we have to download once we get the System uuid upon first reboot
+where  **lic_dir** represnts the drop-in Directory fo the licence we have to download once we get the System uuid upon first reboot
 
