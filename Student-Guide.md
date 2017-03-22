@@ -35,15 +35,15 @@ if the answer is "true", skip to [0.1.4 Execution Policy](https://github.com/bot
 ![image](https://cloud.githubusercontent.com/assets/8255007/17082310/aa99e2c6-5179-11e6-8347-0ce2982b4fea.png)   
 
 ## 0.1.2 Check .Net Framework 
-Prereq for Powershell 3.0/4.0 is Net Framework 4.5
-````Powershell
+Prereq for Powershell 3.0/4.0 is Net Framework 4.5  
+``` Powershell
 (Get-ItemProperty -Path 'HKLM:\Software\Microsoft\NET Framework Setup\NDP\v4\Full' -ErrorAction SilentlyContinue).Version -ge '4.5*'
-```
+``` 
 if the answer is true, skip to step [0.1.3 Install Powershell](https://github.com/bottkars/labbuildr/wiki/Student-Guide#013-install-powershell-40) 
-for any other answers, download and run [.Net 4.5.2 Installer](        $Url = "http://download.microsoft.com/download/E/2/1/E21644B5-2DF2-47C2-91BD-63C560427900/NDP452-KB2901907-x86-x64-AllOS-ENU.exe")
-##0.1.3 install Powershell 4.0
+for any other answers, download and run [.Net 4.5.2 Installer](        $Url = "http://download.microsoft.com/download/E/2/1/E21644B5-2DF2-47C2-91BD-63C560427900/NDP452-KB2901907-x86-x64-AllOS-ENU.exe")  
+## 0.1.3 install Powershell 4.0  
 Powershell (4.0) is part of Windows Management Framework (WMF) 4.0.   
-Download and run WMF 4.0  from here [WMF 4.0 x64](https://download.microsoft.com/download/3/D/6/3D61D262-8549-4769-A660-230B67E15B25/Windows6.1-KB2819745-x64-MultiPkg.msu)
+Download and run WMF 4.0  from here [WMF 4.0 x64](https://download.microsoft.com/download/3/D/6/3D61D262-8549-4769-A660-230B67E15B25/Windows6.1-KB2819745-x64-MultiPkg.msu)  
 
 ## 0.1.4 Execution Policy
 Powershell resticts the execution of scripts with Execution Policy´s. Depending on your Version of OS, this might be a different setting. We need an unrestricted setting for labbuildr, to allow for run the downloaded code from GitHub.
