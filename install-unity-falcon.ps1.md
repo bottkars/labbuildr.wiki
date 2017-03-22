@@ -46,12 +46,31 @@ ip-addresses will be configured once step 27 is reached.
 
 
 once the first deployment Phase reached System ready, the System uuid is presented and the System reboots. Copy the UUID and paste it in https://www.emc.com/auth/elmeval.htm to get your license.
+
+
 ![image](https://cloud.githubusercontent.com/assets/8255007/24215489/37da7132-0f39-11e7-9aff-7cb933466957.png)
 ![image](https://cloud.githubusercontent.com/assets/8255007/24215511/4f5b50c4-0f39-11e7-8f7a-c5c4d6263b80.png)
 
  download the license and copy the file into the drop-in Directory specified with -lic_dir
 
 ![image](https://cloud.githubusercontent.com/assets/8255007/24215553/6f53b2c2-0f39-11e7-8d16-c1fd9344fa9b.png)
+
+The System will do a second boot now and start the configuration of the System:
+
+![image](https://cloud.githubusercontent.com/assets/8255007/24215815/42a05a86-0f3a-11e7-88a2-0fab488965eb.png)  
+
+if you have not already presented a license file, the installer will wait for you and check the drop-in dir until the file is present. note: do not rename the file upon save or copy, as the installer watches for the uuid in the Name.
+
+once the license file is found, the System customization starts with the selected protocols:
+
+![image](https://cloud.githubusercontent.com/assets/8255007/24215875/820386e4-0f3a-11e7-8686-d298f4f50227.png)  
+
+if cifs Needs to be configured, a second reboot might be required for the NTP adjustment
+
+
+
+
+
 
 
 
