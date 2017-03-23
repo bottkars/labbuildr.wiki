@@ -11,7 +11,7 @@ other than pre-falcon release, some tweaks have to be made.
 
 the changes requires a Change in the deployment process to invoke at least one **shutdown - reconfig** and a **injection of the lic_file from a "drop-in" directory** ( only if you want to autoconfigure luns, iscsi and fileservices )
 
-## Import   
+# Import   
 to start a unity deployment, we have to initially Import the ova. simply run    
 
 ```Powershell
@@ -20,7 +20,7 @@ to start a unity deployment, we have to initially Import the ova. simply run
 
 where you have to replace the ovf with your downloaded Version
 
-## Deploy
+# Deploy
 
 there are multiple options to deploy unity.  
 a full flavored unity including join to an active directory can be done with: 
@@ -30,7 +30,7 @@ a full flavored unity including join to an active directory can be done with:
 iscsi,nfs -Disks 6 -iscsi_hosts all
 ````
 
-# used switches
+### used switches
 * **lic_dir**  drop-in directory fo the licence we have to download once we get the system uuid upon first reboot
 * **Masterpath** directory where the master was deployed from the ova  
 * **Mastername** name of the master to be picked
