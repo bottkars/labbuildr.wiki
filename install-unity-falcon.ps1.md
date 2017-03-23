@@ -1,4 +1,4 @@
-## about
+# about
 
 install-unity-falcon.ps1 deploys a DELL|EMC Unity VSA on VMware Workstation.  
 it is a fully automated process.  
@@ -23,7 +23,13 @@ where you have to replace the ovf with your downloaded Version
 # Deploy
 
 there are multiple options to deploy unity.  
-a full flavored unity including join to an active directory can be done with: 
+
+* base deployment ( no license required, all config done vi web ui)
+
+````Powershell
+.\install-unity-falcon.ps1 -Masterpath C:\Users\KarstenBottlabbuildr\Master.labbuildr -Mastername UnityVSA-4.1.1* -configure -Defaults 
+````
+* a full flavored unity including join to an active directory can be done with: 
 
 ````Powershell
 .\install-unity-falcon.ps1 -Masterpath C:\Users\KarstenBottlabbuildr\Master.labbuildr -Mastername UnityVSA-4.1.1* -configure -Defaults -lic_dir C:\labbuildr2017\ -Protocols cifs,
@@ -80,8 +86,8 @@ if cifs needs to be configured, a second reboot might be required for the NTP ad
 
 
 
-Final view 
-
+# final view 
+These samples are an example representing the full config done by labbuildr 
 ![image](https://cloud.githubusercontent.com/assets/8255007/24232876/4c6b0788-0f8e-11e7-808e-4118af2f38be.png)
 
 
