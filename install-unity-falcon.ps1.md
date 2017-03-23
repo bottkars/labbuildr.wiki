@@ -89,6 +89,8 @@ These samples are an example representing the full config done by labbuildr
 
 ![image](https://cloud.githubusercontent.com/assets/8255007/24236899/3fe076fe-0fa4-11e7-998c-ff497bf1fbfa.png)
 
+![image](https://cloud.githubusercontent.com/assets/8255007/24236918/5eb5ef64-0fa4-11e7-9753-6ccde94b8a07.png)
+
 
 
 
