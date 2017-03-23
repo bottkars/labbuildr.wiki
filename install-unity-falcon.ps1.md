@@ -39,12 +39,15 @@ iscsi,nfs -Disks 6 -iscsi_hosts all
 the workflow starts with the deployment and first boot of the unity System.
 the first boot may take up to 10 minutes ( a lot of checks, key generation and image copies are taking place )
 
-view of imaging on console:
+image of step1 imaging on console:
 ![image](https://cloud.githubusercontent.com/assets/8255007/24233063/e5886bd0-0f8f-11e7-932a-948687105842.png)
 
-
+image of powershell output on step1
 ![image](https://cloud.githubusercontent.com/assets/8255007/24214548/24c009b6-0f36-11e7-9fa0-9956beee042f.png)
-you may also watch the 27 Start steps in the VM´s console:   
+
+once the system imaging is done and the system Management os has booted, the runtime Services are configured.
+this is a 27 step process
+you may also watch the 27 steps in the VM´s console:   
 ![image](https://cloud.githubusercontent.com/assets/8255007/24215091/f09b74de-0f37-11e7-981d-a6cbf7a21832.png)
 ip-addresses will be configured once step 27 is reached.
 
