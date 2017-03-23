@@ -72,6 +72,14 @@ if cifs Needs to be configured, a second reboot might be required for the NTP ad
 
 
 
+Final View 
+
+![image](https://cloud.githubusercontent.com/assets/8255007/24232876/4c6b0788-0f8e-11e7-808e-4118af2f38be.png)
+
+
+
+
+
 
 
 
