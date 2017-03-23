@@ -9,7 +9,7 @@ other than pre-falcon release, some tweaks have to be made.
 * uuid has changed from a SP uuid to a system UUID ( randomly changed with every deployment ), so a license file can not be re-used as the first byte changes with every deployment of the same machine:
 ![image](https://cloud.githubusercontent.com/assets/8255007/24233381/28992642-0f92-11e7-9cf5-45e759324d33.png)
 
-the changes requires a Change in the deployment process to invoke at least one **shutdown - reconfig** and a **injection of the lic_file from a "drop-in" directory **( only if you want to autoconfigure luns, iscsi and fileservices )
+the changes requires a Change in the deployment process to invoke at least one **shutdown - reconfig** and a **injection of the lic_file from a "drop-in" directory** ( only if you want to autoconfigure luns, iscsi and fileservices )
 
 ## Import   
 to start a unity deployment, we have to initially Import the ova. simply run    
