@@ -81,14 +81,14 @@ once the license file is found, the System customization starts with the selecte
 
 if cifs needs to be configured, a second reboot might be required for the NTP adjustment
 
+![image](https://cloud.githubusercontent.com/assets/8255007/24236851/fa3d5d38-0fa3-11e7-9ec8-27425115529c.png)
 
-
-
-
-
-# final view 
+# final views 
 These samples are an example representing the full config done by labbuildr 
 ![image](https://cloud.githubusercontent.com/assets/8255007/24232876/4c6b0788-0f8e-11e7-808e-4118af2f38be.png)
+
+![image](https://cloud.githubusercontent.com/assets/8255007/24236899/3fe076fe-0fa4-11e7-998c-ff497bf1fbfa.png)
+
 
 
 
