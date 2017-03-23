@@ -4,11 +4,11 @@ install-unity-falcon.ps1 deploys a DELL|EMC Unity VSA on VMware Workstation.
 it is a fully automated process.  
 other than pre-falcon release, some tweaks have to be made.
 
-* unity Needs to run pvscsi devices
-* only System disks are allowed at System boot time
-* uuid has changed from a SP uuid to a System UUID ( randomly changed with every deployment )
+* unity needs to run pvscsi devices
+* only system disks are allowed at system boot time
+* uuid has changed from a SP uuid to a system UUID ( randomly changed with every deployment )
 
-this requires the deployment process to invoke at least one shutdown - reconfig and a injection of the lic_file from a "drop-in" Directory ( only if you want to autoconfigure luns, iscsi and fileservices )
+this requires the deployment process to invoke at least one shutdown - reconfig and a injection of the lic_file from a "drop-in" directory ( only if you want to autoconfigure luns, iscsi and fileservices )
 
 ## Import   
 to start a unity deployment, we have to initially Import the ova. simply run    
@@ -30,14 +30,18 @@ iscsi,nfs -Disks 6 -iscsi_hosts all
 ````
 
 # used switches
-* **lic_dir**  drop-in Directory fo the licence we have to download once we get the System uuid upon first reboot
-* **Masterpath** Directory where the master was deployed from the ova  
-* **Mastername** Name of the Mater to be picked
+* **lic_dir**  drop-in directory fo the licence we have to download once we get the system uuid upon first reboot
+* **Masterpath** directory where the master was deployed from the ova  
+* **Mastername** name of the master to be picked
 * **configure** do a base configuration
 * **Protocols** if lic_dir is present, the provided protocols are deployed
 
 the workflow starts with the deployment and first boot of the unity System.
-the first boot may take up to 10 Minutes ( a lot of checks, key generation and image copies are taking place )
+the first boot may take up to 10 minutes ( a lot of checks, key generation and image copies are taking place )
+
+view of imaging on console:
+![image](https://cloud.githubusercontent.com/assets/8255007/24233063/e5886bd0-0f8f-11e7-932a-948687105842.png)
+
 
 ![image](https://cloud.githubusercontent.com/assets/8255007/24214548/24c009b6-0f36-11e7-9fa0-9956beee042f.png)
 you may also watch the 27 Start steps in the VM´s console:   
@@ -65,14 +69,14 @@ once the license file is found, the System customization starts with the selecte
 
 ![image](https://cloud.githubusercontent.com/assets/8255007/24215875/820386e4-0f3a-11e7-8686-d298f4f50227.png)  
 
-if cifs Needs to be configured, a second reboot might be required for the NTP adjustment
+if cifs needs to be configured, a second reboot might be required for the NTP adjustment
 
 
 
 
 
 
-Final View 
+Final view 
 
 ![image](https://cloud.githubusercontent.com/assets/8255007/24232876/4c6b0788-0f8e-11e7-808e-4118af2f38be.png)
 
