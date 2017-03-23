@@ -6,8 +6,8 @@ other than pre-falcon release, some tweaks have to be made.
 
 * unity needs to run pvscsi devices
 * only system disks are allowed at system boot time
-* uuid has changed from a SP uuid to a system UUID ( randomly changed with every deployment )
-
+* uuid has changed from a SP uuid to a system UUID ( randomly changed with every deployment ), so a license file can not be re-used as the first Byte changes with evey deployment of the same machine:
+![image](https://cloud.githubusercontent.com/assets/8255007/24233381/28992642-0f92-11e7-9cf5-45e759324d33.png)
 this requires the deployment process to invoke at least one shutdown - reconfig and a injection of the lic_file from a "drop-in" directory ( only if you want to autoconfigure luns, iscsi and fileservices )
 
 ## Import   
