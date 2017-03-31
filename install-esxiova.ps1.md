@@ -7,7 +7,7 @@ the installation is in 2 steps:
 ##Import
 to download and Import the ova, simply enter
 ```Powershell
-.\install-esxova.ps1  -nestedesx_ver Nested_ESXi6.5
+.\install-esxova.ps1  -nestedesx_ver Nested_ESXi6.5 -import
 ```
 this will browse @lamw´s blog for the latest template version (hostet on VMware download site)
 if not locally available, the template will be downloaded  
