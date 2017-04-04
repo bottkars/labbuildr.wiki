@@ -111,6 +111,6 @@ once kupectl is installed, exit the su session, make a .kube directory in your $
 ```bash
 exit
 mkdir $HOME/.kube
-bottk@labbuildr-dell:~$ scp root@192.168.2.201:/root/admin.conf $HOME/.kube/config
+scp root@192.168.2.201:/root/admin.conf $HOME/.kube/config
 ```
 
