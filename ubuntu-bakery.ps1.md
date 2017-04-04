@@ -91,9 +91,12 @@ Open Bash on ubuntu on windows
 ![image](https://cloud.githubusercontent.com/assets/8255007/24656353/7bf784c8-1942-11e7-9d2b-c06fd5f9dec2.png)
 if not already added, add the kubernetes repo to apt sources:
 
+do a su session in bash
 ```bash
 sudo su
-
+```
+run as root:
+```bash
 curl -s https://packages.cloud.google.com/apt/doc/apt-key.gpg | apt-key add -
 cat <<EOF >/etc/apt/sources.list.d/kubernetes.list
 deb http://apt.kubernetes.io/ kubernetes-xenial main
