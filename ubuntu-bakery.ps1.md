@@ -83,7 +83,7 @@ once the cluster is built, kubernetes dashboard deployment starts.
 
 follow the instructions for [Kubernetes Dashboard](https://github.com/bottkars/labbuildr/wiki/ubuntu-bakery.ps1#kubernetesdash)  
 
-<h2 id="Kubernetes Dashboard">kubernetesdash</h2> 
+<h2 id="kubernetesdash">Kubernetes Dashboard</h2> 
 
 there are multiple options to run the kubernetes dashboard
 if you are running windows 10 with Bash support( requires at least Anniversary Update) the do the following:
