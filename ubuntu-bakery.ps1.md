@@ -118,3 +118,8 @@ start kubectl proxy to start serving the proxy to the dashboard
 kubectl proxy
 ```
 ![image](https://cloud.githubusercontent.com/assets/8255007/24664097/083f5a84-195a-11e7-8b93-9fbf8bc349e7.png)
+
+you can now start the dashboard by pointing the Browser to http://localhost:8001
+
+![image](https://cloud.githubusercontent.com/assets/8255007/24664182/49bba698-195a-11e7-918f-b7c66186ff52.png)
+
