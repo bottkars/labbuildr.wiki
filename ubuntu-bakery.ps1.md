@@ -10,6 +10,11 @@ Receive-LabOpenWRT -start
 ```Powershell
 .\build-lab.ps1 -Defaults -DConly
 ```
+### Bakery Flours
+[Openstack](https://github.com/bottkars/labbuildr/wiki/ubuntu-backery.ps1#openstack)  
+
+<h2 id="Openstack">openstack</h2>
+
 ## example
 ```Powershell
 \ubuntu-bakery.ps1 -openstack
