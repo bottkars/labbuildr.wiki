@@ -67,6 +67,12 @@ this will create a basic, 2-Node Kubernetes Deployment with a dedicated Master
 the default configuration builds up the system pod, flannel pod networking support, and the dashboard with rbac constraints.
 the deployment will take up to 6 Minutes.
 
+you may also add scaleio switch, this will build a 3-node scaleio/kubernetes cluster
+
+```Powershell
+.\ubuntu-bakery.ps1 -kubernetes -scaleio
+```
+
 in step1, labbuildr deploy´s the 2 Nodes
 
 ![image](https://cloud.githubusercontent.com/assets/8255007/24656102/52bb7d7c-1941-11e7-8ae0-c7bbe59b58ec.png)
