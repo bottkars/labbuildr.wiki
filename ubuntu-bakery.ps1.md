@@ -111,10 +111,10 @@ once kubectl is installed, exit the su session, make a .kube directory in your $
 exit
 mkdir $HOME/.kube
 scp root@192.168.2.201:/root/admin.conf $HOME/.kube/config
-kubectl proxy
 ```
 start kubectl proxy to start serving the proxy to the dashboard
 
 ```bash
 kubectl proxy
 ```
+![image](https://cloud.githubusercontent.com/assets/8255007/24664097/083f5a84-195a-11e7-8b93-9fbf8bc349e7.png)
