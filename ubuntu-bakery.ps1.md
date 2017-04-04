@@ -106,11 +106,12 @@ apt-get install -y kubectl
 ```
 ![image](https://cloud.githubusercontent.com/assets/8255007/24663358/fc7386dc-1957-11e7-9006-33488c4dc427.png)
 
-once kupectl is installed, exit the su session, make a .kube directory in your $HOME and copy the admin.conf from the master to your machine 
+once kubectl is installed, exit the su session, make a .kube directory in your $HOME and copy the admin.conf from the master to your machine.start kubectl proxy to start serving teh proxy to the dashboard
 
 ```bash
 exit
 mkdir $HOME/.kube
 scp root@192.168.2.201:/root/admin.conf $HOME/.kube/config
+kubectl proxy
 ```
 
