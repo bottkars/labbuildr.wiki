@@ -108,8 +108,9 @@ apt-get install -y kubectl
 
 once kupectl is installed, exit the su session, make a .kube directory in your $HOME and copy the admin.conf from the master to your machine 
 
-
+```bash
+exit
 mkdir $HOME/.kube
 bottk@labbuildr-dell:~$ scp root@192.168.2.201:/root/admin.conf $HOME/.kube/config
-
+```
 
