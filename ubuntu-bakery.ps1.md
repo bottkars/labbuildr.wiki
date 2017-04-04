@@ -80,5 +80,26 @@ once the cluster is built, kubernetes dashboard deployment starts.
 
 ![image](https://cloud.githubusercontent.com/assets/8255007/24656226/eb3f4510-1941-11e7-8ad3-8e366aa462e6.png)
 
- 
+
+you can now connect to the [Dashboard](https://github.com/bottkars/labbuildr/wiki/ubuntu-bakery.ps1#kubernetesdash)  
+
+<h2 id="Dashboard">kubernetesdash</h2> 
+
+there are multiple options to run the kubernetes dashboard
+if you are running windows 10 with Bash support( requires at least Anniversary Update) the do the following:
+Open Bash on ubuntu on windows
+![image](https://cloud.githubusercontent.com/assets/8255007/24656353/7bf784c8-1942-11e7-9d2b-c06fd5f9dec2.png)
+if not already added, add the kubernetes repo to apt sources:
+
+```bash
+sudo curl -s https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add -
+cat <<EOF >/etc/apt/sources.list.d/kubernetes.list
+deb http://apt.kubernetes.io/ kubernetes-xenial main
+EOF
+apt-get update
+# Install docker if you don't have it already.
+apt-get install -y docker.io
+apt-get install -y kubelet kubeadm kubectl kubernetes-cni
+
+
 
