@@ -1,7 +1,7 @@
-##ubuntu-bakery.ps1
+## ubuntu-bakery.ps1
 
 ubuntu bakery is a Joint work from Project dodo to provide a simple, streamlined, basic configuration of Openstack running on ubuntu including components like EMC SaleIO with Cinder Support.
-##requirements
+## requirements
 * Internet Gateway, most probably labbuildr´s openwrt
 ```Powershell
 Receive-LabOpenWRT -start
@@ -10,7 +10,7 @@ Receive-LabOpenWRT -start
 ```Powershell
 .\build-lab.ps1 -Defaults -DConly
 ```
-##example
+## example
 ```Powershell
 \ubuntu-bakery.ps1 -openstack
 ```
