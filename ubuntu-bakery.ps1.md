@@ -57,3 +57,28 @@ for the bakery process of scaleio tail into /tmp/labbuildr.log on the Controller
 ![image](https://cloud.githubusercontent.com/assets/8255007/18591724/0ec59ff8-7c34-11e6-9068-44e1653a6d22.png)
 <h2 id="Kubernetes">kubernetes</h2>
 
+you can start a basic Kubernetes setup by simply typing
+
+```Powershell
+.\ubuntu-bakery.ps1 -kubernetes
+```
+
+this will create a basic, 2-Node Kubernetes Deployment with a dedicated Master
+the default configuration builds up the system pod, flannel pod networking support, and the dashboard with rbac constraints.
+the deployment will take up to 6 Minutes.
+
+in step1, labbuildr deploy´s the 2 Nodes
+
+![image](https://cloud.githubusercontent.com/assets/8255007/24656102/52bb7d7c-1941-11e7-8ae0-c7bbe59b58ec.png)
+
+then, after basic node config is done, kubernetes and docker binaries are installed.
+the first node will install the kubernetes master with kubeadm  
+![image](https://cloud.githubusercontent.com/assets/8255007/24656180/babe890a-1941-11e7-84e0-3618bd6d0e49.png)
+
+the slave nodes will use kubeadm join to join the cluster.
+once the cluster is built, kubernetes dashboard deployment starts.
+
+![image](https://cloud.githubusercontent.com/assets/8255007/24656226/eb3f4510-1941-11e7-8ad3-8e366aa462e6.png)
+
+ 
+
