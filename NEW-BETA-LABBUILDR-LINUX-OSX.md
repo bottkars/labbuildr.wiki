@@ -106,6 +106,26 @@ git -C $HOME/labbuildr/labtools pull
 ipmo $HOME/labbuildr/vmxtoolkit -ArgumentList "$HOME/labbuildr/" -Force
 ipmo $HOME/labbuildr/labtools -Force  
 ```
+## create a launcher icon on (ubuntu) linux
+create a file named labbuildr.desktop on your desktop
+```
+touch ~/Desktop/labbuildr.desktop
+```
+edit the file and adjust to you settings:
+```
+[Desktop Entry]
+Name=labbuildr 2017
+Path=/home/bottk/Downloads/labbuildr
+Type=Application
+GenericName[en_US]=Powershell
+Exec=/usr/bin/powershell -NoExit -command ./profile.ps1
+Comment[en_US]=Execute labbuildr
+Terminal=true
+Icon=/home/bottk/Pictures/labbuildr
+```
+this should generate  launcher icon
+
+
 ## progress
 * a list of tested Command is checked in [Issue 8](https://github.com/bottkars/vmxtoolkit/issues/8)   
 * a list of OS relevant changes can be found here [Issue 9](https://github.com/bottkars/vmxtoolkit/issues/9)   
