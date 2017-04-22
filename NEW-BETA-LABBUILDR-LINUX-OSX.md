@@ -1,4 +1,4 @@
-##labbuildr beta Support for LINUX/OSX
+## labbuildr beta Support for LINUX/OSX
 with powershell on OSX/LINUX labbuildr will start to support labbuildr on OSX and Linux
 this will incude:
 * vmxtoolkit
@@ -11,7 +11,7 @@ however, as not jet ready for prime with many changes, it is only available via 
 
 ![github_osx_powershell_vmxtoolkit](https://cloud.githubusercontent.com/assets/8255007/17848963/c08f8588-6856-11e6-8714-82d50f96dc93.gif)
 
-##Requirements on OSX
+## Requirements on OSX
 to run vmxtoolkit on OSX, you need to have  
 * PowerShell for OSX installed  
 * .Net Core
@@ -29,7 +29,7 @@ sudo rudix install p7zip
 
   
 
-##Requirements on LINUX
+## Requirements on LINUX
 to run vmxtoolkit on LINUX, you need to have PowerShell for LINUX installed  
 see [PowerShell for LINUX](https://github.com/PowerShell/PowerShell/blob/master/docs/installation/linux.md) for instructions
 it is also recommended to install .NET Core for OSX from for details on installation of .NET Core LIBS see [.NET Core on LINUX](https://www.microsoft.com/net/core#LINUX)   
@@ -46,8 +46,8 @@ VMware workstation is complaining that it is not possible to set a network adapt
 https://kb.vmware.com/selfservice/microsites/search.do?language=en_US&cmd=displayKC&externalId=287#.V-De9Q28qRE.email
 
 
-#LINUX/OSX port is currently only available via Git clone, no auto installer 
-##Install labbuildr on OSX/LINUX
+# LINUX/OSX port is currently only available via Git clone, no auto installer 
+## Install labbuildr on OSX/LINUX
 
 to clone labbuildr for VMware/Fusion and required Tools and scripts, use   
 ```Bash
@@ -57,8 +57,8 @@ git clone -b master https://github.com/bottkars/labbuildr-scripts
 git clone -b master https://github.com/bottkars/labtools
 git clone -b master https://github.com/bottkars/vmxtoolkit
 ```
-#USAGE
-##Automatic start via profile.ps1
+# USAGE
+## Automatic start via profile.ps1
 once powereshell is installed and the repos are pulled,, labbuildr can set your environment with the included profile.ps1   
 ```Powershell
 powershell
@@ -76,7 +76,7 @@ updates can be run by
 ./update.ps1
 ```
 
-##Manually loading
+## Manually loading
 
 with vmxtookit on OSX and LINUX, i will change the way the modules are loaded  
 vmxtoolkit will use the OS specific User Homedirectory to browse vm´s.  
@@ -85,7 +85,7 @@ vmxtoolkit will use the OS specific User Homedirectory to browse vm´s.
 *for Windows $ENV:HOME/Virtual Machines
 *for Linux /var/lib/vmware/Shared VMs'   
 if you want to use another VM Directory as search base, load vmxtoolkit with -ArgumentList [Directory]
-##loading the modules
+## loading the modules
 ```Powershell
 ipmo $HOME/vmxtoolkit -ArgumentList "/$HOME/labbuildr" -Force
 ipmo $HOME/labbuildr/labtools -Force
@@ -95,7 +95,7 @@ this will set the $Global:vmxdir to /Users/bottk/labbuildr
 when running Get-VMX without parameter, i will use this Directory as Base Search path for VM´s.   
 **NOTE RELOAD Modules with -Force on every pull**
 
-##Updating
+## Updating
 to update the modules / scripts, just do
 
 ```Powershell
@@ -106,6 +106,6 @@ git -C $HOME/labbuildr/labtools pull
 ipmo $HOME/labbuildr/vmxtoolkit -ArgumentList "$HOME/labbuildr/" -Force
 ipmo $HOME/labbuildr/labtools -Force  
 ```
-##progress
+## progress
 * a list of tested Command is checked in [Issue 8](https://github.com/bottkars/vmxtoolkit/issues/8)   
 * a list of OS relevant changes can be found here [Issue 9](https://github.com/bottkars/vmxtoolkit/issues/9)   
