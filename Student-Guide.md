@@ -86,11 +86,24 @@ In this section Studends wll install labbuildr, review basic settings and get in
 in this chapter, students will learn how to install labbuildr.  
 make shure vmware workstation is closed. this will allow for deletion of vm´s if required.  
 this section can be re-used as a guide to install multiple instances of labbuildr
+
+there are two methods to obtain the installer:
+### 1.1.1-a use automated installer for PSGallery:
+this requires powershell PowerShellGet ( included in 5.0 or later )
+```Powershell
+Install-Script install-labbuildr -Scope CurrentUser
+```
+
+
+
+### 1.1.1-b use manual download of installer
 to install labbuildr, copy the content of [ get labbuildr installer](https://gist.githubusercontent.com/bottkars/212bc227190f47dbe4ef71b4bc5c1f9a/raw/labbuildr%2520installer) to your powershell window ( note: edge might block this )
 ![image](https://cloud.githubusercontent.com/assets/8255007/17082498/9f4200fa-5180-11e6-96be-7c393cdb5ade.png)
 
-the tool will download the installer from git, and will end with the default installation program.  
-before starting the installer, check where you want to install. the default location is c:\labbuildr2016 
+the tool will download the installer from git, and will end with the default installation program. 
+### 1.1.2 installing using the installer
+ 
+before starting the installer, check where you want to install. the default location is c:\labbuildr2017
 with 
 ```Powershell
 .\install-labbuildr.ps1 -Installpath [path]
