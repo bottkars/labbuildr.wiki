@@ -97,7 +97,9 @@ Install-Script install-labbuildr -Scope CurrentUser
 
 
 ### 1.1.1-b use manual download of installer
-to install labbuildr, copy the content of [ get labbuildr installer](https://gist.githubusercontent.com/bottkars/212bc227190f47dbe4ef71b4bc5c1f9a/raw/labbuildr%2520installer) to your powershell window ( note: edge might block this )
+to install labbuildr, copy the content 
+<script src="https://gist.github.com/bottkars/212bc227190f47dbe4ef71b4bc5c1f9a.js"></script>
+to your powershell window ( note: edge might block this )
 ![image](https://cloud.githubusercontent.com/assets/8255007/17082498/9f4200fa-5180-11e6-96be-7c393cdb5ade.png)
 
 the tool will download the installer from git, and will end with the default installation program. 
